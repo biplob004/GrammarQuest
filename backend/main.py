@@ -492,6 +492,20 @@ async def speak(body: SpeakIn, uid: int = Depends(current_user)):
     return Response(mp3, media_type="audio/mpeg", headers={"Cache-Control": "no-store"})
 
 
+@app.get("/api/units/{unit_id}/audio")
+def unit_audio_status(unit_id: str, uid: int = Depends(current_user)):
+    """How many of the unit's clips are made, and whether a load is running."""
+    _unit(unit_id)
+    return audio.unit_status(unit_id)
+
+
+@app.post("/api/units/{unit_id}/audio")
+def unit_audio_load(unit_id: str, uid: int = Depends(current_user)):
+    """Make all of the unit's missing clips now, in the background, so nobody waits for them later."""
+    _unit(unit_id)
+    return audio.load_unit(unit_id)
+
+
 @app.get("/api/audio/{name}")
 async def get_audio(name: str):
     """A course clip; made with Gemini TTS and saved the first time anyone plays it."""

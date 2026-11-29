@@ -19,6 +19,7 @@ import { useTimeTracker } from '../kit/time'
 import { STEPS, stepFor } from '../kit/steps'
 import { useScreenText } from '../kit/chatFocus'
 import { PageGuide } from '../kit/Guide'
+import { AudioLoad } from '../kit/AudioLoad'
 
 type Step = (typeof STEPS)[number]['id']
 
@@ -70,6 +71,7 @@ export default function UnitPage() {
           <div className="text-[11px] font-semibold uppercase tracking-[0.12em] text-faint">Unit {u.id}</div>
           <h1 className="m-0 truncate font-display text-base font-semibold text-ink-2">{u.title}</h1>
         </div>
+        <AudioLoad key={u.id} unit={u.id} />
         <nav aria-label="Unit parts" className="flex max-w-full overflow-x-auto rounded-xl border border-line bg-section p-1">
           {STEPS.map(s => {
             const active = s.id === step, done = seen.has(s.id) && !active

@@ -948,41 +948,50 @@ def ui_payload() -> dict:
 
 # ---------------- what needs audio ----------------
 
+def _walk_hi(v, out: set[tuple[str, str]]) -> None:
+    if isinstance(v, dict):
+        for k, x in v.items():
+            if k == "hi" and isinstance(x, dict) and x.get("text"):
+                out.add((x["text"], "hi"))
+            else:
+                _walk_hi(x, out)
+    elif isinstance(v, list):
+        for x in v:
+            _walk_hi(x, out)
+
+
+def shared_speakables() -> set[tuple[str, str]]:
+    """Lines every unit can play: praise, encouragement, the goal message, step guides."""
+    x = ui()
+    return {(t, "hi") for t in [*x.praise, *x.encourage, x.perfect, x.goal_done, *x.guides.values()] if t}
+
+
+def unit_speakables(u: Unit) -> set[tuple[str, str]]:
+    """Every (text, lang) this unit's own pages and questions can play."""
+    out: set[tuple[str, str]] = set()
+    p = unit_payload(u)
+    p.pop("teach")   # its Hindi is added below
+    te = u.meta.teach
+    out.add((te.intro.hi, "hi"))
+    for x in [*te.samples, *te.find]:
+        out.add((x.hi, "hi"))
+        out.update((w, "hi") for w in x.why.values())
+    out.update((f.hint_hi, "hi") for f in te.find)
+    out.add((u.meta.intro_hi, "hi"))
+    out.update((b.question_hi, "hi") for b in u.meta.hook if isinstance(b, Hook))
+    out.add((u.meta.goal_hi, "hi"))
+    out.update((task_hi(u, q), "hi") for q in u.practice)
+    out.update((e.hi, "hi") for e in u.examples)
+    _walk_hi([p, [question_payload(u, q) for q in u.practice]], out)
+    return {(t, lang) for t, lang in out if t}
+
+
 def speakables() -> set[tuple[str, str]]:
     """Every (text, lang) the app can play. tools/make_audio.py renders exactly this set."""
-    out: set[tuple[str, str]] = set()
-
-    def walk(v):
-        if isinstance(v, dict):
-            for k, x in v.items():
-                if k == "hi" and isinstance(x, dict) and x.get("text"):
-                    out.add((x["text"], "hi"))
-                else:
-                    walk(x)
-        elif isinstance(v, list):
-            for x in v:
-                walk(x)
-
-    x = ui()   # shared lines: praise, encouragement, the goal message, step guides
-    out.update((t, "hi") for t in [*x.praise, *x.encourage, x.perfect, x.goal_done, *x.guides.values()])
-    payloads: list = []
+    out = shared_speakables()
     for u in units().values():
-        p = unit_payload(u)
-        p.pop("teach")   # its Hindi is added below
-        te = u.meta.teach
-        out.add((te.intro.hi, "hi"))
-        for x in [*te.samples, *te.find]:
-            out.add((x.hi, "hi"))
-            out.update((w, "hi") for w in x.why.values())
-        out.update((f.hint_hi, "hi") for f in te.find)
-        out.add((u.meta.intro_hi, "hi"))
-        out.update((b.question_hi, "hi") for b in u.meta.hook if isinstance(b, Hook))
-        out.add((u.meta.goal_hi, "hi"))
-        out.update((task_hi(u, q), "hi") for q in u.practice)
-        out.update((e.hi, "hi") for e in u.examples)
-        payloads += [p, [question_payload(u, q) for q in u.practice]]
-    walk(payloads)
-    return {(t, lang) for t, lang in out if t}
+        out |= unit_speakables(u)
+    return out
 
 
 # ---------------- context for the doubt chat ----------------

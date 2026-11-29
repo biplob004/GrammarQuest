@@ -7,8 +7,8 @@
 
 Recording never breaks the call it measures: every error here is swallowed.
 
-Daily limits (whole app, reset at local midnight): at most TTS_DAILY_LIMIT speech calls (default 100;
-course clips and spoken chat replies together) and LLM_DAILY_LIMIT text calls (default 500; the chat
+Daily limits (whole app, reset at local midnight): at most TTS_DAILY_LIMIT spoken chat replies (default 100;
+course clips are not limited: each is made once and kept) and LLM_DAILY_LIMIT text calls (default 500; the chat
 and the answer checker together). `quota()` refuses a call once the day's count is used up."""
 from __future__ import annotations
 
@@ -25,7 +25,7 @@ GENERATION_URL = "https://openrouter.ai/api/v1/generation"
 _WAITS = (4, 4, 6, 10, 20, 40, 60)   # seconds between lookups; OpenRouter usually has it after ~8 s
 
 
-GROUPS = {"tts": ("tts", "tts-chat"), "llm": ("check", "chat")}
+GROUPS = {"tts": ("tts-chat",), "llm": ("check", "chat")}   # course clips ("tts") have no limit
 _DEFAULT_LIMITS = {"tts": 100, "llm": 500}
 _inflight = {"tts": 0, "llm": 0}     # calls started but not logged yet, so parallel calls can't overshoot
 _quota_lock = threading.Lock()

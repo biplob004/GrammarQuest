@@ -73,7 +73,7 @@ All settings live in `.env` (see [.env.example](.env.example)):
 | `TTS_MODEL` | `google/gemini-2.5-flash-tts` | Speech model (through OpenRouter) |
 | `TTS_VOICE` | `Sulafat` | Any of the 30 Gemini voices |
 | `TTS_STYLE` | warm, patient teacher | How the voice should sound |
-| `TTS_DAILY_LIMIT` | `100` | Speech calls per day for the whole app (new clips + spoken chat replies) |
+| `TTS_DAILY_LIMIT` | `100` | Spoken chat replies per day for the whole app (course clips are not limited) |
 | `LLM_DAILY_LIMIT` | `500` | Text AI calls per day for the whole app (chat + answer checker) |
 
 The limits reset at local midnight. When the speech limit is used up, the chat's voice mode

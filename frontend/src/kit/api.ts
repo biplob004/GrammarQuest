@@ -4,6 +4,8 @@ import type {
   AnswerRes, Course, Example, Feedback, GemEntry, Player, Profile, Round, RoundKind, RoundRes, Tags, Usage, Today, UIStrings, UnitPayload,
 } from './types'
 
+export type AudioStatus = { total: number; ready: number; running: boolean; failed: number }
+
 async function j<T>(r: Response): Promise<T> {
   if (!r.ok) {
     let msg = `${r.status}`
@@ -38,6 +40,9 @@ export const api = {
   status: () => cached<{ llm: boolean }>('/api/status'),
   unit: (id: string) => get<UnitPayload>(`/api/units/${id}`),
   examples: (id: string, page = 0) => get<{ items: Example[]; total: number; more: boolean }>(`/api/units/${id}/examples?n=8&page=${page}`),
+  /** The unit's Hindi clips: how many are made; `loadAudio` makes the missing ones on the server. */
+  audioStatus: (id: string) => get<AudioStatus>(`/api/units/${id}/audio`),
+  loadAudio: (id: string) => post<AudioStatus>(`/api/units/${id}/audio`),
   round: (id: string) => post<Round>(`/api/units/${id}/round`),
   exam: (id: string) => post<Round>(`/api/units/${id}/exam`),
   review: () => get<Round>('/api/review'),
