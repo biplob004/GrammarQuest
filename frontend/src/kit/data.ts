@@ -4,12 +4,12 @@ import type { Tag, Tags, UIStrings } from './types'
 
 let tagCache: Record<string, Tag> | null = null
 
-/** Every tag (parts of speech, helpers, sentence roles) by its key. */
+/** Every tag (parts of speech, helpers, sentence roles, verb forms and noun kinds) by its key. */
 export function useTags(): Record<string, Tag> {
   const [t, setT] = useState(tagCache ?? {})
   useEffect(() => {
     if (tagCache) return
-    api.tags().then((x: Tags) => { tagCache = { ...x.pos, ...x.helpers, ...x.roles }; setT(tagCache) }).catch(() => {})
+    api.tags().then((x: Tags) => { tagCache = { ...x.pos, ...x.helpers, ...x.roles, ...x.forms }; setT(tagCache) }).catch(() => {})
   }, [])
   return t
 }

@@ -1,0 +1,41 @@
+# Unit 1.5 examples: parts tagged with their role, and the verb with its kind. state = state verb (no -ing), act = action verb. Sentences from school, friends and home.
+- {id: bdh-01, s: "{I}/S {have}/state {two brothers}/O .", note: "have = own is a state: not 'I am having'.", hi: "Have यहाँ state verb है, यानी हालत वाला verb। मेरे दो भाई हैं, ये कोई चलता काम नहीं, इसलिए I have, I am having नहीं।"}
+- {id: bdh-02, s: "{She}/S {has}/state {a pet parrot}/O .", note: "she takes has.", hi: "Has state verb है, पास होना एक हालत है। She के साथ have बनता है has: She has a pet parrot, उसके पास एक तोता है।"}
+- {id: bdh-03, s: "{Kabir}/S {knows}/state {all the answers}/O .", note: "know is a state: no -ing.", hi: "Knows state verb है। जानना दिमाग़ की हालत है, कोई काम नहीं जो होता दिखे। इसलिए knows, is knowing नहीं। Kabir एक लड़का है, he, इसलिए s लगता है।"}
+- {id: bdh-04, s: "{Riya}/S {is playing}/act {badminton}/O {now}/M .", note: "play is an action: -ing is fine.", hi: "Is playing action verb है। खेलना एक काम है, जिसे होते हुए देख सकते हैं, इसलिए ing लग सकता है। Now बताता है अभी।"}
+- {id: bdh-05, s: "{I}/S {am}/state {nine years old}/C .", note: "I takes am. Age uses be, not have.", hi: "Am state verb है, be का रूप। I के साथ हमेशा am. उम्र बताने के लिए be लगता है: I am nine years old. I have nine years गलत है।"}
+- {id: bdh-06, s: "{We}/S {are}/state {in the same class}/C .", note: "we takes are.", hi: "Are state verb है, be का रूप। We के साथ are आता है: We are in the same class, हम एक ही class में हैं।"}
+- {id: bdh-07, s: "{The kittens}/S {are}/state {very small}/C .", note: "plural subject → are.", hi: "Are state verb है। Kittens कई हैं, they जैसे, इसलिए are: The kittens are very small."}
+- {id: bdh-08, s: "{Meera}/S {likes}/state {chocolate cake}/O .", note: "like is a state.", hi: "Likes state verb है। पसंद होना मन की हालत है, काम नहीं। इसलिए likes, is liking नहीं। She के लिए s लगता है।"}
+- {id: bdh-09, s: "{We}/S {are having}/act {dinner}/O {now}/M .", note: "have = eat is an action: -ing is fine.", hi: "Are having action verb है। यहाँ have का मतलब खाना है, पास होना नहीं। खाना एक काम है, इसलिए are having ठीक है।"}
+- {id: bdh-10, s: "{Dad}/S {does}/act {the shopping}/O {on Sunday}/M .", note: "he takes does.", hi: "Does action verb है, do का रूप। Do यानी करना। Dad एक इंसान हैं, he जैसे, इसलिए does: Dad does the shopping on Sunday."}
+- {id: bdh-11, s: "{I}/S {do}/act {my homework}/O {after lunch}/M .", note: "I takes do.", hi: "Do action verb है, करना। I के साथ do: I do my homework after lunch, मैं खाने के बाद homework करता हूँ।"}
+- {id: bdh-12, s: "{My friends}/S {want}/state {a cricket match}/O .", note: "want is a state.", hi: "Want state verb है। चाहना मन की हालत है, इसलिए want, are wanting नहीं। Friends कई हैं, इसलिए s नहीं लगता।"}
+- {id: bdh-13, s: "{I}/S {need}/state {a new pencil}/O .", note: "need is a state.", hi: "Need state verb है। ज़रूरत होना एक हालत है, कोई काम नहीं। इसलिए I need, I am needing नहीं।"}
+- {id: bdh-14, s: "{Aarav}/S {is eating}/act {an apple}/O .", note: "eat is an action.", hi: "Is eating action verb है। खाना एक काम है, जो होता दिखता है। इसलिए is eating, अभी खा रहा है।"}
+- {id: bdh-15, s: "{This bag}/S {belongs}/state {to Diya}/M .", note: "belong is a state.", hi: "Belongs state verb है। किसी का होना एक हालत है। इसलिए belongs, is belonging नहीं: This bag belongs to Diya, ये bag Diya का है।"}
+- {id: bdh-16, s: "{The baby}/S {is sleeping}/act .", note: "sleep is an action you can see.", hi: "Is sleeping action verb है। सोना एक काम है जो आप होते देख सकते हैं, इसलिए ing ठीक है: The baby is sleeping."}
+- {id: bdh-17, s: "{I}/S {understand}/state {the story}/O .", note: "understand is a state.", hi: "Understand state verb है। समझ आना दिमाग़ की हालत है, इसलिए I understand, I am understanding नहीं।"}
+- {id: bdh-18, s: "{Grandpa}/S {has}/state {a long white beard}/O .", note: "has = owns, a state.", hi: "Has state verb है। Grandpa की दाढ़ी है, ये एक हालत है। He के साथ has आता है।"}
+- {id: bdh-19, s: "{The children}/S {are having}/act {fun}/O .", note: "have fun is an action.", hi: "Are having action verb है। Have fun यानी मज़े करना, ये एक काम है, इसलिए ing ठीक है।"}
+- {id: bdh-20, s: "{You}/S {are}/state {my best friend}/C .", note: "you always takes are.", hi: "Are state verb है। You के साथ हमेशा are आता है, एक इंसान हो तब भी: You are my best friend."}
+- {id: bdh-21, s: "{It}/S {is}/state {very hot}/C {today}/M .", note: "it takes is.", hi: "Is state verb है, be का रूप। It के साथ is: It is very hot today, आज बहुत गर्मी है।"}
+- {id: bdh-22, s: "{Rohan and Kabir}/S {are}/state {cousins}/C .", note: "two people = they → are.", hi: "Are state verb है। Rohan and Kabir दो लोग हैं, यानी they, इसलिए are, is नहीं।"}
+- {id: bdh-23, s: "{Mom}/S {is cooking}/act {rajma}/O .", note: "cook is an action.", hi: "Is cooking action verb है। खाना बनाना एक काम है जो होता दिखता है, इसलिए is cooking ठीक है।"}
+- {id: bdh-24, s: "{I}/S {love}/state {my grandma}/O .", note: "love is a state.", hi: "Love state verb है। प्यार मन की हालत है, कोई काम नहीं जो होता दिखे। इसलिए I love, I am loving नहीं।"}
+- {id: bdh-25, s: "{Diya}/S {remembers}/state {my birthday}/O .", note: "remember is a state.", hi: "Remembers state verb है। याद होना दिमाग़ की हालत है, इसलिए remembers, is remembering नहीं। She के लिए s."}
+- {id: bdh-26, s: "{We}/S {have}/state {a test}/O {tomorrow}/M .", note: "have a test (on our timetable) is a state.", hi: "Have यहाँ state verb है। कल हमारा test है, ये एक तय बात है, कोई चलता काम नहीं। We के साथ have."}
+- {id: bdh-27, s: "{Kabir}/S {is having}/act {a shower}/O .", note: "have a shower = an action.", hi: "Is having action verb है। Have a shower यानी नहाना, ये एक काम है, इसलिए is having ठीक है।"}
+- {id: bdh-28, s: "{The soup}/S {smells}/state {nice}/C .", note: "smell here = how it is: a state.", hi: "Smells यहाँ state verb है। Soup की खुशबू कैसी है, ये हालत है, कोई काम नहीं। इसलिए smells, is smelling नहीं।"}
+- {id: bdh-29, s: "{Moti}/S {is smelling}/act {my shoes}/O .", note: "smell here = sniff: an action.", hi: "Is smelling action verb है। Moti जूते सूँघ रहा है, ये काम आप होते देख सकते हैं, इसलिए ing ठीक है।"}
+- {id: bdh-30, s: "{She}/S {does}/act {yoga}/O {every morning}/M .", note: "she takes does.", hi: "Does action verb है, do का रूप। She के साथ does आता है: She does yoga every morning."}
+- {id: bdh-31, s: "{Our school}/S {has}/state {a big library}/O .", note: "it (our school) takes has.", hi: "Has state verb है, यहाँ पास होना। Our school एक है, it जैसा, इसलिए has: Our school has a big library."}
+- {id: bdh-32, s: "{I}/S {was}/state {sick}/C {yesterday}/M .", note: "past of am/is: was.", hi: "Was state verb है, am और is का बीता हुआ रूप। I के साथ yesterday में was: I was sick yesterday."}
+- {id: bdh-33, s: "{They}/S {were}/state {at the zoo}/C {last Sunday}/M .", note: "past of are: were.", hi: "Were state verb है, are का बीता हुआ रूप। They के साथ बीते समय में were: They were at the zoo last Sunday."}
+- {id: bdh-34, s: "{Rohan}/S {is writing}/act {a letter}/O .", note: "write is an action.", hi: "Is writing action verb है। लिखना एक काम है जो होता दिखता है, इसलिए is writing ठीक है।"}
+- {id: bdh-35, s: "{My sister}/S {hates}/state {spiders}/O .", note: "hate is a state.", hi: "Hates state verb है। नफ़रत या डर मन की हालत है, इसलिए hates, is hating नहीं। She के लिए s."}
+- {id: bdh-36, s: "{We}/S {do}/act {a puzzle}/O {every evening}/M .", note: "we takes do.", hi: "Do action verb है। We के साथ do: We do a puzzle every evening."}
+- {id: bdh-37, s: "{I}/S {believe}/state {you}/O .", note: "believe is a state.", hi: "Believe state verb है। यक़ीन होना मन की हालत है, इसलिए I believe you, I am believing नहीं।"}
+- {id: bdh-38, s: "{The boys}/S {are flying}/act {kites}/O {on the roof}/M .", note: "fly is an action.", hi: "Are flying action verb है। पतंग उड़ाना एक काम है जो होता दिखता है, इसलिए are flying ठीक है।"}
+- {id: bdh-39, s: "{He}/S {is}/state {scared}/C {of the dark}/M .", note: "he takes is.", hi: "Is state verb है। डर लगना एक हालत है। He के साथ is: He is scared of the dark."}
+- {id: bdh-40, s: "{Meera}/S {is having}/act {a birthday party}/O {on Friday}/M .", note: "have a party = an action.", hi: "Is having action verb है। Party करना एक काम है, इसलिए is having ठीक है। Meera Friday को party कर रही है।"}

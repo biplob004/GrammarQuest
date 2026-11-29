@@ -12,11 +12,11 @@ levels:
       - {id: "1.2", title: "Adjective and adverb", hint: "Words that describe: good or well?", compare: adjective · adverb, folder: 1.2-describing-words}
       - {id: "1.3", title: "Preposition, conjunction, interjection", hint: "Small linking words: after, and, but, oops", compare: preposition · conjunction · interjection, folder: 1.3-linking-words}
       - {id: "1.4", title: "Word order", hint: "Who + does + what: the order of an English sentence", compare: subject · verb · object, folder: 1.4-sentence-skeleton}
-      - {id: "1.5", title: "Be, do and have", hint: "When to say am / is, do or have", compare: state verbs · action verbs}
-      - {id: "1.6", title: "Present simple or continuous", hint: "“I work” or “I am working”?", compare: present simple · present continuous}
-      - {id: "1.7", title: "Past and future", hint: "Yesterday I did, tomorrow I will", compare: past simple · will · going to}
-      - {id: "1.8", title: "Questions and negatives", hint: "Do you…? I don’t…", compare: questions · negatives}
-      - {id: "1.9", title: "Countable and uncountable nouns", hint: "Two pencils, some homework", compare: countable · uncountable}
+      - {id: "1.5", title: "Be, do and have", hint: "When to say am / is, do or have", compare: state verbs · action verbs, folder: 1.5-be-do-have}
+      - {id: "1.6", title: "Present simple or continuous", hint: "“I play” or “I am playing”?", compare: present simple · present continuous, folder: 1.6-now-or-always}
+      - {id: "1.7", title: "Past and future", hint: "Yesterday I did, tomorrow I will", compare: past simple · will · going to, folder: 1.7-past-and-future}
+      - {id: "1.8", title: "Questions and negatives", hint: "Do you…? I don’t…", compare: questions · negatives, folder: 1.8-questions-and-negatives}
+      - {id: "1.9", title: "Countable and uncountable nouns", hint: "Two pencils, some homework", compare: countable · uncountable, folder: 1.9-count-or-not}
   - n: 2
     name: Core grammar
     subtitle: time, precision and the little words

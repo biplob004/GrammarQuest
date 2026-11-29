@@ -5,7 +5,7 @@ export type Sent = { text: string; tokens: Token[]; audio: string | null }
 export type Hi = { text: string; audio: string | null }
 
 export type Tag = { name: string; short: string; colour: string; icon: string; ask: string; job: string; job_hi: string; ask_hi: string }
-export type Tags = { pos: Record<string, Tag>; helpers: Record<string, Tag>; roles: Record<string, Tag> }
+export type Tags = { pos: Record<string, Tag>; helpers: Record<string, Tag>; roles: Record<string, Tag>; forms?: Record<string, Tag> }
 
 // ---- lesson blocks ----
 /** mode 'spot': tap the wrong words (wrong_words are indices into words); 'order': same words, wrong order */
@@ -17,7 +17,19 @@ export type PairsBlock = { type: 'pairs'; title: string; note: string; items: { 
 export type TrapsBlock = { type: 'traps'; title: string; items: { wrong: string; right: string; why: string; hi: Hi }[] }
 export type MachineBlock = { type: 'machine'; title: string; note: string; chunks: Token[]; hi?: Hi }
 export type L1OrderBlock = { type: 'l1order'; title: string; hindi: Sent; english: Sent; note: string; hi?: Hi }
+/** pick a subject; every column shows its verb form (am / is / are, have / has…) */
+export type ChooserBlock = { type: 'chooser'; title: string; note: string; subjects: string[]; columns: { label: string; forms: Record<string, string>; after: string }[]; hi?: Hi }
+export type When = 'habit' | 'now' | 'past' | 'future' | 'plan'
+/** place each sentence on a time line */
+export type TimelineBlock = { type: 'timeline'; title: string; note: string; items: { s: Sent; when: When; hi: Hi }[]; hi?: Hi }
+/** cards that flip through a word's forms */
+export type MorphBlock = { type: 'morph'; title: string; note: string; labels: string[]; items: { steps: string[] }[]; hi?: Hi }
+/** one sentence as a statement, a question and a negative */
+export type FlipBlock = { type: 'flip'; title: string; note: string; items: { statement: Sent; question: Sent; negative: Sent; hi: Hi }[]; hi?: Hi }
+/** + adds one more: countable nouns turn plural, uncountable ones are measured */
+export type CounterBlock = { type: 'counter'; title: string; note: string; items: { word: string; tag: string; plural: string; measure: string; measures: string; hi: Hi }[]; hi?: Hi }
 export type Block = HookBlock | RuleBlock | LensesBlock | SwapBlock | PairsBlock | TrapsBlock | MachineBlock | L1OrderBlock
+  | ChooserBlock | TimelineBlock | MorphBlock | FlipBlock | CounterBlock
 
 // ---- questions ----
 type Base = { id: string; gid: string; unit: string; skill: string; why: string; hi: Hi; /** what to do, in Hindi */ task_hi: Hi
@@ -43,7 +55,7 @@ export type Strength = { key: string; strength: number; n: number; seen: number 
 export type UnitStatus = { status: number; exam_today?: boolean; unlocked: boolean; seen: number; total: number; due: number; strength: Strength[] }
 export type UnitPayload = {
   id: string; slug: string; level: number; title: string; subtitle: string
-  taxonomy: 'pos' | 'roles'; compare: string[]; intro: Hi
+  taxonomy: 'pos' | 'roles' | 'forms'; compare: string[]; intro: Hi
   goal: string; can_do: string[]; goal_hi: Hi
   teach: Teach
   steps: { hook: Block[]; concept: Block[]; compare: Block[] }

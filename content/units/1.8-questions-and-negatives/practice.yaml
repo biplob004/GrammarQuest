@@ -1,0 +1,112 @@
+# Unit 1.8 practice bank: about 100 questions; a round draws 10. Sentences come from school, friends and home.
+# ---- helper, not, or main verb? ----
+- {id: role-01, type: job, s: "[Do] you like puzzles?", answer: aux, why: "do brings the question.", hi: "सही जवाब है helper verb. Do सवाल बनाने के लिए आगे आया है, असली काम like है।"}
+- {id: role-02, type: job, s: "Do you [like] puzzles?", answer: V, why: "like is the real action.", hi: "सही जवाब है verb. Like असली काम वाला शब्द है, पसंद करना। Do बस मदद करता है।"}
+- {id: role-03, type: job, s: "She does [not] eat meat.", answer: neg, why: "not says no.", hi: "सही जवाब है not word. Not sentence को ना वाला बनाता है, does के ठीक बाद।"}
+- {id: role-04, type: job, s: "[Is] Rohan your cousin?", answer: aux, why: "is moves to the front.", hi: "सही जवाब है helper verb. Is सवाल के लिए सबसे आगे आया है।"}
+- {id: role-05, type: job, s: "Did you [see] my kite?", answer: V, why: "see is the real action.", hi: "सही जवाब है verb. See असली काम है, देखना। Did ने बीता समय बताया।"}
+- {id: role-06, type: job, s: "We are [not] late.", answer: neg, why: "not after are.", hi: "सही जवाब है not word. Not, are के ठीक बाद ना बनाता है।"}
+- {id: role-07, type: job, s: "[Does] your cat bite?", answer: aux, why: "does for it.", hi: "सही जवाब है helper verb. Does, it के लिए, सवाल बनाने को आगे आया।"}
+- {id: role-08, type: job, s: "Where does Diya [live]?", answer: V, why: "live is the real action.", hi: "सही जवाब है verb. Live असली काम है, रहना।"}
+- {id: role-09, type: job, s: "[Did] Kabir win the race?", answer: aux, why: "did for a past question.", hi: "सही जवाब है helper verb. Did बीती बात के सवाल के लिए आगे आया।"}
+- {id: role-10, type: job, s: "I will [not] forget.", answer: neg, why: "not after will.", hi: "सही जवाब है not word. Will के बाद not, यानी won't."}
+- {id: role-11, type: job, s: "What [are] you eating?", answer: aux, why: "helper after the question word.", hi: "सही जवाब है helper verb. What के ठीक बाद helper are आता है।"}
+- {id: role-12, type: job, s: "Are you [crying]?", answer: V, why: "crying is the action.", hi: "सही जवाब है verb. Crying असली काम है, रोना।"}
+- {id: role-13, type: job, s: "Meera did [not] bring her bottle.", answer: neg, why: "not after did.", hi: "सही जवाब है not word. Did के बाद not, ना वाली बात।"}
+- {id: role-14, type: job, s: "[Will] you help me?", answer: aux, why: "will moves to the front.", hi: "सही जवाब है helper verb. Will सवाल के लिए सबसे आगे आया।"}
+- {id: role-15, type: job, s: "Does Aarav [play] the flute?", answer: V, why: "play is the action, plain after does.", hi: "सही जवाब है verb. Play असली काम है, और does के बाद सादा रूप में।"}
+- {id: role-16, type: job, s: "Why [did] you leave early?", answer: aux, why: "did after why.", hi: "सही जवाब है helper verb. Why के ठीक बाद did आता है।"}
+- {id: role-17, type: job, s: "They do [not] watch TV at night.", answer: neg, why: "not after do.", hi: "सही जवाब है not word. Do के बाद not, यानी don't."}
+- {id: role-18, type: job, s: "[Are] the mangoes ripe?", answer: aux, why: "are moves to the front.", hi: "सही जवाब है helper verb. Are सवाल के लिए आगे आया।"}
+- {id: role-19, type: job, s: "Can you [whistle]?", answer: V, why: "whistle is the action.", hi: "सही जवाब है verb. Whistle असली काम है, सीटी बजाना। Can helper है।"}
+- {id: role-20, type: job, s: "It is [not] my bag.", answer: neg, why: "not after is.", hi: "सही जवाब है not word. Is के बाद not, यानी isn't."}
+- {id: role-21, type: job, s: "Where [is] the library?", answer: aux, why: "is after where.", hi: "सही जवाब है helper verb. Where के ठीक बाद is, फिर the library."}
+- {id: role-22, type: job, s: "What did Grandma [cook]?", answer: V, why: "cook is the action.", hi: "सही जवाब है verb. Cook असली काम है, did के बाद सादा।"}
+- {id: role-23, type: job, s: "[Do] your parents know?", answer: aux, why: "do for they.", hi: "सही जवाब है helper verb. Your parents यानी they, इसलिए do."}
+- {id: role-24, type: job, s: "Did the bell [ring]?", answer: V, why: "ring is the action.", hi: "सही जवाब है verb. Ring असली काम है, did के बाद सादा, rang नहीं।"}
+# ---- tap the helper / the not ----
+- {id: hl-01, type: highlight, s: "{Does}/aux {Riya}/S {like}/V {pizza}/O ?", find: aux, why: "does is the helper.", hi: "Helper verb है does. सवाल बनाने के लिए सबसे आगे आया।"}
+- {id: hl-02, type: highlight, s: "{I}/S {do}/aux {not}/neg {know}/V {the answer}/O .", find: neg, why: "not is the no word.", hi: "Not word है not, do के ठीक बाद।"}
+- {id: hl-03, type: highlight, s: "{Where}/M {are}/aux {you}/S {going}/V ?", find: aux, why: "are after where.", hi: "Helper verb है are, where के ठीक बाद।"}
+- {id: hl-04, type: highlight, s: "{Kabir}/S {did}/aux {not}/neg {bring}/V {his lunch}/O .", find: neg, why: "not after did.", hi: "Not word है not, did के ठीक बाद।"}
+- {id: hl-05, type: highlight, s: "{Will}/aux {the shop}/S {be}/V {open}/C ?", find: aux, why: "will moved to the front.", hi: "Helper verb है will, सवाल में सबसे आगे।"}
+- {id: hl-06, type: highlight, s: "{She}/S {is}/aux {not}/neg {feeling}/V {well}/C .", find: neg, why: "not after is.", hi: "Not word है not, is के ठीक बाद।"}
+- {id: hl-07, type: highlight, s: "{What}/O {did}/aux {you}/S {have}/V {for dinner}/M ?", find: aux, why: "did after what.", hi: "Helper verb है did, what के ठीक बाद।"}
+- {id: hl-08, type: highlight, s: "{We}/S {will}/aux {not}/neg {make}/V {a noise}/O .", find: neg, why: "not after will.", hi: "Not word है not, will के ठीक बाद।"}
+# ---- which helper starts the question? ----
+- {id: gap-01, type: gap, s: "___ you like chocolate?", options: [Do, Does, Are], answer: Do, skill: q, why: "you + like → Do.", hi: "सही जवाब है Do. You के साथ do, और like एक काम है।"}
+- {id: gap-02, type: gap, s: "___ Riya play the piano?", options: [Does, Do, Is], answer: Does, skill: q, why: "she → Does.", hi: "सही जवाब है Does. Riya यानी she, इसलिए does."}
+- {id: gap-03, type: gap, s: "___ you tired?", options: [Are, Do, Does], answer: Are, skill: q, why: "tired → be.", hi: "सही जवाब है Are. Tired कोई काम नहीं, हालत है, You are tired, इसलिए Are you tired?"}
+- {id: gap-04, type: gap, s: "___ Kabir go to the party yesterday?", options: [Did, Does, Was], answer: Did, skill: q, why: "yesterday + go → Did.", hi: "सही जवाब है Did. Yesterday बीता समय है, और go एक काम है, इसलिए Did."}
+- {id: gap-05, type: gap, s: "___ it cold outside?", options: [Is, Does, Do], answer: Is, skill: q, why: "cold → be.", hi: "सही जवाब है Is. It is cold, इसलिए सवाल में Is it cold?"}
+- {id: gap-06, type: gap, s: "___ your brothers play cricket?", options: [Do, Does, Are], answer: Do, skill: q, why: "they → Do.", hi: "सही जवाब है Do. Your brothers यानी they, इसलिए do."}
+- {id: gap-07, type: gap, s: "___ the children sleeping?", options: [Are, Do, Is], answer: Are, skill: q, why: "sleeping → are + -ing.", hi: "सही जवाब है Are. Sleeping ing वाला है, उसके साथ are, और children यानी they."}
+- {id: gap-08, type: gap, s: "___ you at school yesterday?", options: [Were, Did, Are], answer: Were, skill: q, why: "past of are → were.", hi: "सही जवाब है Were. At school एक जगह है, कोई काम नहीं, और बात बीती है, इसलिए were."}
+- {id: gap-09, type: gap, s: "___ Grandma make laddoos for Diwali?", options: [Did, Was, Is], answer: Did, skill: q, why: "past + make → Did.", hi: "सही जवाब है Did. Make एक काम है, और Diwali बीत चुकी, इसलिए Did."}
+- {id: gap-10, type: gap, s: "___ you come to my birthday party next week?", options: [Will, Did, Are], answer: Will, skill: q, why: "next week → will.", hi: "सही जवाब है Will. Next week आगे की बात है, इसलिए will."}
+# ---- the question word comes first ----
+- {id: gap-11, type: gap, s: "What ___ you doing?", options: [are, do, is], answer: are, skill: wh, why: "doing → are.", hi: "सही जवाब है are. Doing ing वाला है, you के साथ are: What are you doing?"}
+- {id: gap-12, type: gap, s: "Where ___ your uncle live?", options: [does, do, is], answer: does, skill: wh, why: "he + live → does.", hi: "सही जवाब है does. Your uncle यानी he, और live एक काम है, इसलिए does."}
+- {id: gap-13, type: gap, s: "Why ___ you late today?", options: [are, do, did], answer: are, skill: wh, why: "late → be.", hi: "सही जवाब है are. Late हालत है, you are late, इसलिए Why are you late?"}
+- {id: gap-14, type: gap, s: "What ___ you eat for breakfast?", options: [did, are, was], answer: did, skill: wh, why: "past + eat → did.", hi: "सही जवाब है did. Eat एक काम है, breakfast हो चुका, इसलिए did."}
+- {id: gap-15, type: gap, s: "When ___ the school bus come?", options: [does, do, is], answer: does, skill: wh, why: "it + come → does.", hi: "सही जवाब है does. The bus यानी it, और come एक काम है।"}
+- {id: gap-16, type: gap, s: "How ___ you make this card?", options: [did, were, does], answer: did, skill: wh, why: "past + make → did.", hi: "सही जवाब है did. Card बन चुका, बीती बात, इसलिए did."}
+- {id: gap-17, type: gap, s: "Who ___ your class teacher?", options: [is, does, do], answer: is, skill: wh, why: "Who is…?", hi: "सही जवाब है is. Teacher कौन है, ये पहचान की बात है, कोई काम नहीं, इसलिए is."}
+- {id: gap-18, type: gap, s: "Where ___ my shoes?", options: [are, is, do], answer: are, skill: wh, why: "shoes → are.", hi: "सही जवाब है are. Shoes कई हैं, इसलिए are."}
+# ---- saying no ----
+- {id: gap-19, type: gap, s: "I ___ like spinach.", options: [don't, doesn't, no], answer: don't, skill: neg, why: "I → don't.", hi: "सही जवाब है don't. I के साथ do not, यानी don't. No अकेला नहीं चलता।"}
+- {id: gap-20, type: gap, s: "Meera ___ have a bicycle.", options: [doesn't, don't, isn't], answer: doesn't, skill: neg, why: "she → doesn't.", hi: "सही जवाब है doesn't. Meera यानी she, इसलिए does not."}
+- {id: gap-21, type: gap, s: "We ___ go to school last Monday. It was a holiday.", options: [didn't, don't, weren't], answer: didn't, skill: neg, why: "past + go → didn't.", hi: "सही जवाब है didn't. Last Monday बीत गया, और go एक काम है, इसलिए didn't."}
+- {id: gap-22, type: gap, s: "The soup ___ hot.", options: [isn't, doesn't, don't], answer: isn't, skill: neg, why: "hot → be → isn't.", hi: "सही जवाब है isn't. Hot हालत है, the soup is hot, इसलिए ना में isn't."}
+- {id: gap-23, type: gap, s: "They ___ playing now.", options: [aren't, don't, isn't], answer: aren't, skill: neg, why: "they + -ing → aren't.", hi: "सही जवाब है aren't. Playing ing वाला है, they के साथ are, ना में aren't."}
+- {id: gap-24, type: gap, s: "I promise I ___ tell your secret.", options: [won't, don't, didn't], answer: won't, skill: neg, why: "a promise → won't.", hi: "सही जवाब है won't, यानी will not. वादा आगे के लिए है।"}
+- {id: gap-25, type: gap, s: "Kabir ___ at home yesterday.", options: [wasn't, didn't, isn't], answer: wasn't, skill: neg, why: "past of is → wasn't.", hi: "सही जवाब है wasn't. At home एक जगह है, कोई काम नहीं, और बात बीती है, इसलिए was not."}
+- {id: gap-26, type: gap, s: "My dog ___ like baths.", options: [doesn't, don't, isn't], answer: doesn't, skill: neg, why: "it → doesn't.", hi: "सही जवाब है doesn't. My dog यानी it, इसलिए does not."}
+# ---- the plain verb after does / did ----
+- {id: gap-27, type: gap, s: "Does Diya ___ the answer?", options: [know, knows, knew], answer: know, skill: plain, why: "does + plain verb.", hi: "सही जवाब है know. Does ने s ले लिया, इसलिए know सादा।"}
+- {id: gap-28, type: gap, s: "She doesn't ___ fish.", options: [eat, eats, ate], answer: eat, skill: plain, why: "doesn't + plain verb.", hi: "सही जवाब है eat. Doesn't के बाद सादा verb।"}
+- {id: gap-29, type: gap, s: "Did you ___ your grandma?", options: [call, called, calls], answer: call, skill: plain, why: "did + plain verb.", hi: "सही जवाब है call. Did ने बीता समय बताया, इसलिए call सादा।"}
+- {id: gap-30, type: gap, s: "We didn't ___ the bus.", options: [miss, missed, misses], answer: miss, skill: plain, why: "didn't + plain verb.", hi: "सही जवाब है miss. Didn't के बाद सादा verb, missed नहीं।"}
+# ---- sort ----
+- {id: sort-01, type: sort, words: ["does/aux", "did/aux", "not/neg", "play/V", "eat/V", "{n't}/neg"], why: "helpers, not, main verbs.", hi: "Does और did helper verbs हैं। Not और n't ना वाले शब्द हैं। Play और eat असली काम वाले verbs हैं।"}
+- {id: sort-02, type: sort, words: ["is/aux", "will/aux", "are/aux", "swim/V", "write/V", "sing/V"], why: "helpers vs main verbs.", hi: "Is, will, are helper verbs हैं, सवाल में आगे आते हैं। Swim, write, sing असली काम वाले verbs हैं।"}
+- {id: sort-03, type: sort, words: ["do/aux", "can/aux", "was/aux", "not/neg", "run/V", "draw/V"], why: "helpers, not, main verbs.", hi: "Do, can, was helper verbs हैं। Not ना वाला शब्द है। Run और draw असली काम हैं।"}
+# ---- fix the sentence ----
+- {id: fix-01, type: fix, wrong: "What you are doing?", accept: ["What are you doing?"], focus: aux, why: "question word, helper, subject.", hi: "What you are doing गलत है। What के बाद helper are, फिर you: What are you doing?", gem: "'What you are doing?' is word for word the Hindi order: तुम क्या कर रहे हो. In English the helper jumps over the subject: What are you doing?", gem_hi: "What you are doing बिल्कुल Hindi का क्रम है, तुम क्या कर रहे हो। English में helper, subject के ऊपर से कूदकर आगे आता है: What are you doing?"}
+- {id: fix-02, type: fix, wrong: "Why you are late?", accept: ["Why are you late?"], focus: aux, why: "helper before the subject.", hi: "Why you are late गलत है। Why के बाद are, फिर you: Why are you late?"}
+- {id: fix-03, type: fix, wrong: "She don't like milk.", accept: ["She doesn't like milk.", "She does not like milk."], focus: neg, why: "she → doesn't.", hi: "She don't गलत है। She के साथ doesn't: She doesn't like milk."}
+- {id: fix-04, type: fix, wrong: "Does he plays football?", accept: ["Does he play football?"], focus: V, why: "does + plain verb.", hi: "Does he plays गलत है। Does ने s ले लिया, इसलिए play सादा: Does he play football?", gem: "The -s can only be used once. In 'Does he play?' it has already jumped onto does, so play stays plain.", gem_hi: "S एक ही बार लगता है। Does he play में s पहले ही does पर चला गया, इसलिए play सादा रहता है।"}
+- {id: fix-05, type: fix, wrong: "I no like this colour.", accept: ["I don't like this colour.", "I do not like this colour.", "I don't like this color.", "I do not like this color."], focus: neg, why: "do + not.", hi: "I no like गलत है। ना के लिए helper और not: I don't like this colour."}
+- {id: fix-06, type: fix, wrong: "Where you live?", accept: ["Where do you live?"], focus: aux, why: "bring in do.", hi: "Where you live अधूरा है। Helper नहीं है, इसलिए do: Where do you live?"}
+- {id: fix-07, type: fix, wrong: "You are coming to the park?", accept: ["Are you coming to the park?"], focus: aux, why: "helper first.", hi: "You are coming? बस बात है, सवाल नहीं। सवाल में are आगे: Are you coming to the park?"}
+- {id: fix-08, type: fix, wrong: "Did you went to the fair?", accept: ["Did you go to the fair?"], focus: V, why: "did + plain verb.", hi: "Did you went गलत है। Did के बाद सादा verb: Did you go to the fair?"}
+- {id: fix-09, type: fix, wrong: "He not likes carrots.", accept: ["He doesn't like carrots.", "He does not like carrots."], focus: neg, why: "doesn't + plain verb.", hi: "He not likes गलत है। Not को helper चाहिए: He doesn't like carrots, और like सादा।"}
+- {id: fix-10, type: fix, wrong: "What your name is?", accept: ["What is your name?", "What's your name?"], focus: aux, why: "What + is + subject.", hi: "What your name is गलत है। What के बाद is, फिर your name: What is your name?"}
+- {id: fix-11, type: fix, wrong: "Riya doesn't has a pet.", accept: ["Riya doesn't have a pet.", "Riya does not have a pet."], focus: V, why: "doesn't + have.", hi: "Doesn't has गलत है। Doesn't के बाद सादा have: Riya doesn't have a pet."}
+- {id: fix-12, type: fix, wrong: "I am not agree.", accept: ["I don't agree.", "I do not agree.", "I disagree."], focus: neg, why: "agree is the verb → don't agree.", hi: "I am not agree गलत है। Agree खुद काम वाला verb है, इसलिए ना में do not: I don't agree."}
+- {id: fix-13, type: fix, wrong: "Do she play the violin?", accept: ["Does she play the violin?"], focus: aux, why: "she → does.", hi: "Do she गलत है। She के साथ does: Does she play the violin?"}
+- {id: fix-14, type: fix, wrong: "Where is going Kabir?", accept: ["Where is Kabir going?"], focus: aux, why: "helper, subject, verb.", hi: "Where is going Kabir गलत है। Helper is के बाद कौन, Kabir, फिर going: Where is Kabir going?"}
+- {id: fix-15, type: fix, wrong: "We didn't saw the elephant.", accept: ["We didn't see the elephant.", "We did not see the elephant."], focus: V, why: "didn't + plain verb.", hi: "Didn't saw गलत है। Didn't के बाद सादा see: We didn't see the elephant."}
+- {id: fix-16, type: fix, wrong: "They doesn't play here.", accept: ["They don't play here.", "They do not play here."], focus: neg, why: "they → don't.", hi: "They doesn't गलत है। They के साथ don't: They don't play here."}
+- {id: fix-17, type: fix, wrong: "Why you didn't come?", accept: ["Why didn't you come?", "Why did you not come?"], focus: aux, why: "Why + didn't + you.", hi: "Why you didn't come गलत है। Why के बाद helper didn't, फिर you: Why didn't you come?"}
+- {id: fix-18, type: fix, wrong: "Is your brother likes cricket?", accept: ["Does your brother like cricket?"], focus: aux, why: "likes is an action → Does + like.", hi: "Is your brother likes गलत है। Like एक काम वाला verb है, इसलिए सवाल में does, और like सादा: Does your brother like cricket?", gem: "Is goes with states and -ing (Is he happy? Is he playing?). For other verbs, ask with do or does: Does he like cricket?", gem_hi: "Is हालत या ing वाले के साथ आता है: Is he happy? Is he playing? बाकी काम वाले verbs के लिए do या does: Does he like cricket?"}
+- {id: fix-19, type: fix, wrong: "She is not knowing the way.", accept: ["She doesn't know the way.", "She does not know the way."], focus: neg, why: "know: doesn't know.", hi: "She is not knowing गलत है। Know के साथ ing नहीं लगता, इसलिए ना में does not: She doesn't know the way."}
+- {id: fix-20, type: fix, wrong: "What did you bought?", accept: ["What did you buy?"], focus: V, why: "did + plain verb.", hi: "Did you bought गलत है। Did के बाद सादा buy: What did you buy?"}
+# ---- build the question ----
+- {id: ord-01, type: order, tiles: ["you/S", "Are/aux", "hungry/C"], accept: ["Are you hungry"], why: "Helper, subject, the rest.", hi: "सवाल में पहले helper, Are. फिर कौन, you. फिर कैसे, hungry. तो: Are you hungry?"}
+- {id: ord-02, type: order, tiles: ["play/V", "Riya/S", "Does/aux", "chess/O"], accept: ["Does Riya play chess"], why: "Does + subject + plain verb.", hi: "पहले Does, फिर Riya, फिर सादा play, फिर chess. तो: Does Riya play chess?"}
+- {id: ord-03, type: order, tiles: ["doing/V", "What/O", "you/S", "are/aux"], accept: ["What are you doing"], why: "Question word, helper, subject, verb.", hi: "पहले What, फिर are, फिर you, फिर doing. तो: What are you doing?"}
+- {id: ord-04, type: order, tiles: ["go/V", "Did/aux", "they/S", "home/M"], accept: ["Did they go home"], why: "Did + subject + plain verb.", hi: "पहले Did, फिर they, फिर सादा go, फिर home. तो: Did they go home?"}
+- {id: ord-05, type: order, tiles: ["live/V", "do/aux", "Where/M", "you/S"], accept: ["Where do you live"], why: "Where + do + you + live.", hi: "पहले Where, फिर do, फिर you, फिर live. तो: Where do you live?"}
+- {id: ord-06, type: order, tiles: ["late/C", "you/S", "Why/M", "are/aux"], accept: ["Why are you late"], why: "Why + are + you + late.", hi: "पहले Why, फिर are, फिर you, फिर late. तो: Why are you late?"}
+- {id: ord-07, type: order, tiles: ["come/V", "Will/aux", "Kabir/S", "tomorrow/M"], accept: ["Will Kabir come tomorrow"], why: "Will + subject + verb + time.", hi: "पहले Will, फिर Kabir, फिर come, फिर tomorrow. तो: Will Kabir come tomorrow?"}
+- {id: ord-08, type: order, tiles: ["eat/V", "did/aux", "What/O", "you/S"], accept: ["What did you eat"], why: "What + did + you + plain verb.", hi: "पहले What, फिर did, फिर you, फिर सादा eat. तो: What did you eat?"}
+- {id: ord-09, type: order, tiles: ["{the bus}/S", "When/M", "come/V", "does/aux"], accept: ["When does the bus come"], why: "When + does + the bus + come.", hi: "पहले When, फिर does, फिर the bus, फिर come. तो: When does the bus come?"}
+- {id: ord-10, type: order, tiles: ["Is/aux", "{your sister}/C", "Meera/S"], accept: ["Is Meera your sister"], why: "Is + subject + the rest.", hi: "पहले Is, फिर Meera, फिर your sister. तो: Is Meera your sister?"}
+# ---- make it a question / say no ----
+- {id: tr-01, type: transform, prompt: "Make this a question.", prompt_hi: "इस sentence को सवाल बनाइए। Helper verb सबसे आगे लाइए, या do, does, did बुलाइए।", source: "Riya plays the piano.", accept: ["Does Riya play the piano?"], why: "Does + Riya + play.", hi: "Plays में helper नहीं, इसलिए does, और play सादा: Does Riya play the piano?"}
+- {id: tr-02, type: transform, prompt: "Make this a question.", prompt_hi: "इस sentence को सवाल बनाइए। Helper verb सबसे आगे लाइए, या do, does, did बुलाइए।", source: "You are ready for the test.", accept: ["Are you ready for the test?"], why: "are moves to the front.", hi: "Are पहले से है, उसे आगे लाइए: Are you ready for the test?"}
+- {id: tr-03, type: transform, prompt: "Make this a question.", prompt_hi: "इस sentence को सवाल बनाइए। Helper verb सबसे आगे लाइए, या do, does, did बुलाइए।", source: "They went to the zoo.", accept: ["Did they go to the zoo?"], why: "Did + they + go.", hi: "Went बीती बात है, इसलिए Did, और went वापस go: Did they go to the zoo?"}
+- {id: tr-04, type: transform, prompt: "Say no: make this negative.", prompt_hi: "इस sentence को ना वाला बनाइए। Helper के बाद not लगाइए, या don't, doesn't, didn't.", source: "Kabir likes carrots.", accept: ["Kabir doesn't like carrots.", "Kabir does not like carrots."], why: "doesn't + like.", hi: "He के साथ doesn't, और like सादा: Kabir doesn't like carrots."}
+- {id: tr-05, type: transform, prompt: "Say no: make this negative.", prompt_hi: "इस sentence को ना वाला बनाइए। Helper के बाद not लगाइए, या don't, doesn't, didn't.", source: "We saw the fireworks.", accept: ["We didn't see the fireworks.", "We did not see the fireworks."], why: "didn't + see.", hi: "बीती बात, इसलिए didn't, और saw वापस see: We didn't see the fireworks."}
+- {id: tr-06, type: transform, prompt: "Say no: make this negative.", prompt_hi: "इस sentence को ना वाला बनाइए। Helper के बाद not लगाइए, या don't, doesn't, didn't.", source: "The shop is open.", accept: ["The shop isn't open.", "The shop is not open."], why: "is + not.", hi: "Is पहले से है, उसके बाद not: The shop is not open, यानी isn't."}

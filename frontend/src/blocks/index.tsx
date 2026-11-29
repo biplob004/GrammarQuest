@@ -6,6 +6,7 @@ import { Icon } from '../kit/icons'
 import { sfx } from '../kit/sound'
 import { Button, Panel, Say, TagChip, TagTile } from '../kit/ui'
 import { useVoice } from '../kit/voice'
+import { ChooserView, CounterView, FlipView, MorphView, TimelineView } from './forms'
 import type {
   Block, HookBlock, L1OrderBlock, LensesBlock, MachineBlock, PairsBlock, RuleBlock, SwapBlock, Tag, TrapsBlock,
 } from '../kit/types'
@@ -23,11 +24,16 @@ export function BlockView({ b, tags }: { b: Block; tags: T }) {
     case 'traps': return <TrapsView b={b} />
     case 'machine': return <MachineView b={b} tags={tags} />
     case 'l1order': return <L1OrderView b={b} tags={tags} />
+    case 'chooser': return <ChooserView b={b} />
+    case 'timeline': return <TimelineView b={b} tags={tags} />
+    case 'morph': return <MorphView b={b} />
+    case 'flip': return <FlipView b={b} tags={tags} />
+    case 'counter': return <CounterView b={b} tags={tags} />
   }
 }
 
 /** A card's title and its Hindi explanation (the only explanation shown; English notes are not). */
-function Head({ title, hi }: { title: string; hi?: { text: string; audio: string | null } }) {
+export function Head({ title, hi }: { title: string; hi?: { text: string; audio: string | null } }) {
   return (
     <div className="flex flex-col gap-2">
       <div className="flex items-center gap-3">

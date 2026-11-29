@@ -1,0 +1,231 @@
+id: "1.5"
+slug: be-do-have
+level: 1
+title: "Be, do and have"
+subtitle: am / is / are, have / has and do / does change with who. Some verbs are a state, not an action, and never take -ing.
+taxonomy: forms
+compare: [state, act]
+intro_hi: "इस unit में हम तीन बहुत ज़रूरी verbs सीखेंगे: be यानी am, is, are; have यानी पास होना; और do यानी करना। साथ में ये भी सीखेंगे कि कुछ verbs कोई काम नहीं, बस हालत बताते हैं, और उनके साथ ing नहीं लगता।"
+goal: "Use am / is / are, have / has and do / does with the right subject, and tell a state verb (know, like, have a bike) from an action verb (play, eat, have lunch)."
+can_do:
+  - "Choose am, is or are, and have or has, for any subject"
+  - "Say I have two brothers and He knows the answer, never I am having or he is knowing"
+  - "Tell have a bike (a state) from having lunch (an action)"
+goal_hi: "इस unit के बाद आप हर subject के साथ सही am, is, are और have, has लगा पाएँगे। और आप पहचान पाएँगे कि कौन सा verb हालत बताता है, जैसे know, like, और कौन सा काम, जैसे play, eat."
+
+
+# Learn: what this unit teaches (Hindi audio), then coloured samples with a reason for every part,
+# then guided finds (tap the part, or Show answer). Hindi only: it must explain everything.
+teach:
+  intro:
+    hi: "नमस्ते! आज हम verbs को दो तरह से देखेंगे। कुछ verbs काम बताते हैं, जिसे आप होते हुए देख सकते हैं, जैसे play, खेलना, eat, खाना। इन्हें action verb कहते हैं। और कुछ verbs कोई काम नहीं, बस हालत बताते हैं, जैसे I know, मैं जानता हूँ, I like, मुझे पसंद है, I have a bike, मेरे पास cycle है। इन्हें state verb कहते हैं। State verb के साथ ing नहीं लगता। I am having two brothers गलत है, सही है I have two brothers. साथ में हम am, is, are, have, has और do, does भी सीखेंगे, जो कौन के हिसाब से बदलते हैं। अब रंगीन sentences देखिए और हर रंगीन हिस्से पर tap कीजिए।"
+  samples:
+    - s: "{I}/S {have}/state {two brothers}/O ."
+      why:
+        I: "यहाँ I subject है, यानी जिसके बारे में बात है, मैं।"
+        have: "यहाँ have एक state verb है। ये कोई काम नहीं बताता जो होता हुआ दिखे, बस बताता है मेरे पास क्या है। इसलिए ing नहीं लगता: I have, I am having नहीं।"
+        two brothers: "यहाँ two brothers object है, यानी क्या है मेरे पास? दो भाई।"
+      hi: "Hindi में कहते हैं मेरे दो भाई हैं। English में कहते हैं I have two brothers. Have यहाँ हालत बताता है, कोई चलता काम नहीं, इसलिए I am having two brothers गलत है।"
+    - s: "{Riya}/S {is playing}/act {cricket}/O {now}/M ."
+      why:
+        Riya: "यहाँ Riya subject है, खेलने वाली।"
+        is playing: "यहाँ is playing एक action verb है। खेलना एक काम है, जिसे आप होते हुए देख सकते हैं। Action verb के साथ ing लग सकता है: is playing, अभी खेल रही है।"
+        cricket: "यहाँ cricket object है। क्या खेल रही है? Cricket."
+        now: "यहाँ now more info है, यानी कब? अभी।"
+      hi: "Play एक action verb है, इसे होते हुए देख सकते हैं। इसलिए is playing ठीक है: Riya अभी cricket खेल रही है।"
+    - s: "{Kabir}/S {knows}/state {the answer}/O ."
+      why:
+        Kabir: "यहाँ Kabir subject है, जानने वाला।"
+        knows: "यहाँ knows एक state verb है। जानना कोई काम नहीं जो होता दिखे, ये दिमाग़ की हालत है। इसलिए knows, is knowing नहीं। He के लिए आख़िर में s लगता है, knows."
+        the answer: "यहाँ the answer object है। क्या जानता है? जवाब।"
+      hi: "Hindi में कहते हैं Kabir जवाब जानता है, इसलिए लगता है is knowing बोलें। पर know एक state verb है, इसके साथ ing नहीं लगता: Kabir knows the answer."
+    - s: "{She}/S {is}/state {my best friend}/C ."
+      why:
+        She: "यहाँ she subject है, वो।"
+        is: "यहाँ is एक state verb है। ये be का रूप है। Be कोई काम नहीं बताता, बस बताता है कोई कौन है या कैसा है। He, she, it और एक नाम के साथ is आता है।"
+        my best friend: "यहाँ my best friend complement है, यानी is के बाद वाला हिस्सा, जो बताए वो कौन है।"
+      hi: "Be के तीन रूप हैं: I के साथ am, he, she, it के साथ is, और you, we, they के साथ are. She is my best friend."
+    - s: "{We}/S {are having}/act {lunch}/O {in the garden}/M ."
+      why:
+        We: "यहाँ we subject है, हम।"
+        are having: "यहाँ are having एक action verb है। Have का मतलब यहाँ पास होना नहीं, खाना है। खाना एक काम है, इसलिए ing लग सकता है: are having lunch, खाना खा रहे हैं।"
+        lunch: "यहाँ lunch object है। क्या खा रहे हैं? दोपहर का खाना।"
+        in the garden: "यहाँ in the garden more info है, कहाँ? बगीचे में।"
+      hi: "Have के दो काम हैं। I have a bike में पास होना, ये state है, ing नहीं। We are having lunch में खाना, ये action है, इसलिए ing ठीक है।"
+    - s: "{Meera}/S {likes}/state {mangoes}/O ."
+      why:
+        Meera: "यहाँ Meera subject है।"
+        likes: "यहाँ likes एक state verb है। पसंद होना मन की हालत है, कोई काम नहीं। इसलिए likes, is liking नहीं। She के लिए s लगता है।"
+        mangoes: "यहाँ mangoes object है। क्या पसंद है? आम।"
+      hi: "Like, love, want और need, ये सब मन की हालत बताते हैं, इसलिए state verbs हैं। Meera likes mangoes, Meera is liking mangoes नहीं।"
+    - s: "{Dad}/S {does}/act {the dishes}/O {every night}/M ."
+      why:
+        Dad: "यहाँ Dad subject है, काम करने वाले।"
+        does: "यहाँ does एक action verb है, do का रूप। Do यानी करना, ये एक काम है। He, she और एक इंसान के नाम के साथ do बनता है does."
+        the dishes: "यहाँ the dishes object है। क्या करते हैं? बर्तन धोने का काम।"
+        every night: "यहाँ every night more info है, कब? हर रात।"
+      hi: "Do के दो रूप हैं: I, you, we, they के साथ do, और he, she, it के साथ does. Dad does the dishes every night, Papa हर रात बर्तन धोते हैं।"
+    - s: "{They}/S {are}/state {in class four}/C ."
+      why:
+        They: "यहाँ they subject है, वो सब।"
+        are: "यहाँ are एक state verb है, be का रूप। They, we और you के साथ are आता है। ये कोई काम नहीं, बस बताता है वो कहाँ हैं।"
+        in class four: "यहाँ in class four complement है, यानी are के बाद वाला हिस्सा, जो बताए वो किस class में हैं।"
+      hi: "They के साथ are: They are in class four. They is गलत है।"
+  find:
+    - s: "{Aarav}/S {wants}/state {a new football}/O ."
+      find: state
+      hint_hi: "State verb यानी हालत वाला verb, कोई काम नहीं। यहाँ कौन सा शब्द मन की हालत बताता है, चाहना?"
+      why:
+        Aarav: "यहाँ Aarav subject है।"
+        wants: "यहाँ wants state verb है। चाहना मन की हालत है, कोई काम नहीं जो होता दिखे। इसलिए wants, is wanting नहीं।"
+        a new football: "यहाँ a new football object है, क्या चाहिए?"
+      hi: "Wants state verb है, क्योंकि चाहना एक हालत है। He के लिए s: Aarav wants a new football."
+    - s: "{The children}/S {are running}/act {in the park}/M ."
+      find: act
+      hint_hi: "Action verb यानी ऐसा काम जिसे होते हुए देख सकें। बच्चे क्या कर रहे हैं?"
+      why:
+        The children: "यहाँ the children subject है।"
+        are running: "यहाँ are running action verb है। दौड़ना एक काम है, आप देख सकते हैं, इसलिए ing लग सकता है।"
+        in the park: "यहाँ in the park more info है, कहाँ?"
+      hi: "Are running action verb है, दौड़ना होता हुआ दिखता है, इसलिए are running ठीक है।"
+    - s: "{I}/S {understand}/state {the sum}/O {now}/M ."
+      find: state
+      hint_hi: "समझ आना मन की हालत है या हाथ से किया काम? हालत वाला verb ढूँढिए।"
+      why:
+        I: "यहाँ I subject है।"
+        understand: "यहाँ understand state verb है। समझ आना दिमाग़ की हालत है, कोई काम नहीं जो होता दिखे। Now हो तब भी I understand, I am understanding नहीं।"
+        the sum: "यहाँ the sum object है, क्या समझ आया? सवाल।"
+        now: "यहाँ now more info है, कब? अब।"
+      hi: "Understand state verb है। Now आने पर भी ing नहीं लगता: I understand the sum now."
+    - s: "{Grandma}/S {is making}/act {laddoos}/O {for Diwali}/M ."
+      find: act
+      hint_hi: "Grandma क्या कर रही हैं? वो काम वाला हिस्सा ढूँढिए जिसे आप देख सकें।"
+      why:
+        Grandma: "यहाँ Grandma subject है।"
+        is making: "यहाँ is making action verb है। बनाना एक काम है, जो होता हुआ दिखता है।"
+        laddoos: "यहाँ laddoos object है, क्या बना रही हैं?"
+        for Diwali: "यहाँ for Diwali more info है, किसके लिए? दिवाली के लिए।"
+      hi: "Is making action verb है। Grandma दिवाली के लिए लड्डू बना रही हैं, ये काम होता हुआ दिखता है।"
+    - s: "{My puppy}/S {has}/state {a red ball}/O ."
+      find: state
+      hint_hi: "यहाँ have का मतलब है पास होना। पास होना काम है या हालत?"
+      why:
+        My puppy: "यहाँ my puppy subject है।"
+        has: "यहाँ has state verb है। पास होना एक हालत है। It के लिए have बनता है has."
+        a red ball: "यहाँ a red ball object है, क्या है उसके पास?"
+      hi: "Has state verb है, यहाँ इसका मतलब पास होना है। He, she, it के साथ has: My puppy has a red ball."
+    - s: "{Diya}/S {is having}/act {a bath}/O ."
+      find: act
+      hint_hi: "यहाँ have का मतलब पास होना नहीं, नहाना है। नहाना एक काम है। वो हिस्सा ढूँढिए।"
+      why:
+        Diya: "यहाँ Diya subject है।"
+        is having: "यहाँ is having action verb है। Have a bath यानी नहाना, ये एक काम है, इसलिए is having ठीक है।"
+        a bath: "यहाँ a bath object है।"
+      hi: "Is having action verb है, क्योंकि यहाँ have का मतलब नहाना है, पास होना नहीं। काम के साथ ing लग सकता है।"
+    - s: "{You}/S {are}/state {very kind}/C ."
+      find: state
+      hint_hi: "Be के रूप, am, is, are, कोई काम नहीं बताते, बस बताते हैं कोई कैसा है। यहाँ वो शब्द ढूँढिए।"
+      why:
+        You: "यहाँ you subject है।"
+        are: "यहाँ are state verb है, be का रूप। You के साथ हमेशा are आता है, एक इंसान हो तब भी।"
+        very kind: "यहाँ very kind complement है, are के बाद, बताता है तुम कैसे हो।"
+      hi: "Are state verb है, be का रूप। You के साथ are: You are very kind."
+    - s: "{Rohan}/S {does}/act {his homework}/O {after school}/M ."
+      find: act
+      hint_hi: "Do यानी करना। Rohan क्या करता है? वो काम वाला हिस्सा ढूँढिए।"
+      why:
+        Rohan: "यहाँ Rohan subject है।"
+        does: "यहाँ does action verb है, do का रूप। He के साथ do बनता है does."
+        his homework: "यहाँ his homework object है, क्या करता है?"
+        after school: "यहाँ after school more info है, कब? school के बाद।"
+      hi: "Does action verb है, करना एक काम है। Rohan एक लड़का है, यानी he, इसलिए does, do नहीं।"
+
+hook:
+  - type: hook
+    wrong: "I am having two brothers and my sister is knowing karate."
+    question: "Two verbs here sound like Hindi. Which ones are wrong?"
+    question_hi: "इस sentence में दो verbs Hindi की तरह बोले गए हैं। जो दो हिस्से गलत लगें, उन पर tap कीजिए, फिर Check my guess दबाइए।"
+    right: "I have two brothers and my sister knows karate."
+    spot: [am, having, is, knowing]
+    why: "have (own) and know are states, not actions, so they never take -ing: I have, she knows."
+    hi: "दो गलतियाँ हैं। मेरे दो भाई हैं, ये हालत है, कोई चलता काम नहीं, इसलिए I have, I am having नहीं। जानना भी हालत है, इसलिए my sister knows, is knowing नहीं। हालत वाले verbs के साथ ing नहीं लगता।"
+
+concept:
+  - type: rule
+    checks: {skills: ["gap:be", "gap:have", "gap:do"], n: 2}
+    title: "am / is / are, have / has, do / does"
+    text: |
+      - **be:** I **am** · he / she / it **is** · you / we / they **are**. Yesterday: I / he / she **was**, you / we / they **were**.
+      - **have:** I / you / we / they **have** · he / she / it **has**.
+      - **do:** I / you / we / they **do** · he / she / it **does**.
+      - One person's name works like he or she: *Riya **is**, Riya **has**, Riya **does***. Two people work like they: *Riya and Kabir **are***.
+    sentences:
+      - "{She}/S {is}/state {happy}/C ."
+      - "{They}/S {have}/state {a puppy}/O ."
+    hi: "ये तीन verbs कौन के हिसाब से बदलते हैं। Be: I के साथ am, he, she, it के साथ is, you, we, they के साथ are. Have: he, she, it के साथ has, बाकी सबके साथ have. Do: he, she, it के साथ does, बाकी सबके साथ do. एक इंसान का नाम, जैसे Riya, he या she जैसा है, इसलिए Riya is, Riya has. दो लोग they जैसे हैं, Riya and Kabir are."
+  - type: rule
+    checks: {skills: ["job:", "highlight:", "gap:state", "fix:state"], n: 2}
+    title: State verbs never take -ing
+    text: |
+      - An **action verb** is something you can see happen: *play, run, eat, write*. It can take -ing: *She **is playing***.
+      - A **state verb** is not an action. It says how things are: **be, have** (own), **know, understand, like, love, want, need, remember, belong**.
+      - State verbs don't take -ing, even right now: *I **know** ✓, I am knowing ✗ · I **want** ice cream ✓, I am wanting ✗*.
+      - Test: can you take a photo of it happening? Running, yes: action. Knowing, no: state.
+    sentences:
+      - "{Kabir}/S {is running}/act {now}/M ."
+      - "{Kabir}/S {knows}/state {the way}/O ."
+    hi: "Action verb वो काम है जिसे होते हुए देख सकें, जैसे दौड़ना, खाना। इसके साथ ing लग सकता है, is running. State verb कोई काम नहीं, बस हालत बताता है, जैसे be, have यानी पास होना, know, like, want, need. इसके साथ ing नहीं लगता, अभी की बात हो तब भी: I know, I am knowing नहीं। आसान test: क्या आप उस काम की photo ले सकते हैं? दौड़ते हुए की photo ले सकते हैं, तो action. जानने की photo नहीं ले सकते, तो state."
+
+compare_blocks:
+  - type: chooser
+    checks: {skills: ["gap:be", "gap:have", "gap:do"], n: 2}
+    title: Who decides the form
+    note: "Tap a subject: am / is / are, have / has and do / does change with it."
+    subjects: [I, You, Riya, He, We, They]
+    columns:
+      - {label: be, after: "happy.", forms: {I: am, You: are, Riya: is, He: is, We: are, They: are}}
+      - {label: "have (own)", after: "a kite.", forms: {I: have, You: have, Riya: has, He: has, We: have, They: have}}
+      - {label: do, after: "the homework.", forms: {I: do, You: do, Riya: does, He: does, We: do, They: do}}
+    hi: "ऊपर किसी subject पर tap कीजिए और देखिए verb कैसे बदलता है। I के साथ am, have, do. Riya या he के साथ is, has, does. You, we, they के साथ are, have, do. याद रखिए: he, she, it और एक नाम के साथ is, has, does."
+  - type: lenses
+    checks: {skills: ["pair"], n: 2}
+    title: "have: a state or an action?"
+    note: "Have can mean own (a state) or eat, take, enjoy (an action)."
+    items:
+      - {tag: state, s: "{I}/S {have}/state {a bicycle}/O .", ask: "Own: a state. No -ing."}
+      - {tag: act, s: "{I}/S {am having}/act {breakfast}/O .", ask: "Eat: an action. -ing is fine."}
+    hi: "I have a bicycle में have का मतलब है मेरे पास है, ये हालत है, इसलिए ing नहीं। I am having breakfast में have का मतलब है खाना, ये काम है, इसलिए ing ठीक है। Have lunch, have a bath, have fun, have a party, ये सब काम हैं।"
+  - type: pairs
+    checks: {skills: ["pair"], n: 2}
+    title: Same verb, two jobs
+    note: "Ask: is it something you can see happen?"
+    items:
+      - {s: "She [has] long hair.", answer: state}
+      - {s: "She [is having] a party.", answer: act}
+      - {s: "The soup [smells] good.", answer: state}
+      - {s: "Moti [is smelling] the flowers.", answer: act}
+    hi: "Has long hair में has बताता है उसके बाल कैसे हैं, ये हालत है। Having a party में party करना एक काम है। The soup smells good में smells बताता है soup की खुशबू कैसी है, ये हालत है। Moti is smelling the flowers में Moti फूल सूँघ रहा है, ये काम है, आप देख सकते हैं।"
+  - type: traps
+    checks: {skills: ["fix:"], n: 2}
+    title: Watch out
+    items:
+      - wrong: "I am having two brothers."
+        right: "I have two brothers."
+        why: "have = own is a state: no -ing."
+        hi: "I am having two brothers गलत है। मेरे दो भाई हैं, ये हालत है, कोई चलता काम नहीं। इसलिए I have two brothers."
+      - wrong: "He is knowing the answer."
+        right: "He knows the answer."
+        why: "know is a state: no -ing; he takes -s."
+        hi: "He is knowing गलत है। जानना हालत है, इसलिए ing नहीं। He के साथ s लगता है: He knows the answer."
+      - wrong: "She have a new bag."
+        right: "She has a new bag."
+        why: "he / she / it takes has."
+        hi: "She have गलत है। He, she और it के साथ has आता है: She has a new bag."
+      - wrong: "They is my cousins."
+        right: "They are my cousins."
+        why: "they takes are."
+        hi: "They is गलत है। They, यानी कई लोग, उनके साथ are आता है: They are my cousins."
+      - wrong: "I am want an ice cream."
+        right: "I want an ice cream."
+        why: "want is already the verb; don't add am."
+        hi: "I am want गलत है। Want खुद verb है, उसके साथ am की ज़रूरत नहीं, और ये state verb है, इसलिए wanting भी नहीं: I want an ice cream."

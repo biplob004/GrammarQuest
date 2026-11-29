@@ -1,0 +1,238 @@
+id: "1.6"
+slug: now-or-always
+level: 1
+title: "Present simple or continuous"
+subtitle: "I play (every day, a habit) or I am playing (right now)? He, she and it add -s: she plays."
+taxonomy: forms
+compare: [simple, cont]
+intro_hi: "इस unit में हम अभी की बात कहने के दो तरीके सीखेंगे। I play, यानी मैं खेलता हूँ, ये आदत है, बार बार होने वाली बात। और I am playing, यानी मैं अभी खेल रहा हूँ, ये अभी चल रहा काम है।"
+goal: "Tell a habit or fact (I play, she plays) from something happening right now (I am playing), and add -s for he, she and it."
+can_do:
+  - "Choose I play or I am playing from the time words: every day or right now"
+  - "Add -s for he, she and it: she plays, he goes, Riya watches"
+  - "Build am / is / are + -ing, never “she is play” or “I am go”"
+goal_hi: "इस unit के बाद आप पहचान पाएँगे कि कब I play कहना है, आदत के लिए, और कब I am playing, अभी के लिए। और आप he, she, it के साथ verb पर s लगाना सीख जाएँगे, she plays."
+
+teach:
+  intro:
+    hi: "नमस्ते! Hindi में हम कहते हैं मैं खेलता हूँ और मैं खेल रहा हूँ। English में भी ऐसे ही दो रूप हैं। पहला, present simple: I play, मैं खेलता हूँ। ये आदत बताता है, जो बार बार होती है, जैसे हर दिन, हर Sunday. और ये हमेशा सच वाली बात भी बताता है, जैसे the sun rises, सूरज निकलता है। दूसरा, present continuous: I am playing, मैं अभी खेल रहा हूँ। ये अभी चल रहा काम बताता है। इसमें am, is या are आता है, और verb पर ing लगता है। एक बात और: he, she, it या एक नाम के साथ present simple में verb पर s लगता है, she plays, Riya plays. अब रंगीन sentences देखिए और हर रंगीन हिस्से पर tap कीजिए।"
+  samples:
+    - s: "{I}/S {play}/simple {cricket}/O {every Sunday}/M ."
+      why:
+        I: "यहाँ I subject है, मैं।"
+        play: "यहाँ play present simple है। ये एक आदत बताता है, हर Sunday बार बार होने वाली बात। I के साथ verb वैसे का वैसा रहता है, play."
+        cricket: "यहाँ cricket object है, क्या खेलता हूँ?"
+        every Sunday: "यहाँ every Sunday more info है, कब? हर Sunday. Every वाले शब्द बताते हैं कि बात बार बार होती है, इसलिए present simple."
+      hi: "मैं हर Sunday cricket खेलता हूँ। ये आदत है, इसलिए present simple: I play cricket every Sunday."
+    - s: "{I}/S {am playing}/cont {cricket}/O {now}/M ."
+      why:
+        I: "यहाँ I subject है।"
+        am playing: "यहाँ am playing present continuous है। ये अभी चल रहा काम बताता है। I के साथ am, फिर verb पर ing: am playing."
+        cricket: "यहाँ cricket object है।"
+        now: "यहाँ now more info है, कब? अभी। Now बताता है काम अभी चल रहा है, इसलिए present continuous."
+      hi: "मैं अभी cricket खेल रहा हूँ। ये अभी चल रहा काम है, इसलिए am playing. रहा हूँ वाली बात के लिए am, is या are, और ing."
+    - s: "{Riya}/S {walks}/simple {to school}/M {every day}/M ."
+      why:
+        Riya: "यहाँ Riya subject है, एक लड़की, she जैसी।"
+        walks: "यहाँ walks present simple है। रोज़ की आदत है, और Riya, यानी she, के साथ verb पर s लगता है: walk बनता है walks."
+        to school: "यहाँ to school more info है, कहाँ?"
+        every day: "यहाँ every day more info है, कब? हर दिन, यानी आदत।"
+      hi: "Riya रोज़ पैदल school जाती है। He, she, it या एक नाम के साथ present simple में s लगता है: Riya walks."
+    - s: "{Look}/V ! {The puppy}/S {is chasing}/cont {its tail}/O ."
+      why:
+        Look: "यहाँ look verb है, देखो! ये बताता है कि कुछ अभी हो रहा है।"
+        The puppy: "यहाँ the puppy subject है।"
+        is chasing: "यहाँ is chasing present continuous है। Puppy अभी अपनी पूँछ के पीछे भाग रहा है। It के साथ is, और verb पर ing."
+        its tail: "यहाँ its tail object है, किसके पीछे? अपनी पूँछ के।"
+      hi: "Look! सुनते ही समझिए, कुछ अभी हो रहा है। इसलिए present continuous: The puppy is chasing its tail."
+    - s: "{The sun}/S {rises}/simple {in the east}/M ."
+      why:
+        The sun: "यहाँ the sun subject है, it जैसा।"
+        rises: "यहाँ rises present simple है। ये हमेशा सच वाली बात है, सूरज हर दिन पूरब में निकलता है। It के साथ s: rises."
+        in the east: "यहाँ in the east more info है, कहाँ? पूरब में।"
+      hi: "जो बात हमेशा सच हो, उसके लिए भी present simple: The sun rises in the east."
+    - s: "{We}/S {are watching}/cont {a cartoon}/O {right now}/M ."
+      why:
+        We: "यहाँ we subject है।"
+        are watching: "यहाँ are watching present continuous है। We के साथ are, फिर ing: are watching, अभी देख रहे हैं।"
+        a cartoon: "यहाँ a cartoon object है।"
+        right now: "यहाँ right now more info है, बिल्कुल अभी।"
+      hi: "हम अभी cartoon देख रहे हैं। Right now, यानी अभी चल रहा, इसलिए are watching."
+    - s: "{Kabir}/S {usually}/M {goes}/simple {to bed}/M {at nine}/M ."
+      why:
+        Kabir: "यहाँ Kabir subject है, he जैसा।"
+        usually: "यहाँ usually more info है, यानी आम तौर पर। ये आदत वाला शब्द है।"
+        goes: "यहाँ goes present simple है। He के साथ go बनता है goes, क्योंकि go के आख़िर में o है, तो es लगता है।"
+        to bed: "यहाँ to bed more info है, कहाँ? सोने।"
+        at nine: "यहाँ at nine more info है, कब? नौ बजे।"
+      hi: "Usually यानी आम तौर पर, ये आदत बताता है, इसलिए present simple. Go पर es लगता है: Kabir goes to bed at nine."
+    - s: "{Meera}/S {is doing}/cont {her homework}/O {at the moment}/M ."
+      why:
+        Meera: "यहाँ Meera subject है।"
+        is doing: "यहाँ is doing present continuous है। Meera अभी homework कर रही है। She के साथ is, और do पर ing."
+        her homework: "यहाँ her homework object है।"
+        at the moment: "यहाँ at the moment more info है, यानी इस समय, अभी।"
+      hi: "At the moment यानी इस समय, अभी चल रहा, इसलिए is doing: Meera is doing her homework at the moment."
+  find:
+    - s: "{Diya}/S {plays}/simple {the piano}/O {every evening}/M ."
+      find: simple
+      hint_hi: "Present simple यानी आदत वाली बात। Every evening देखिए, Diya हर शाम क्या करती है?"
+      why:
+        Diya: "यहाँ Diya subject है।"
+        plays: "यहाँ plays present simple है। हर शाम की आदत, और she के साथ s: plays."
+        the piano: "यहाँ the piano object है।"
+        every evening: "यहाँ every evening more info है, हर शाम, यानी आदत।"
+      hi: "Plays present simple है, क्योंकि every evening आदत बताता है, और Diya के साथ s लगता है।"
+    - s: "{Listen}/V ! {Grandma}/S {is singing}/cont ."
+      find: cont
+      hint_hi: "Listen! यानी सुनो, कुछ अभी हो रहा है। अभी चल रहा काम ढूँढिए, is और ing वाला।"
+      why:
+        Listen: "यहाँ listen verb है, सुनो! ये बताता है कुछ अभी हो रहा है।"
+        Grandma: "यहाँ Grandma subject है।"
+        is singing: "यहाँ is singing present continuous है। Grandma अभी गा रही हैं, is और ing."
+      hi: "Is singing present continuous है। Listen! बताता है गाना अभी चल रहा है।"
+    - s: "{My dad}/S {works}/simple {in a hospital}/M ."
+      find: simple
+      hint_hi: "ये रोज़ की, हमेशा की बात है। He के साथ s वाला verb ढूँढिए।"
+      why:
+        My dad: "यहाँ my dad subject है, he जैसे।"
+        works: "यहाँ works present simple है। Papa वहाँ हमेशा काम करते हैं, ये रोज़ की बात है, और he के साथ s."
+        in a hospital: "यहाँ in a hospital more info है, कहाँ?"
+      hi: "Works present simple है। ये हमेशा की बात है, आज अभी की नहीं।"
+    - s: "{The children}/S {are sleeping}/cont {now}/M ."
+      find: cont
+      hint_hi: "Now यानी अभी। अभी चल रहा काम ढूँढिए।"
+      why:
+        The children: "यहाँ the children subject है, they जैसे।"
+        are sleeping: "यहाँ are sleeping present continuous है। They के साथ are, फिर ing."
+        now: "यहाँ now more info है, अभी।"
+      hi: "Are sleeping present continuous है। Now बताता है बच्चे अभी सो रहे हैं।"
+    - s: "{Cats}/S {drink}/simple {milk}/O ."
+      find: simple
+      hint_hi: "ये हमेशा सच वाली बात है, बिल्लियाँ दूध पीती हैं। वो verb ढूँढिए।"
+      why:
+        Cats: "यहाँ cats subject है, कई बिल्लियाँ, they जैसी।"
+        drink: "यहाँ drink present simple है। ये हमेशा की सच बात है। They के साथ s नहीं लगता, drink."
+        milk: "यहाँ milk object है।"
+      hi: "Drink present simple है, हमेशा की बात। Cats कई हैं, इसलिए s नहीं लगता।"
+    - s: "{Rohan}/S {is eating}/cont {a samosa}/O {right now}/M ."
+      find: cont
+      hint_hi: "Right now देखिए। Rohan अभी क्या कर रहा है? is और ing वाला हिस्सा ढूँढिए।"
+      why:
+        Rohan: "यहाँ Rohan subject है।"
+        is eating: "यहाँ is eating present continuous है। He के साथ is, और eat पर ing."
+        a samosa: "यहाँ a samosa object है।"
+        right now: "यहाँ right now more info है, बिल्कुल अभी।"
+      hi: "Is eating present continuous है, Rohan अभी samosa खा रहा है।"
+    - s: "{We}/S {never}/M {eat}/simple {in class}/M ."
+      find: simple
+      hint_hi: "Never यानी कभी नहीं, ये भी आदत वाला शब्द है। Verb ढूँढिए।"
+      why:
+        We: "यहाँ we subject है।"
+        never: "यहाँ never more info है, कभी नहीं। Always, usually, often, never, ये सब आदत बताते हैं।"
+        eat: "यहाँ eat present simple है, आदत वाली बात। We के साथ s नहीं।"
+        in class: "यहाँ in class more info है, कहाँ?"
+      hi: "Eat present simple है। Never, always, often जैसे शब्द आदत बताते हैं।"
+    - s: "{It}/S {is raining}/cont {outside}/M ."
+      find: cont
+      hint_hi: "बाहर अभी बारिश हो रही है। अभी चल रहा हिस्सा ढूँढिए।"
+      why:
+        It: "यहाँ it subject है। मौसम की बात के लिए it लगता है।"
+        is raining: "यहाँ is raining present continuous है। बारिश अभी हो रही है, it के साथ is, और rain पर ing."
+        outside: "यहाँ outside more info है, कहाँ? बाहर।"
+      hi: "Is raining present continuous है। बारिश अभी चल रही है।"
+
+hook:
+  - type: hook
+    wrong: "My brother go to school by bus, but today he walk."
+    question: "Two verbs are in the wrong form. Which ones?"
+    question_hi: "इस sentence में दो verbs गलत रूप में हैं। जो दो शब्द गलत लगें, उन पर tap कीजिए, फिर Check my guess दबाइए।"
+    right: "My brother goes to school by bus, but today he is walking."
+    spot: [go, walk]
+    why: "A habit with he takes -s: goes. Today, right now, is happening: is walking."
+    hi: "दो गलतियाँ हैं। मेरा भाई रोज़ bus से जाता है, ये आदत है, और brother यानी he, इसलिए go पर es: goes. आज वो पैदल जा रहा है, ये अभी चल रही बात है, इसलिए is walking."
+
+concept:
+  - type: rule
+    checks: {skills: ["job:", "highlight:", "gap:time"], n: 2}
+    title: "Again and again, or right now?"
+    text: |
+      - **Present simple** for habits and facts: *I **play** cricket every Sunday. The sun **rises** in the east.*
+      - **Present continuous** for right now: *I **am playing** cricket now.* Make it with **am / is / are + -ing**.
+      - Habit words: *every day, always, usually, often, sometimes, never, on Sundays*.
+      - Now words: *now, right now, at the moment, today, Look!, Listen!*
+    sentences:
+      - "{She}/S {reads}/simple {every night}/M ."
+      - "{She}/S {is reading}/cont {now}/M ."
+    hi: "Present simple आदत और हमेशा सच वाली बात के लिए: I play cricket every Sunday. Present continuous अभी चल रहे काम के लिए: I am playing now. इसे बनाते हैं am, is या are, और verb पर ing से। आदत वाले शब्द हैं every day, always, usually, often, never. अभी वाले शब्द हैं now, right now, at the moment, Look!, Listen!"
+  - type: rule
+    checks: {skills: ["gap:s", "fix:simple"], n: 2}
+    title: "he, she, it: add -s"
+    text: |
+      - With **he, she, it** or one name, the present simple verb takes **-s**: *I play → she **plays***.
+      - After **o, sh, ch, s, x** add **-es**: *go → **goes**, watch → **watches**, wash → **washes***.
+      - Consonant + **y** → **-ies**: *study → **studies**, fly → **flies*** (but *play → plays*).
+      - **have → has**. And I, you, we, they: **no -s** (*they play*).
+    sentences:
+      - "{He}/S {watches}/simple {cartoons}/O ."
+      - "{They}/S {watch}/simple {cartoons}/O ."
+    hi: "He, she, it या एक नाम के साथ present simple में verb पर s लगता है: I play, पर she plays. अगर verb के आख़िर में o, sh, ch, s या x हो, तो es: go से goes, watch से watches. अगर आख़िर में y हो और उससे पहले a, e, i, o, u न हो, तो ies: study से studies. Have बनता है has. I, you, we, they के साथ s नहीं लगता: they play."
+  - type: rule
+    checks: {skills: ["gap:ing", "fix:cont"], n: 2}
+    title: "Building am / is / are + -ing"
+    text: |
+      - I **am** · he / she / it **is** · you / we / they **are**, then the verb + **-ing**: *she **is** play**ing***.
+      - Never leave out am / is / are: *She playing* ✗. Never leave out -ing: *She is play* ✗.
+      - Spelling: *make → **making*** (drop e), *run → **running**, swim → **swimming*** (double the last letter).
+    sentences:
+      - "{I}/S {am writing}/cont {a story}/O ."
+      - "{They}/S {are swimming}/cont ."
+    hi: "अभी वाला रूप दो हिस्सों से बनता है। पहले am, is या are: I के साथ am, he, she, it के साथ is, you, we, they के साथ are. फिर verb पर ing. दोनों ज़रूरी हैं: She playing अधूरा है, She is play भी गलत है। Spelling: make से making, e हट जाता है। Run से running और swim से swimming, आख़िरी अक्षर दो बार।"
+
+compare_blocks:
+  - type: timeline
+    checks: {skills: ["job:simple", "job:cont"], n: 2}
+    title: Put it on the time line
+    note: "Read the sentence, then tap: again and again, or right now?"
+    items:
+      - {s: "{I}/S {brush}/simple {my teeth}/O {every morning}/M .", when: habit, hi: "हर सुबह दाँत साफ़ करना एक आदत है, बार बार होने वाली बात। इसलिए present simple: I brush."}
+      - {s: "{I}/S {am brushing}/cont {my teeth}/O {now}/M .", when: now, hi: "Now, यानी अभी चल रहा काम। इसलिए present continuous: I am brushing."}
+      - {s: "{Riya}/S {is laughing}/cont .", when: now, hi: "Riya अभी हँस रही है, is और ing, ये अभी की बात है।"}
+      - {s: "{Riya}/S {laughs}/simple {a lot}/M .", when: habit, hi: "Riya बहुत हँसती है, ये उसकी आदत है, इसलिए laughs, she के साथ s."}
+      - {s: "{The bus}/S {comes}/simple {at eight}/M .", when: habit, hi: "Bus हर दिन आठ बजे आती है, ये रोज़ की बात है, इसलिए comes."}
+      - {s: "{Look}/V ! {The bus}/S {is coming}/cont .", when: now, hi: "Look! यानी देखो, bus अभी आ रही है। इसलिए is coming."}
+    hi: "हर sentence पढ़िए और सोचिए: ये बार बार होने वाली बात है, या अभी चल रही है? फिर सही जगह tap कीजिए। आदत के लिए time line पर कई बिंदु आते हैं, और अभी के लिए बीच में NOW पर एक चमकती पट्टी।"
+  - type: pairs
+    checks: {skills: ["pair"], n: 2}
+    title: Same verb, two times
+    note: "The time words decide."
+    items:
+      - {s: "Kabir [plays] football on Fridays.", answer: simple}
+      - {s: "Kabir [is playing] football now.", answer: cont}
+      - {s: "Mom [cooks] dinner every day.", answer: simple}
+      - {s: "Mom [is cooking] dinner at the moment.", answer: cont}
+    hi: "On Fridays और every day आदत बताते हैं, इसलिए plays और cooks. Now और at the moment अभी की बात बताते हैं, इसलिए is playing और is cooking. Time वाले शब्द देखिए, वही बताते हैं कौन सा रूप लगेगा।"
+  - type: traps
+    checks: {skills: ["fix:"], n: 2}
+    title: Watch out
+    items:
+      - wrong: "He go to school by bus."
+        right: "He goes to school by bus."
+        why: "he takes -s in the present simple: goes."
+        hi: "He go गलत है। He, she, it के साथ verb पर s लगता है, और go पर es: He goes to school by bus."
+      - wrong: "I am going to school daily."
+        right: "I go to school every day."
+        why: "daily / every day is a habit: present simple."
+        hi: "I am going to school daily गलत है। Daily यानी रोज़, ये आदत है, इसलिए present simple: I go to school every day."
+      - wrong: "She is play in the garden."
+        right: "She is playing in the garden."
+        why: "is needs -ing after it."
+        hi: "She is play गलत है। Is के बाद verb पर ing लगता है: She is playing."
+      - wrong: "Look! It rains."
+        right: "Look! It is raining."
+        why: "Look! means right now: present continuous."
+        hi: "Look! It rains गलत है। Look! यानी अभी देखो, बारिश अभी हो रही है, इसलिए It is raining."
+      - wrong: "They plays cricket after school."
+        right: "They play cricket after school."
+        why: "they takes no -s."
+        hi: "They plays गलत है। S सिर्फ he, she, it के साथ लगता है। They के साथ नहीं: They play cricket after school."

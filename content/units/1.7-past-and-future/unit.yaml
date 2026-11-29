@@ -1,0 +1,243 @@
+id: "1.7"
+slug: past-and-future
+level: 1
+title: "Past and future"
+subtitle: "Yesterday I played, I went. Tomorrow I will help, I am going to visit. After did and will, the verb goes back to its plain form."
+taxonomy: forms
+compare: [past, will, going]
+intro_hi: "इस unit में हम बीती हुई बात और आगे की बात कहना सीखेंगे। बीती बात के लिए played, went. आगे की बात के लिए will और going to."
+goal: "Talk about yesterday with the past simple (played, went; didn't go) and about tomorrow with will (decided now, a promise, a guess) or going to (a plan made before)."
+can_do:
+  - "Say what happened yesterday: played, went, ate, saw"
+  - "Use the plain verb after did and will: I didn't go, Did you eat?, I will help"
+  - "Choose will (decided just now) or going to (planned already)"
+goal_hi: "इस unit के बाद आप कल की बात कह पाएँगे, जैसे I played, I went, और आने वाले कल की भी, जैसे I will help या I am going to visit Grandma. और आप जान जाएँगे कि did और will के बाद verb अपने सादे रूप में आता है।"
+
+teach:
+  intro:
+    hi: "नमस्ते! आज हम समय में पीछे और आगे जाएँगे। जो बात हो चुकी है, उसके लिए past simple: I played, मैंने खेला, I went, मैं गया। ज़्यादातर verbs पर ed लगता है, play से played. पर कुछ verbs का रूप पूरा बदल जाता है, go से went, eat से ate. आगे की बात के दो तरीके हैं। Will: जब अभी तय करें, वादा करें या अंदाज़ा लगाएँ, I will help you, मैं तुम्हारी मदद करूँगा। और going to: जब plan पहले से बना हो, I am going to visit Grandma, मैं दादी से मिलने जाने वाला हूँ। एक ज़रूरी बात: did और will के बाद verb अपने सादे रूप में आता है, I didn't go, I will go. अब रंगीन sentences देखिए और हर रंगीन हिस्से पर tap कीजिए।"
+  samples:
+    - s: "{We}/S {played}/past {cricket}/O {yesterday}/M ."
+      why:
+        We: "यहाँ we subject है, हम।"
+        played: "यहाँ played past simple है। खेलना कल हो चुका है। Play पर ed लगाकर बीता हुआ रूप बनता है: played."
+        cricket: "यहाँ cricket object है, क्या खेला?"
+        yesterday: "यहाँ yesterday more info है, कब? कल, जो बीत गया।"
+      hi: "कल हमने cricket खेला। बात हो चुकी है, इसलिए past simple: played. ज़्यादातर verbs पर ed लगता है।"
+    - s: "{Riya}/S {went}/past {to Jaipur}/M {last week}/M ."
+      why:
+        Riya: "यहाँ Riya subject है।"
+        went: "यहाँ went past simple है। Go का बीता हुआ रूप went है, goed नहीं। कुछ verbs ऐसे ही पूरे बदल जाते हैं, इन्हें याद करना पड़ता है।"
+        to Jaipur: "यहाँ to Jaipur more info है, कहाँ?"
+        last week: "यहाँ last week more info है, कब? पिछले हफ़्ते, बीता समय।"
+      hi: "Riya पिछले हफ़्ते Jaipur गई। Go का बीता रूप went है। Past simple में he, she, I सबके साथ एक ही रूप: went."
+    - s: "{I}/S {did not eat}/past {the cake}/O ."
+      why:
+        I: "यहाँ I subject है।"
+        did not eat: "यहाँ did not eat past simple है, ना वाला। बीती बात में ना कहने के लिए did not, और फिर verb का सादा रूप, eat. Did ने पहले ही बता दिया कि बात बीती है, इसलिए ate नहीं।"
+        the cake: "यहाँ the cake object है।"
+      hi: "मैंने cake नहीं खाया: I did not eat the cake, छोटा करके I didn't eat. Did के बाद सादा रूप eat, ate नहीं। I didn't ate गलत है।"
+    - s: "{I}/S {will help}/will {you}/O ."
+      why:
+        I: "यहाँ I subject है।"
+        will help: "यहाँ will help, will वाला future है। मैं अभी वादा कर रहा हूँ कि मदद करूँगा। Will के बाद verb का सादा रूप: help."
+        you: "यहाँ you object है, किसकी मदद? तुम्हारी।"
+      hi: "Will अभी लिए गए फ़ैसले या वादे के लिए: I will help you, मैं तुम्हारी मदद करूँगा। Will के बाद सादा verb, help."
+    - s: "{We}/S {are going to visit}/going {Grandma}/O {on Sunday}/M ."
+      why:
+        We: "यहाँ we subject है।"
+        are going to visit: "यहाँ are going to visit, going to वाला future है। Plan पहले से बना है। बनता है are, फिर going to, फिर सादा verb visit."
+        Grandma: "यहाँ Grandma object है, किससे मिलने?"
+        on Sunday: "यहाँ on Sunday more info है, कब?"
+      hi: "Sunday को दादी के घर जाने का plan पहले से बना है, इसलिए going to: We are going to visit Grandma on Sunday."
+    - s: "{It}/S {will rain}/will {tomorrow}/M ."
+      why:
+        It: "यहाँ it subject है, मौसम के लिए।"
+        will rain: "यहाँ will rain, will वाला future है। ये एक अंदाज़ा है, शायद कल बारिश होगी। Will के बाद सादा verb, rain."
+        tomorrow: "यहाँ tomorrow more info है, कब? आने वाला कल।"
+      hi: "कल शायद बारिश होगी, ये अंदाज़ा है, इसलिए will: It will rain tomorrow."
+    - s: "{Look}/V {at those clouds}/M ! {It}/S {is going to rain}/going ."
+      why:
+        Look: "यहाँ look verb है, देखो।"
+        at those clouds: "यहाँ at those clouds more info है, किसे देखो? उन बादलों को।"
+        It: "यहाँ it subject है।"
+        is going to rain: "यहाँ is going to rain, going to वाला future है। काले बादल दिख रहे हैं, यानी बारिश आती हुई दिख रही है। जब निशानी सामने हो, तब going to."
+      hi: "बादल दिख रहे हैं, यानी बारिश होने वाली है। जो बात आती हुई दिख रही हो, उसके लिए going to: It is going to rain."
+    - s: "{Kabir}/S {saw}/past {a snake}/O {in the garden}/M ."
+      why:
+        Kabir: "यहाँ Kabir subject है।"
+        saw: "यहाँ saw past simple है। See का बीता रूप saw है, seed नहीं। ये भी याद करने वाला verb है।"
+        a snake: "यहाँ a snake object है, क्या देखा?"
+        in the garden: "यहाँ in the garden more info है, कहाँ?"
+      hi: "Kabir ने बगीचे में साँप देखा। See का बीता रूप saw है।"
+  find:
+    - s: "{Meera}/S {cleaned}/past {her room}/O {on Saturday}/M ."
+      find: past
+      hint_hi: "Past simple यानी बीती बात, अक्सर ed वाला शब्द। Meera ने क्या किया था?"
+      why:
+        Meera: "यहाँ Meera subject है।"
+        cleaned: "यहाँ cleaned past simple है। Clean पर ed लगा, बीती बात।"
+        her room: "यहाँ her room object है।"
+        on Saturday: "यहाँ on Saturday more info है, कब? Saturday को, जो बीत गया।"
+      hi: "Cleaned past simple है। Clean पर ed लगाकर बीती बात बनी।"
+    - s: "{I}/S {will carry}/will {your bag}/O ."
+      find: will
+      hint_hi: "यहाँ कोई अभी मदद का वादा कर रहा है। Will वाला हिस्सा ढूँढिए।"
+      why:
+        I: "यहाँ I subject है।"
+        will carry: "यहाँ will carry, will future है। अभी तय किया, मैं उठा लूँगा। Will के बाद सादा verb carry."
+        your bag: "यहाँ your bag object है।"
+      hi: "Will carry, will future है। ये अभी की पेशकश है: मैं तुम्हारा bag उठा लूँगा।"
+    - s: "{Diya}/S {is going to learn}/going {karate}/O {this summer}/M ."
+      find: going
+      hint_hi: "Diya का plan पहले से बना है। Going to वाला पूरा हिस्सा ढूँढिए।"
+      why:
+        Diya: "यहाँ Diya subject है।"
+        is going to learn: "यहाँ is going to learn, going to future है। Plan पहले से है। She के साथ is, फिर going to, फिर सादा verb learn."
+        karate: "यहाँ karate object है।"
+        this summer: "यहाँ this summer more info है, कब?"
+      hi: "Is going to learn, going to future है, क्योंकि karate सीखने का plan पहले से बना है।"
+    - s: "{The children}/S {ate}/past {all the laddoos}/O ."
+      find: past
+      hint_hi: "Eat का बीता रूप ढूँढिए। ये ed वाला नहीं, पूरा बदला हुआ शब्द है।"
+      why:
+        The children: "यहाँ the children subject है।"
+        ate: "यहाँ ate past simple है। Eat का बीता रूप ate है, eated नहीं।"
+        all the laddoos: "यहाँ all the laddoos object है।"
+      hi: "Ate past simple है। Eat पूरा बदलकर ate बनता है।"
+    - s: "{Wait}/V ! {I}/S {will open}/will {the door}/O ."
+      find: will
+      hint_hi: "अभी अभी फ़ैसला किया: मैं खोल देता हूँ। Will वाला हिस्सा ढूँढिए।"
+      why:
+        Wait: "यहाँ wait verb है, रुको।"
+        I: "यहाँ I subject है।"
+        will open: "यहाँ will open, will future है। अभी इसी पल फ़ैसला किया, इसलिए will."
+        the door: "यहाँ the door object है।"
+      hi: "Will open, will future है। दरवाज़ा खोलने का फ़ैसला अभी लिया।"
+    - s: "{Rohan}/S {did not come}/past {to school}/M {yesterday}/M ."
+      find: past
+      hint_hi: "Yesterday की ना वाली बात है। Did not वाला पूरा हिस्सा ढूँढिए।"
+      why:
+        Rohan: "यहाँ Rohan subject है।"
+        did not come: "यहाँ did not come past simple है, ना वाला। Did not के बाद सादा रूप come, came नहीं।"
+        to school: "यहाँ to school more info है।"
+        yesterday: "यहाँ yesterday more info है।"
+      hi: "Did not come past simple है। Did ने बीता समय बता दिया, इसलिए come सादा रहता है।"
+    - s: "{I}/S {am going to make}/going {a card}/O {for Mom}/M ."
+      find: going
+      hint_hi: "Card बनाने का plan पहले से है। Going to वाला हिस्सा ढूँढिए।"
+      why:
+        I: "यहाँ I subject है।"
+        am going to make: "यहाँ am going to make, going to future है। I के साथ am, फिर going to, फिर सादा make."
+        a card: "यहाँ a card object है।"
+        for Mom: "यहाँ for Mom more info है, किसके लिए?"
+      hi: "Am going to make, going to future है। Mom के लिए card बनाने का plan पहले से है।"
+    - s: "{Maybe}/M {Kabir}/S {will win}/will {the race}/O ."
+      find: will
+      hint_hi: "Maybe यानी शायद, ये अंदाज़ा है। Will वाला हिस्सा ढूँढिए।"
+      why:
+        Maybe: "यहाँ maybe more info है, शायद।"
+        Kabir: "यहाँ Kabir subject है।"
+        will win: "यहाँ will win, will future है। ये अंदाज़ा है, पक्का नहीं। Will के बाद सादा win."
+        the race: "यहाँ the race object है।"
+      hi: "Will win, will future है। Maybe बताता है ये अंदाज़ा है।"
+
+hook:
+  - type: hook
+    wrong: "Yesterday I go to the park, but I didn't saw Riya."
+    question: "Two verbs are in the wrong form. Which ones?"
+    question_hi: "इस sentence में दो verbs गलत रूप में हैं। जो दो शब्द गलत लगें, उन पर tap कीजिए, फिर Check my guess दबाइए।"
+    right: "Yesterday I went to the park, but I didn't see Riya."
+    spot: [go, saw]
+    why: "Yesterday needs the past: went. After didn't, the verb goes back to its plain form: didn't see."
+    hi: "दो गलतियाँ हैं। Yesterday यानी बीता हुआ कल, इसलिए go का बीता रूप went. और didn't के बाद verb सादा रहता है, क्योंकि didn't ने पहले ही बता दिया कि बात बीती है: didn't see, didn't saw नहीं।"
+
+concept:
+  - type: rule
+    checks: {skills: ["gap:ed", "gap:irr", "job:past"], n: 2}
+    title: "Past simple: -ed, or a new word"
+    text: |
+      - Most verbs add **-ed**: *play → **played**, clean → **cleaned***. Spelling: *dance → **danced**, study → **studied**, stop → **stopped***.
+      - Some verbs change: *go → **went**, eat → **ate**, see → **saw**, come → **came**, buy → **bought**, have → **had***.
+      - The past is the **same for everyone**: *I went, she went, they went*.
+      - Past time words: *yesterday, last week, last year, two days ago, in 2020*.
+    sentences:
+      - "{I}/S {played}/past {football}/O ."
+      - "{She}/S {went}/past {home}/M ."
+    hi: "बीती बात के लिए ज़्यादातर verbs पर ed लगता है: play से played. Dance पर सिर्फ़ d, danced. Study से studied, और stop से stopped, p दो बार। कुछ verbs पूरे बदल जाते हैं: go से went, eat से ate, see से saw, buy से bought, have से had. इन्हें याद करना पड़ता है। Past में हर subject के साथ एक ही रूप आता है: I went, she went. बीते समय के शब्द हैं yesterday, last week, two days ago."
+  - type: rule
+    checks: {skills: ["gap:did", "fix:past"], n: 2}
+    title: "did and will take the plain verb"
+    text: |
+      - No: **didn't + plain verb**: *I **didn't go** ✓, I didn't went ✗*.
+      - Question: **Did + who + plain verb**: ***Did** you **eat**? ✓, Did you ate? ✗*.
+      - Future: **will + plain verb**: *I **will go** ✓, I will going ✗, I will went ✗*.
+      - did or will already show the time, so the verb itself stays plain.
+    sentences:
+      - "{I}/S {did not go}/past ."
+      - "{I}/S {will go}/will ."
+    hi: "बीती बात में ना कहना हो तो didn't, फिर सादा verb: I didn't go. I didn't went गलत है। सवाल में Did सबसे पहले, फिर कौन, फिर सादा verb: Did you eat? और future में will, फिर सादा verb: I will go. Did और will पहले ही समय बता देते हैं, इसलिए verb सादा रहता है।"
+  - type: rule
+    checks: {skills: ["job:will", "job:going", "gap:future"], n: 2}
+    title: "will or going to?"
+    text: |
+      - **will** for a decision made **just now**, a **promise**, an **offer** or a **guess**: *It's heavy. I **will help** you. I think it **will rain**.*
+      - **am / is / are going to** for a **plan made before** now: *I **am going to visit** Grandma on Sunday* (we decided last week).
+      - Also **going to** when you can **see it coming**: *Look at those clouds! It **is going to rain**.*
+    sentences:
+      - "{I}/S {will help}/will {you}/O ."
+      - "{I}/S {am going to visit}/going {Grandma}/O ."
+    hi: "Will तब, जब अभी इसी पल फ़ैसला करें, वादा करें, मदद की पेशकश करें या अंदाज़ा लगाएँ: Bag भारी है, I will help you. Going to तब, जब plan पहले से बना हो: I am going to visit Grandma on Sunday, हमने पिछले हफ़्ते तय किया था। और जब कोई बात आती हुई दिख रही हो, जैसे काले बादल, तब भी going to: It is going to rain."
+
+compare_blocks:
+  - type: morph
+    checks: {skills: ["gap:irr", "gap:did"], n: 2}
+    title: "Flip the verb"
+    note: "Tap a card: today, yesterday, and yesterday with no."
+    labels: [Today, Yesterday, "Didn't"]
+    items:
+      - {steps: [go, went, "didn't go"]}
+      - {steps: [eat, ate, "didn't eat"]}
+      - {steps: [see, saw, "didn't see"]}
+      - {steps: [come, came, "didn't come"]}
+      - {steps: [buy, bought, "didn't buy"]}
+      - {steps: [write, wrote, "didn't write"]}
+      - {steps: [play, played, "didn't play"]}
+      - {steps: [have, had, "didn't have"]}
+    hi: "हर card पर tap कीजिए। पहले आज का रूप, go. फिर बीता रूप, went. फिर ना वाला, didn't go. देखिए, didn't के साथ verb वापस अपने सादे रूप में आ जाता है, go, went नहीं।"
+  - type: timeline
+    checks: {skills: ["job:past", "job:will", "job:going"], n: 2}
+    title: Put it on the time line
+    note: "Done before now, decided just now, or planned already?"
+    items:
+      - {s: "{We}/S {watched}/past {a film}/O {last night}/M .", when: past, hi: "Last night यानी कल रात, बात हो चुकी है। इसलिए past simple: watched."}
+      - {s: "{I}/S {am going to buy}/going {a kite}/O {on Saturday}/M .", when: plan, hi: "Saturday को पतंग ख़रीदने का plan पहले से बना है, इसलिए going to."}
+      - {s: "{The phone}/S {is ringing}/V . {I}/S {will get}/will {it}/O .", when: future, hi: "Phone बज रहा है, और मैंने अभी इसी पल तय किया, मैं उठा लेता हूँ। इसलिए will."}
+      - {s: "{Riya}/S {won}/past {a medal}/O .", when: past, hi: "Riya ने medal जीता, ये हो चुका है। Win का बीता रूप won."}
+      - {s: "{We}/S {are going to paint}/going {the room}/O {next week}/M .", when: plan, hi: "अगले हफ़्ते कमरा रंगने का plan पहले से है, इसलिए going to paint."}
+      - {s: "{I}/S {think}/V {India}/S {will win}/will .", when: future, hi: "I think यानी मुझे लगता है, ये अंदाज़ा है। अंदाज़े के लिए will."}
+    hi: "हर sentence पढ़िए और सोचिए: ये बात हो चुकी है? अभी अभी तय हुई है? या plan पहले से बना है? फिर सही जगह tap कीजिए।"
+  - type: traps
+    checks: {skills: ["fix:"], n: 2}
+    title: Watch out
+    items:
+      - wrong: "I didn't went to school."
+        right: "I didn't go to school."
+        why: "After didn't, the plain verb."
+        hi: "I didn't went गलत है। Didn't ने बीता समय बता दिया, इसलिए verb सादा: I didn't go to school."
+      - wrong: "Did you ate your lunch?"
+        right: "Did you eat your lunch?"
+        why: "After did, the plain verb."
+        hi: "Did you ate गलत है। Did के बाद सादा verb: Did you eat your lunch?"
+      - wrong: "Yesterday I go to the zoo."
+        right: "Yesterday I went to the zoo."
+        why: "yesterday needs the past."
+        hi: "Yesterday I go गलत है। Yesterday बीता कल है, इसलिए go का बीता रूप: went."
+      - wrong: "I will going to the party."
+        right: "I will go to the party."
+        why: "will + plain verb."
+        hi: "I will going गलत है। Will के बाद सादा verb: I will go to the party."
+      - wrong: "She is going to visited us."
+        right: "She is going to visit us."
+        why: "going to + plain verb."
+        hi: "Going to visited गलत है। Going to के बाद भी सादा verb: She is going to visit us."

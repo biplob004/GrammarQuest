@@ -1,0 +1,248 @@
+id: "1.8"
+slug: questions-and-negatives
+level: 1
+title: "Questions and negatives"
+subtitle: "A helper verb (do, does, did, is, are, will) moves to the front to ask, and takes not to say no. Hindi just adds क्या; English changes the order."
+taxonomy: forms
+compare: [aux, neg, V]
+intro_hi: "इस unit में हम English में सवाल पूछना और ना कहना सीखेंगे। Hindi में बस आगे क्या लगा देते हैं, क्या तुम खेलते हो? English में एक छोटा helper verb आगे आता है: Do you play?"
+goal: "Make questions by putting the helper first (Are you…? Does she…? Did they…? Will you…?) and negatives with helper + not (I don't, she doesn't, we didn't, he isn't), with the main verb back in its plain form."
+can_do:
+  - "Ask Are you…?, Do you…?, Does she…?, Did they…? in the right order"
+  - "Say no with don't, doesn't, didn't, isn't, won't, never “I no like”"
+  - "Put the question word first: What are you doing?, never “What you are doing?”"
+goal_hi: "इस unit के बाद आप सही क्रम में सवाल पूछ पाएँगे, जैसे Are you hungry?, Does she play?, और ना वाले sentence बना पाएँगे, जैसे I don't like it, she doesn't play. What you are doing वाली गलती भी छूट जाएगी।"
+
+teach:
+  intro:
+    hi: "नमस्ते! Hindi में सवाल पूछने के लिए हम बस क्या जोड़ देते हैं: तुम भूखे हो, क्या तुम भूखे हो? English में क्रम बदलता है। एक छोटा मदद करने वाला verb, जिसे helper verb कहते हैं, सबसे आगे आ जाता है: You are hungry बनता है Are you hungry? Helper verbs हैं am, is, are, was, were, will, और do, does, did. अगर sentence में कोई helper नहीं है, जैसे You play, तो do, does या did को बुलाते हैं: Do you play? ना कहने के लिए not, helper के ठीक बाद लगता है: I do not play, छोटा करके I don't play. और एक बात: does और did के बाद काम वाला शब्द अपने सादे रूप में आता है: Does she play? She plays नहीं। अब रंगीन sentences देखिए और हर रंगीन हिस्से पर tap कीजिए।"
+  samples:
+    - s: "{Are}/aux {you}/S {hungry}/C ?"
+      why:
+        Are: "यहाँ are helper verb है। You are hungry में are, you के बाद था। सवाल बनाने के लिए are सबसे आगे आ गया: Are you hungry?"
+        you: "यहाँ you subject है, तुम। Helper के ठीक बाद आता है।"
+        hungry: "यहाँ hungry complement है, तुम कैसे हो? भूखे।"
+      hi: "Hindi में, क्या तुम भूखे हो? English में are आगे आता है: Are you hungry? सवाल में helper सबसे पहले।"
+    - s: "{Do}/aux {you}/S {like}/V {mangoes}/O ?"
+      why:
+        Do: "यहाँ do helper verb है। You like mangoes में कोई helper नहीं था, इसलिए सवाल के लिए do को आगे बुलाया।"
+        you: "यहाँ you subject है।"
+        like: "यहाँ like verb है, यानी असली काम वाला शब्द, पसंद करना। ये अपने सादे रूप में रहता है।"
+        mangoes: "यहाँ mangoes object है, क्या पसंद है?"
+      hi: "You like mangoes में helper नहीं है, इसलिए सवाल के लिए do आगे आता है: Do you like mangoes?"
+    - s: "{Does}/aux {Riya}/S {play}/V {chess}/O ?"
+      why:
+        Does: "यहाँ does helper verb है। Riya यानी she, और she, he, it के साथ do बनता है does."
+        Riya: "यहाँ Riya subject है।"
+        play: "यहाँ play verb है। Riya plays chess में plays था, पर सवाल में does ने s ले लिया, इसलिए play सादा हो गया।"
+        chess: "यहाँ chess object है।"
+      hi: "Riya plays chess का सवाल: Does Riya play chess? S अब does पर है, इसलिए play सादा। Does Riya plays गलत है।"
+    - s: "{I}/S {do}/aux {not}/neg {like}/V {spiders}/O ."
+      why:
+        I: "यहाँ I subject है।"
+        do: "यहाँ do helper verb है। ना कहने के लिए भी helper चाहिए, I के साथ do."
+        not: "यहाँ not, ना वाला शब्द है। ये helper के ठीक बाद आता है: do not, छोटा करके don't."
+        like: "यहाँ like verb है, सादे रूप में।"
+        spiders: "यहाँ spiders object है।"
+      hi: "मुझे मकड़ियाँ पसंद नहीं: I do not like spiders, या I don't like spiders. I no like या I not like गलत है।"
+    - s: "{She}/S {does}/aux {not}/neg {eat}/V {fish}/O ."
+      why:
+        She: "यहाँ she subject है।"
+        does: "यहाँ does helper verb है, she के साथ does."
+        not: "यहाँ not ना वाला शब्द है, does के ठीक बाद: does not, छोटा करके doesn't."
+        eat: "यहाँ eat verb है। Does ने s ले लिया, इसलिए eat सादा, eats नहीं।"
+        fish: "यहाँ fish object है।"
+      hi: "She eats fish का ना वाला रूप: She does not eat fish, या She doesn't eat fish. She don't eat गलत है, क्योंकि she के साथ does."
+    - s: "{Did}/aux {you}/S {see}/V {the rainbow}/O ?"
+      why:
+        Did: "यहाँ did helper verb है। बीती बात का सवाल Did से शुरू होता है, हर subject के साथ।"
+        you: "यहाँ you subject है।"
+        see: "यहाँ see verb है। Did ने बीता समय बता दिया, इसलिए saw नहीं, सादा see."
+        the rainbow: "यहाँ the rainbow object है।"
+      hi: "You saw the rainbow का सवाल: Did you see the rainbow? Did के बाद सादा verb, see."
+    - s: "{What}/O {are}/aux {you}/S {doing}/V ?"
+      why:
+        What: "यहाँ what object है, क्या? सवाल वाला शब्द, जैसे what, where, why, सबसे पहले आता है।"
+        are: "यहाँ are helper verb है। What के ठीक बाद, फिर कौन।"
+        you: "यहाँ you subject है, helper के बाद।"
+        doing: "यहाँ doing verb है, कर रहे हो।"
+      hi: "Hindi में, तुम क्या कर रहे हो? English में पहले what, फिर helper are, फिर you: What are you doing? What you are doing गलत है।"
+    - s: "{Kabir}/S {is}/aux {not}/neg {at home}/C ."
+      why:
+        Kabir: "यहाँ Kabir subject है।"
+        is: "यहाँ is helper verb है। Is, am, are के साथ do नहीं चाहिए, not सीधे इनके बाद लगता है।"
+        not: "यहाँ not ना वाला शब्द है, is के ठीक बाद: is not, छोटा करके isn't."
+        at home: "यहाँ at home complement है, कहाँ है?"
+      hi: "Kabir घर पर नहीं है: Kabir is not at home, या Kabir isn't at home. Is के साथ do नहीं लगता।"
+  find:
+    - s: "{Is}/aux {Meera}/S {your sister}/C ?"
+      find: aux
+      hint_hi: "Helper verb यानी छोटा मदद करने वाला verb, जैसे is, are, do, does. सवाल में ये सबसे आगे होता है।"
+      why:
+        Is: "यहाँ is helper verb है। Meera is your sister में is बाद में था, सवाल में आगे आ गया।"
+        Meera: "यहाँ Meera subject है।"
+        your sister: "यहाँ your sister complement है।"
+      hi: "Is helper verb है, सवाल बनाने के लिए सबसे आगे आया।"
+    - s: "{We}/S {did}/aux {not}/neg {win}/V {the match}/O ."
+      find: neg
+      hint_hi: "Not word यानी ना वाला शब्द। ये helper के ठीक बाद आता है।"
+      why:
+        We: "यहाँ we subject है।"
+        did: "यहाँ did helper verb है, बीती बात के लिए।"
+        not: "यहाँ not ना वाला शब्द है, did के ठीक बाद।"
+        win: "यहाँ win verb है, सादे रूप में, won नहीं।"
+        the match: "यहाँ the match object है।"
+      hi: "Not ना वाला शब्द है, did के ठीक बाद: We did not win, यानी we didn't win."
+    - s: "{Does}/aux {your dog}/S {bite}/V ?"
+      find: aux
+      hint_hi: "सवाल का पहला शब्द देखिए। कौन सा छोटा verb सवाल बना रहा है?"
+      why:
+        Does: "यहाँ does helper verb है। Your dog यानी it, इसलिए does."
+        your dog: "यहाँ your dog subject है।"
+        bite: "यहाँ bite verb है, सादे रूप में, bites नहीं।"
+      hi: "Does helper verb है। It के साथ does, और फिर सादा bite."
+    - s: "{Do}/aux {they}/S {live}/V {near the school}/M ?"
+      find: V
+      hint_hi: "Verb यानी असली काम वाला शब्द। Helper के अलावा कौन सा शब्द काम बताता है?"
+      why:
+        Do: "यहाँ do helper verb है।"
+        they: "यहाँ they subject है।"
+        live: "यहाँ live verb है, यानी असली काम, रहना। Helper do मदद करता है, असली काम live बताता है।"
+        near the school: "यहाँ near the school more info है, कहाँ?"
+      hi: "Live असली काम वाला verb है। Do सिर्फ़ सवाल बनाने में मदद करता है।"
+    - s: "{I}/S {will}/aux {not}/neg {tell}/V {anyone}/O ."
+      find: neg
+      hint_hi: "ना वाला शब्द ढूँढिए। Will के ठीक बाद क्या है?"
+      why:
+        I: "यहाँ I subject है।"
+        will: "यहाँ will helper verb है।"
+        not: "यहाँ not ना वाला शब्द है, will के ठीक बाद। Will not को छोटा करके won't कहते हैं।"
+        tell: "यहाँ tell verb है।"
+        anyone: "यहाँ anyone object है, किसी को।"
+      hi: "Not ना वाला शब्द है। Will not, यानी won't: I won't tell anyone."
+    - s: "{Where}/M {does}/aux {Rohan}/S {sit}/V ?"
+      find: aux
+      hint_hi: "Where सवाल वाला शब्द है। उसके ठीक बाद helper आता है। वो ढूँढिए।"
+      why:
+        Where: "यहाँ where more info है, कहाँ? सवाल वाला शब्द सबसे पहले।"
+        does: "यहाँ does helper verb है, where के ठीक बाद। Rohan यानी he, इसलिए does."
+        Rohan: "यहाँ Rohan subject है।"
+        sit: "यहाँ sit verb है, सादे रूप में।"
+      hi: "Does helper verb है। क्रम है: where, फिर does, फिर Rohan, फिर sit."
+    - s: "{Are}/aux {the children}/S {sleeping}/V ?"
+      find: V
+      hint_hi: "असली काम वाला शब्द ढूँढिए। बच्चे क्या कर रहे हैं?"
+      why:
+        Are: "यहाँ are helper verb है, सवाल के लिए आगे।"
+        the children: "यहाँ the children subject है।"
+        sleeping: "यहाँ sleeping verb है, असली काम, सोना। ing वाला रूप are के साथ।"
+      hi: "Sleeping असली काम वाला verb है। Are helper है, आगे आकर सवाल बनाता है।"
+    - s: "{Diya}/S {does}/aux {not}/neg {have}/V {a pet}/O ."
+      find: neg
+      hint_hi: "ना वाला शब्द ढूँढिए, जो does के ठीक बाद है।"
+      why:
+        Diya: "यहाँ Diya subject है।"
+        does: "यहाँ does helper verb है, she के साथ।"
+        not: "यहाँ not ना वाला शब्द है।"
+        have: "यहाँ have verb है। Does के बाद has नहीं, सादा have."
+        a pet: "यहाँ a pet object है।"
+      hi: "Not ना वाला शब्द है। ध्यान दीजिए, does के बाद have, has नहीं: Diya doesn't have a pet."
+
+hook:
+  - type: hook
+    wrong: "What you are doing? Riya don't like this game."
+    question: "Two things here sound like Hindi. Which words are wrong?"
+    question_hi: "यहाँ दो बातें Hindi की तरह कही गई हैं। जो शब्द गलत जगह या गलत रूप में लगें, उन पर tap कीजिए, फिर Check my guess दबाइए।"
+    right: "What are you doing? Riya doesn't like this game."
+    spot: [you, are, "don't"]
+    why: "In a question the helper comes before the subject: What are you doing? Riya = she, so does: doesn't like."
+    hi: "दो गलतियाँ हैं। सवाल में helper verb are, you से पहले आता है: What are you doing? और Riya यानी she, उसके साथ do नहीं, does लगता है: Riya doesn't like this game."
+
+concept:
+  - type: rule
+    checks: {skills: ["job:aux", "highlight:aux", "gap:q", "order"], n: 2}
+    title: "Questions: the helper goes first"
+    text: |
+      - With **am / is / are / was / were / will**, move it to the front: *You are hungry → **Are** you hungry? · He will come → **Will** he come?*
+      - With any other verb, bring in **do / does / did**: *You play → **Do** you play? · She plays → **Does** she play? · They went → **Did** they go?*
+      - After **does** and **did** the verb is **plain**: *Does she play?* ✓ (not *plays*) · *Did they go?* ✓ (not *went*).
+      - A question word goes **before** the helper: ***What** are you doing? · **Where** does she live? · **Why** are you late?*
+    sentences:
+      - "{Are}/aux {you}/S {ready}/C ?"
+      - "{Does}/aux {he}/S {swim}/V ?"
+    hi: "सवाल बनाने का नियम: अगर sentence में am, is, are, was, were या will है, तो उसे सबसे आगे ले आइए: You are hungry से Are you hungry? अगर कोई helper नहीं है, तो do, does या did बुलाइए: You play से Do you play? She plays से Does she play? They went से Did they go? Does और did के बाद verb सादा रहता है। और what, where, why जैसे सवाल वाले शब्द सबसे पहले, फिर helper, फिर कौन: What are you doing?"
+  - type: rule
+    checks: {skills: ["job:neg", "highlight:neg", "gap:neg", "fix:neg"], n: 2}
+    title: "Saying no: helper + not"
+    text: |
+      - **not** goes right after the helper: *I **am not** · she **is not (isn't)** · we **will not (won't)***.
+      - No helper? Bring in do: *I **do not (don't)** like it · she **does not (doesn't)** like it · we **did not (didn't)** go*.
+      - After doesn't and didn't, the verb is plain: *She doesn't **like** ✓, she doesn't likes ✗*.
+      - Never just *no* or *not* in front of the verb: *I no like it* ✗, *I not like it* ✗.
+    sentences:
+      - "{She}/S {is}/aux {not}/neg {sad}/C ."
+      - "{She}/S {does}/aux {not}/neg {cry}/V ."
+    hi: "ना कहने के लिए not, helper के ठीक बाद लगता है: I am not, she is not, छोटा करके isn't, we will not, छोटा करके won't. अगर helper नहीं है, तो do बुलाइए: I don't like it, she doesn't like it, we didn't go. Doesn't और didn't के बाद verb सादा: she doesn't like, likes नहीं। और I no like या I not like कभी नहीं, क्योंकि not को हमेशा एक helper चाहिए।"
+
+compare_blocks:
+  - type: flip
+    checks: {skills: ["order", "gap:q"], n: 2}
+    title: Watch the helper move
+    note: "Telling → Question → Saying no. Watch which word jumps."
+    items:
+      - statement: "{You}/S {are}/aux {hungry}/C ."
+        question: "{Are}/aux {you}/S {hungry}/C ?"
+        negative: "{You}/S {are}/aux {not}/neg {hungry}/C ."
+        hi: "You are hungry में are पहले से है। सवाल के लिए are आगे कूद जाता है: Are you hungry? ना के लिए not, are के ठीक बाद: You are not hungry."
+      - statement: "{She}/S {plays}/V {cricket}/O ."
+        question: "{Does}/aux {she}/S {play}/V {cricket}/O ?"
+        negative: "{She}/S {does}/aux {not}/neg {play}/V {cricket}/O ."
+        hi: "She plays cricket में कोई helper नहीं, इसलिए does आता है और plays का s ले लेता है। सवाल: Does she play cricket? ना: She does not play cricket. देखिए, play सादा हो गया।"
+      - statement: "{They}/S {went}/V {home}/M ."
+        question: "{Did}/aux {they}/S {go}/V {home}/M ?"
+        negative: "{They}/S {did}/aux {not}/neg {go}/V {home}/M ."
+        hi: "They went home बीती बात है। Did आता है और बीता समय अपने पास रख लेता है, इसलिए went वापस go बन जाता है: Did they go home? They did not go home."
+      - statement: "{Kabir}/S {will}/aux {come}/V ."
+        question: "{Will}/aux {Kabir}/S {come}/V ?"
+        negative: "{Kabir}/S {will}/aux {not}/neg {come}/V ."
+        hi: "Will खुद helper है। सवाल में will आगे: Will Kabir come? ना में not, will के बाद: Kabir will not come, यानी won't come."
+      - statement: "{I}/S {like}/V {carrots}/O ."
+        question: "{Do}/aux {I}/S {like}/V {carrots}/O ?"
+        negative: "{I}/S {do}/aux {not}/neg {like}/V {carrots}/O ."
+        hi: "I like carrots में helper नहीं, इसलिए do आता है। ना: I do not like carrots, यानी I don't like carrots. I no like कभी नहीं।"
+    hi: "Telling, Question और Saying no दबाकर देखिए। सवाल में helper verb सबसे आगे कूदता है। अगर पहले से helper न हो, तो do, does या did नया आता है। ना में not हमेशा helper के ठीक बाद बैठता है।"
+  - type: l1order
+    checks: {skills: ["fix:aux", "order"], n: 2}
+    title: Hindi adds क्या, English moves the helper
+    hindi: "{क्या}/aux {तुम}/S {खेलते}/V {हो}/aux ?"
+    english: "{Do}/aux {you}/S {play}/V ?"
+    note: "Hindi: क्या + the same order. English: helper first, then who, then the verb."
+    hi: "Hindi में सवाल के लिए आगे क्या लगा देते हैं, बाकी क्रम वही रहता है, तुम खेलते हो। English में क्या जैसा कोई शब्द नहीं जुड़ता, बल्कि helper verb सबसे आगे आता है, फिर कौन, फिर काम: Do you play? इसलिए You play? या You are playing? सवाल नहीं, बस बात है।"
+  - type: traps
+    checks: {skills: ["fix:"], n: 2}
+    title: Watch out
+    items:
+      - wrong: "What you are doing?"
+        right: "What are you doing?"
+        why: "Question word, then helper, then subject."
+        hi: "What you are doing गलत है। What के बाद helper are, फिर you: What are you doing?"
+      - wrong: "Why you are late?"
+        right: "Why are you late?"
+        why: "The helper goes before the subject."
+        hi: "Why you are late गलत है। Why के बाद are, फिर you: Why are you late?"
+      - wrong: "She don't like milk."
+        right: "She doesn't like milk."
+        why: "she takes doesn't."
+        hi: "She don't गलत है। She, he, it के साथ doesn't आता है: She doesn't like milk."
+      - wrong: "Does he plays football?"
+        right: "Does he play football?"
+        why: "After does, the plain verb."
+        hi: "Does he plays गलत है। Does ने s ले लिया, इसलिए play सादा: Does he play football?"
+      - wrong: "I no like this colour."
+        right: "I don't like this colour."
+        why: "Use do + not."
+        hi: "I no like गलत है। ना कहने के लिए helper और not चाहिए: I don't like this colour."
+      - wrong: "Where you live?"
+        right: "Where do you live?"
+        why: "Bring in do."
+        hi: "Where you live अधूरा है। कोई helper नहीं, इसलिए do बुलाइए: Where do you live?"

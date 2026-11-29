@@ -1,7 +1,7 @@
 # Course building guide
 
 For anyone adding the next unit to GrammarQuest, or building a new course in the same style.
-**Part 1** is the owner's style rules. They came from real feedback on Units 1.1–1.4 and are not
+**Part 1** is the owner's style rules. They came from real feedback on Units 1.1–1.4 (1.5–1.9 follow them too) and are not
 optional. **Part 2** is the how-to. Read Part 1 before you write any content or code.
 
 ---
@@ -161,7 +161,7 @@ the AI checker and the app shell.
 ```
 content/
   course.yaml            the map: levels and units (title, hint, compare, folder)
-  tags.yaml              word jobs, helpers, sentence roles: name, colour, icon, ask, job, job_hi, ask_hi
+  tags.yaml              word jobs, helpers, sentence roles, forms: name, colour, icon, ask, job, job_hi, ask_hi
   ui.yaml                shared Hindi lines: praise, encouragement, page guides
   units/<id>-<slug>/
     unit.yaml            meta, goal, teach (Learn), puzzle, rule cards, compare blocks
@@ -196,9 +196,16 @@ tests/                   content, learning, API and audio checks
 Tags come from `content/tags.yaml`:
 - word jobs: `n pro v adj adv prep conj int`;
 - helpers: `det` and `x` (the "to" before a verb);
-- sentence roles: `S V O C M`.
+- sentence roles: `S V O C M`;
+- forms (verb forms and noun kinds, Units 1.5–1.9): `state act` (state / action verb), `simple cont`
+  (present simple / continuous), `past will going`, `aux neg` (helper verb / not), `cn un`
+  (countable / uncountable noun).
 
-A unit uses either word jobs (`taxonomy: pos`) or roles (`taxonomy: roles`). A new tag needs a
+A unit uses word jobs (`taxonomy: pos`), roles (`taxonomy: roles`), or `taxonomy: forms`, which allows
+every tag: tag the parts by role (`{Riya}/S {is playing}/cont {cricket}/O .`) or the words by job
+(`I/pro have/v some/det milk/un .`), with the unit's own form tags in `compare`. In a forms unit the
+`job` and `pair` tasks ask "which kind is the highlighted part?", and an `order` question whose tiles
+include `aux` asks to build a question. A new tag needs a
 colour, an icon, `ask`/`job` in English, and `job_hi`/`ask_hi` in Hindi.
 
 ### 3. Add a unit
@@ -246,8 +253,11 @@ colour, an icon, `ask`/`job` in English, and `job_hi`/`ask_hi` in Hindi.
    concept: [ ... ]                    # rule cards
    compare_blocks: [ ... ]             # side by side, minimal pairs, "Watch out"
    ```
-   - **Block types:** `hook`, `rule`, `lenses`, `swap`, `pairs`, `traps`, `machine`, `l1order`;
-     add your own when none fits (§5).
+   - **Block types:** `hook`, `rule`, `lenses`, `swap`, `pairs`, `traps`, `machine`, `l1order`, and
+     (in `frontend/src/blocks/forms.tsx`) `chooser` (pick a subject, see am/is/are, has/have… change; 1.5),
+     `timeline` (tap when a sentence happens: habit, now, past, plan, later; 1.6, 1.7), `morph` (cards that
+     flip go → went → didn't go; 1.7), `flip` (one sentence as telling, question and no, the helper jumps;
+     1.8), `counter` (+ adds one: two pencils, but two glasses of milk; 1.9). Add your own when none fits (§5).
    - **`why` keys:** the word as written (`word#2` for a repeat; the chunk's text in role units).
    - **Exam checks:** every block except the hook has `checks: {skills: ["job:adj", "gap:"], n: 2}`,
      naming the questions that test it. Skills are keys or prefixes; quote them. Each needs at least

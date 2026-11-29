@@ -1,0 +1,41 @@
+# Unit 1.6 examples: parts tagged with their role, and the verb with its form. simple = present simple (habit, fact), cont = present continuous (right now). Sentences from school, friends and home.
+- {id: now-01, s: "{I}/S {play}/simple {cricket}/O {every Sunday}/M .", note: "every Sunday = a habit.", hi: "Play present simple है। Every Sunday बताता है ये हर हफ़्ते की आदत है। I के साथ s नहीं लगता।"}
+- {id: now-02, s: "{I}/S {am playing}/cont {cricket}/O {now}/M .", note: "now = happening at this moment.", hi: "Am playing present continuous है। Now यानी अभी, इसलिए I के साथ am, और play पर ing."}
+- {id: now-03, s: "{Riya}/S {walks}/simple {to school}/M .", note: "she → walks.", hi: "Walks present simple है, रोज़ की आदत। Riya यानी she, इसलिए verb पर s: walks."}
+- {id: now-04, s: "{Riya}/S {is walking}/cont {to school}/M {now}/M .", note: "is + walking.", hi: "Is walking present continuous है। Riya अभी पैदल जा रही है, she के साथ is, और ing."}
+- {id: now-05, s: "{The sun}/S {rises}/simple {in the east}/M .", note: "A fact that is always true.", hi: "Rises present simple है। जो बात हमेशा सच हो, उसके लिए present simple. The sun यानी it, इसलिए s."}
+- {id: now-06, s: "{Birds}/S {fly}/simple .", note: "A fact; birds = they, no -s.", hi: "Fly present simple है, हमेशा सच वाली बात। Birds कई हैं, they जैसे, इसलिए s नहीं।"}
+- {id: now-07, s: "{Look}/V ! {The birds}/S {are flying}/cont {south}/M .", note: "Look! = now.", hi: "Are flying present continuous है। Look! बताता है कि चिड़ियाँ अभी उड़ रही हैं। They के साथ are."}
+- {id: now-08, s: "{Kabir}/S {goes}/simple {to bed}/M {at nine}/M .", note: "go → goes.", hi: "Goes present simple है, रोज़ की आदत। Go के आख़िर में o है, इसलिए he के साथ es लगता है: goes."}
+- {id: now-09, s: "{Mom}/S {watches}/simple {the news}/O {every night}/M .", note: "watch → watches.", hi: "Watches present simple है, हर रात की आदत। Watch के आख़िर में ch है, इसलिए es: watches."}
+- {id: now-10, s: "{Meera}/S {studies}/simple {after dinner}/M .", note: "study → studies.", hi: "Studies present simple है। Study के आख़िर में y है और उससे पहले d, इसलिए y हटकर ies: studies."}
+- {id: now-11, s: "{Meera}/S {is studying}/cont {right now}/M .", note: "study + -ing = studying.", hi: "Is studying present continuous है। Right now यानी बिल्कुल अभी। Study पर सीधा ing लगता है: studying."}
+- {id: now-12, s: "{We}/S {are having}/cont {a maths test}/O {today}/M .", note: "today, happening now.", hi: "Are having present continuous है। आज, अभी, test चल रहा है। We के साथ are, और ing."}
+- {id: now-13, s: "{We}/S {have}/simple {maths}/O {on Mondays}/M .", note: "on Mondays = every Monday.", hi: "Have present simple है। On Mondays यानी हर Monday, ये timetable की आदत है।"}
+- {id: now-14, s: "{Listen}/V ! {The baby}/S {is crying}/cont .", note: "Listen! = now.", hi: "Is crying present continuous है। Listen! यानी सुनो, baby अभी रो रहा है।"}
+- {id: now-15, s: "{Babies}/S {cry}/simple {a lot}/M .", note: "A general fact.", hi: "Cry present simple है। Babies बहुत रोते हैं, ये आम सच बात है। They के साथ s नहीं।"}
+- {id: now-16, s: "{Aarav}/S {is running}/cont {to the gate}/M .", note: "run → running (double n).", hi: "Is running present continuous है। Run पर ing लगाते समय n दो बार: running."}
+- {id: now-17, s: "{The children}/S {are swimming}/cont {in the pool}/M .", note: "swim → swimming.", hi: "Are swimming present continuous है। Swim पर ing लगाते समय m दो बार: swimming. Children यानी they, इसलिए are."}
+- {id: now-18, s: "{Dad}/S {is making}/cont {pancakes}/O .", note: "make → making (drop e).", hi: "Is making present continuous है। Make के आख़िर का e हटाकर ing: making."}
+- {id: now-19, s: "{I}/S {always}/M {drink}/simple {milk}/O {at night}/M .", note: "always = habit.", hi: "Drink present simple है। Always यानी हमेशा, ये आदत वाला शब्द है।"}
+- {id: now-20, s: "{Rohan}/S {never}/M {eats}/simple {broccoli}/O .", note: "never = habit word too.", hi: "Eats present simple है। Never यानी कभी नहीं, ये भी आदत बताता है। He के साथ s."}
+- {id: now-21, s: "{It}/S {is raining}/cont {outside}/M .", note: "Right now.", hi: "Is raining present continuous है। बाहर अभी बारिश हो रही है।"}
+- {id: now-22, s: "{It}/S {rains}/simple {a lot}/M {in July}/M .", note: "Every year: a fact.", hi: "Rains present simple है। July में बहुत बारिश होती है, ये हर साल की बात है।"}
+- {id: now-23, s: "{Diya}/S {is wearing}/cont {a yellow dress}/O {today}/M .", note: "today only.", hi: "Is wearing present continuous है। आज, अभी, उसने पीली dress पहनी है।"}
+- {id: now-24, s: "{Diya}/S {wears}/simple {glasses}/O .", note: "Always: a habit.", hi: "Wears present simple है। Diya हमेशा चश्मा पहनती है, ये रोज़ की बात है।"}
+- {id: now-25, s: "{My grandpa}/S {reads}/simple {the paper}/O {every morning}/M .", note: "every morning = habit.", hi: "Reads present simple है। Every morning आदत बताता है। He के साथ s."}
+- {id: now-26, s: "{The cat}/S {is sleeping}/cont {on my bed}/M .", note: "Happening now.", hi: "Is sleeping present continuous है। बिल्ली अभी मेरे bed पर सो रही है।"}
+- {id: now-27, s: "{You}/S {are sitting}/cont {on my pencil}/O !", note: "sit → sitting.", hi: "Are sitting present continuous है, अभी की बात। Sit पर ing लगाते समय t दो बार: sitting."}
+- {id: now-28, s: "{Our teacher}/S {gives}/simple {homework}/O {every day}/M .", note: "every day = habit.", hi: "Gives present simple है, हर दिन की आदत। Our teacher यानी he या she, इसलिए s."}
+- {id: now-29, s: "{We}/S {usually}/M {walk}/simple {home}/M {together}/M .", note: "usually = habit.", hi: "Walk present simple है। Usually यानी आम तौर पर, आदत वाला शब्द। We के साथ s नहीं।"}
+- {id: now-30, s: "{Kabir and I}/S {are building}/cont {a sandcastle}/O .", note: "two people → are.", hi: "Are building present continuous है। Kabir and I दो लोग हैं, we जैसे, इसलिए are."}
+- {id: now-31, s: "{Water}/S {boils}/simple {at 100 degrees}/M .", note: "A science fact.", hi: "Boils present simple है। Science की हमेशा सच वाली बात। Water यानी it, इसलिए s."}
+- {id: now-32, s: "{The water}/S {is boiling}/cont .", note: "Right now on the stove.", hi: "Is boiling present continuous है। पानी अभी उबल रहा है।"}
+- {id: now-33, s: "{She}/S {sometimes}/M {forgets}/simple {her tiffin}/O .", note: "sometimes = habit.", hi: "Forgets present simple है। Sometimes यानी कभी कभी, ये भी आदत वाला शब्द है।"}
+- {id: now-34, s: "{I}/S {am waiting}/cont {for the bus}/M .", note: "At this moment.", hi: "Am waiting present continuous है। मैं अभी bus का इंतज़ार कर रहा हूँ। I के साथ am."}
+- {id: now-35, s: "{Moti}/S {barks}/simple {at the postman}/O {every day}/M .", note: "every day = habit.", hi: "Barks present simple है। Moti हर दिन डाकिए पर भौंकता है, ये आदत है।"}
+- {id: now-36, s: "{Moti}/S {is barking}/cont {now}/M .", note: "now.", hi: "Is barking present continuous है। Moti अभी भौंक रहा है।"}
+- {id: now-37, s: "{My friends}/S {live}/simple {near the park}/M .", note: "live = always true.", hi: "Live present simple है। मेरे दोस्त हमेशा park के पास रहते हैं। Friends कई हैं, s नहीं।"}
+- {id: now-38, s: "{The shop}/S {opens}/simple {at ten}/M .", note: "timetable = present simple.", hi: "Opens present simple है। दुकान रोज़ दस बजे खुलती है, ये तय समय की बात है।"}
+- {id: now-39, s: "{Grandma}/S {is telling}/cont {us}/O {a story}/O .", note: "Right now.", hi: "Is telling present continuous है। दादी अभी हमें कहानी सुना रही हैं।"}
+- {id: now-40, s: "{He}/S {often}/M {flies}/simple {kites}/O {on the roof}/M .", note: "fly → flies.", hi: "Flies present simple है। Often यानी अक्सर, आदत। Fly के आख़िर में y, इसलिए ies: flies."}

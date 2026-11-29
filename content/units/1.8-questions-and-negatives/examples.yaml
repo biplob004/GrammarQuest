@@ -1,0 +1,41 @@
+# Unit 1.8 examples: aux = helper verb (do, does, did, am, is, are, will), neg = not, V = the main verb; other parts by role. Sentences from school, friends and home.
+- {id: qn-01, s: "{Are}/aux {you}/S {hungry}/C ?", note: "be moves to the front.", hi: "Are helper verb है, सवाल के लिए सबसे आगे आया। You are hungry बनता है Are you hungry?"}
+- {id: qn-02, s: "{Is}/aux {Riya}/S {in your class}/C ?", note: "Is + subject.", hi: "Is helper verb है, आगे आया। Riya is in your class का सवाल: Is Riya in your class?"}
+- {id: qn-03, s: "{Do}/aux {you}/S {like}/V {ice cream}/O ?", note: "No helper → do.", hi: "Do helper verb है। You like में कोई helper नहीं था, इसलिए do आगे आया। Like असली काम वाला verb है।"}
+- {id: qn-04, s: "{Does}/aux {Kabir}/S {play}/V {the drums}/O ?", note: "he → does; play stays plain.", hi: "Does helper verb है, Kabir यानी he के लिए। Does ने s ले लिया, इसलिए play सादा, plays नहीं।"}
+- {id: qn-05, s: "{Did}/aux {you}/S {finish}/V {your homework}/O ?", note: "past → did; plain verb.", hi: "Did helper verb है, बीती बात के सवाल के लिए। Did के बाद सादा finish, finished नहीं।"}
+- {id: qn-06, s: "{Will}/aux {you}/S {come}/V {to my party}/M ?", note: "will moves to the front.", hi: "Will helper verb है, सवाल में आगे आया: Will you come to my party?"}
+- {id: qn-07, s: "{What}/O {are}/aux {you}/S {drawing}/V ?", note: "Question word, helper, subject.", hi: "What सवाल वाला शब्द है, सबसे पहले। फिर helper are, फिर you, फिर drawing. What you are drawing गलत है।"}
+- {id: qn-08, s: "{Where}/M {do}/aux {you}/S {live}/V ?", note: "Where + do + you + live.", hi: "Where सबसे पहले, फिर helper do, फिर you, फिर live. Where you live अधूरा है, do चाहिए।"}
+- {id: qn-09, s: "{Why}/M {are}/aux {you}/S {late}/C ?", note: "Not 'Why you are late?'", hi: "Why के ठीक बाद helper are, फिर you: Why are you late? Why you are late गलत है।"}
+- {id: qn-10, s: "{When}/M {does}/aux {the bus}/S {come}/V ?", note: "it → does.", hi: "When सबसे पहले, फिर does, क्योंकि the bus यानी it. फिर सादा come."}
+- {id: qn-11, s: "{What}/O {did}/aux {Meera}/S {say}/V ?", note: "past question: did + plain verb.", hi: "What, फिर did, फिर Meera, फिर सादा say. Did ने बीता समय बताया, इसलिए said नहीं।"}
+- {id: qn-12, s: "{How}/M {do}/aux {you}/S {make}/V {a paper boat}/O ?", note: "How + do.", hi: "How यानी कैसे, सबसे पहले। फिर do, फिर you, फिर make."}
+- {id: qn-13, s: "{I}/S {am}/aux {not}/neg {sleepy}/C .", note: "am + not.", hi: "Not ना वाला शब्द है, am के ठीक बाद: I am not sleepy. Am के साथ do नहीं लगता।"}
+- {id: qn-14, s: "{She}/S {is}/aux {not}/neg {at school}/C {today}/M .", note: "is not = isn't.", hi: "Not, is के ठीक बाद: She is not at school, छोटा करके she isn't."}
+- {id: qn-15, s: "{We}/S {are}/aux {not}/neg {ready}/C {yet}/M .", note: "are not = aren't.", hi: "Not, are के ठीक बाद: We are not ready, छोटा करके we aren't."}
+- {id: qn-16, s: "{I}/S {do}/aux {not}/neg {like}/V {bitter gourd}/O .", note: "do not = don't.", hi: "Do helper है, not उसके बाद: I do not like, यानी I don't like. I no like गलत है।"}
+- {id: qn-17, s: "{He}/S {does}/aux {not}/neg {eat}/V {eggs}/O .", note: "he → doesn't + plain verb.", hi: "He के साथ does, फिर not: does not, यानी doesn't. फिर सादा eat, eats नहीं।"}
+- {id: qn-18, s: "{They}/S {did}/aux {not}/neg {come}/V {to the match}/M .", note: "did not = didn't.", hi: "Did not, यानी didn't, बीती बात में ना। फिर सादा come, came नहीं।"}
+- {id: qn-19, s: "{I}/S {will}/aux {not}/neg {be}/V {late}/C .", note: "will not = won't.", hi: "Not, will के बाद: I will not be late, छोटा करके I won't be late."}
+- {id: qn-20, s: "{The shop}/S {does}/aux {not}/neg {open}/V {on Monday}/M .", note: "it → doesn't.", hi: "The shop यानी it, इसलिए does not, फिर सादा open."}
+- {id: qn-21, s: "{Is}/aux {it}/S {raining}/V ?", note: "Is + it + -ing.", hi: "Is आगे आया, फिर it, फिर raining. It is raining का सवाल: Is it raining?"}
+- {id: qn-22, s: "{Are}/aux {they}/S {playing}/V {outside}/M ?", note: "Are + they + -ing.", hi: "Are आगे, फिर they, फिर playing. They are playing का सवाल।"}
+- {id: qn-23, s: "{Was}/aux {the film}/S {good}/C ?", note: "was moves to the front.", hi: "Was helper verb है, बीते समय का is. सवाल में आगे: Was the film good?"}
+- {id: qn-24, s: "{Were}/aux {you}/S {at home}/C {yesterday}/M ?", note: "were moves to the front.", hi: "Were, बीते समय का are. सवाल में आगे: Were you at home yesterday?"}
+- {id: qn-25, s: "{Do}/aux {your friends}/S {walk}/V {to school}/M ?", note: "they → do.", hi: "Your friends यानी they, इसलिए do. फिर सादा walk."}
+- {id: qn-26, s: "{Does}/aux {your grandma}/S {tell}/V {stories}/O ?", note: "she → does.", hi: "Your grandma यानी she, इसलिए does, और फिर सादा tell."}
+- {id: qn-27, s: "{Did}/aux {the puppy}/S {eat}/V {my sock}/O ?", note: "Did + plain eat.", hi: "Did बीती बात के लिए, फिर the puppy, फिर सादा eat, ate नहीं।"}
+- {id: qn-28, s: "{Who}/S {is}/aux {your best friend}/C ?", note: "Who + is.", hi: "Who यानी कौन, सबसे पहले, फिर is: Who is your best friend?"}
+- {id: qn-29, s: "{Riya}/S {does}/aux {not}/neg {have}/V {a phone}/O .", note: "doesn't have, not doesn't has.", hi: "Does not के बाद सादा have, has नहीं: Riya doesn't have a phone."}
+- {id: qn-30, s: "{We}/S {did}/aux {not}/neg {see}/V {the fireworks}/O .", note: "didn't see, not didn't saw.", hi: "Did not के बाद सादा see, saw नहीं: We didn't see the fireworks."}
+- {id: qn-31, s: "{Can}/aux {you}/S {swim}/V ?", note: "can is a helper too.", hi: "Can भी helper verb है। सवाल में आगे आता है: Can you swim?"}
+- {id: qn-32, s: "{I}/S {can}/aux {not}/neg {find}/V {my pencil}/O .", note: "can not = can't.", hi: "Can के बाद not, साथ मिलाकर cannot या can't: I can't find my pencil."}
+- {id: qn-33, s: "{What}/O {do}/aux {you}/S {want}/V {for lunch}/M ?", note: "What + do + you + want.", hi: "What सबसे पहले, फिर do, फिर you, फिर want. What you want अधूरा है।"}
+- {id: qn-34, s: "{Where}/M {is}/aux {my blue pen}/S ?", note: "Where + is + subject.", hi: "Where सबसे पहले, फिर is, फिर my blue pen: Where is my blue pen? Where my blue pen is गलत है।"}
+- {id: qn-35, s: "{Why}/M {did}/aux {Aarav}/S {cry}/V ?", note: "Why + did + plain verb.", hi: "Why, फिर did, फिर Aarav, फिर सादा cry, cried नहीं।"}
+- {id: qn-36, s: "{The baby}/S {is}/aux {not}/neg {sleeping}/V .", note: "is not + -ing.", hi: "Not, is के बाद: The baby is not sleeping, यानी isn't sleeping."}
+- {id: qn-37, s: "{Do}/aux {not}/neg {touch}/V {the stove}/O !", note: "Don't + verb: a warning.", hi: "Do not touch, यानी don't touch, मत छुओ। किसी को मना करने के लिए do not सबसे आगे।"}
+- {id: qn-38, s: "{Are}/aux {you}/S {coming}/V {with us}/M ?", note: "Are + you + coming.", hi: "Are आगे, फिर you, फिर coming: Are you coming with us?"}
+- {id: qn-39, s: "{Kabir}/S {was}/aux {not}/neg {happy}/C .", note: "was not = wasn't.", hi: "Not, was के बाद: Kabir was not happy, छोटा करके wasn't."}
+- {id: qn-40, s: "{Will}/aux {it}/S {rain}/V {tomorrow}/M ?", note: "Will + it + rain.", hi: "Will आगे, फिर it, फिर सादा rain: Will it rain tomorrow?"}

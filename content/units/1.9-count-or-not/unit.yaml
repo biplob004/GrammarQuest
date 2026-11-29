@@ -1,0 +1,190 @@
+id: "1.9"
+slug: count-or-not
+level: 1
+title: "Countable and uncountable nouns"
+subtitle: "Some things we count (a pencil, two pencils); some we don't (milk, rice, homework). That decides a / an, -s, many or much, and there is or there are."
+taxonomy: forms
+compare: [cn, un]
+intro_hi: "इस unit में हम नाम वाले शब्दों को दो तरह से देखेंगे। कुछ चीज़ें गिनी जाती हैं, एक pencil, दो pencils. और कुछ नहीं गिनी जातीं, जैसे milk, rice, homework. इसी से तय होता है a लगेगा या नहीं, s लगेगा या नहीं, और many या much."
+goal: "Tell a thing you count (a pencil, two pencils) from one you don't (some milk, some homework), and choose a / an or some, many or much, and there is or there are."
+can_do:
+  - "Say a pencil, two pencils, but some milk and two glasses of milk"
+  - "Never say a homework, advices or furnitures"
+  - "Choose many or much, and there is or there are"
+goal_hi: "इस unit के बाद आप पहचान पाएँगे कि कौन सी चीज़ गिनी जाती है, जैसे a pencil, two pencils, और कौन सी नहीं, जैसे some milk. और आप सही चुन पाएँगे: a या some, many या much, there is या there are."
+
+teach:
+  intro:
+    hi: "नमस्ते! आज हम नाम वाले शब्दों के दो परिवार देखेंगे। पहला, countable noun, यानी ऐसी चीज़ जिसे हम एक, दो, तीन करके गिन सकते हैं, जैसे pencil, apple, friend. एक हो तो आगे a या an, a pencil. ज़्यादा हों तो आख़िर में s, two pencils. दूसरा, uncountable noun, यानी ऐसी चीज़ जिसे हम एक, दो करके नहीं गिनते, जैसे milk, water, rice, sugar, और homework, advice, information जैसी बातें भी। इनके आगे a नहीं लगता और आख़िर में s नहीं लगता। हम कहते हैं some milk, या गिनना हो तो two glasses of milk, यानी हम गिलास गिनते हैं, दूध नहीं। अब रंगीन sentences देखिए और हर रंगीन शब्द पर tap कीजिए।"
+  samples:
+    - s: "I/pro have/v a/det pencil/cn and/conj two/adj erasers/cn ."
+      why:
+        pencil: "यहाँ pencil एक countable noun है। Pencil गिन सकते हैं, एक pencil, दो pencils. एक है, इसलिए आगे a लगा।"
+        erasers: "यहाँ erasers भी countable noun है। दो हैं, इसलिए आख़िर में s लगा: two erasers."
+      hi: "Pencil और eraser गिन सकते हैं। एक हो तो a pencil, ज़्यादा हों तो s लगाओ, two erasers."
+    - s: "Mom/n bought/v some/det milk/un ."
+      why:
+        milk: "यहाँ milk एक uncountable noun है। दूध को हम एक दूध, दो दूध नहीं गिनते। इसलिए a milk नहीं, milks भी नहीं। हम कहते हैं some milk, थोड़ा दूध।"
+      hi: "Milk गिना नहीं जाता, इसलिए a milk नहीं, some milk. गिनना हो तो कहिए a glass of milk, दो हों तो two glasses of milk."
+    - s: "We/pro have/v a/det lot/n of/prep homework/un today/adv ."
+      why:
+        homework: "यहाँ homework एक uncountable noun है। Hindi में हम कहते हैं दो homework मिले, पर English में homework गिना नहीं जाता। इसलिए a homework या homeworks नहीं, बस homework या a lot of homework."
+      hi: "Homework uncountable है। Two homeworks गलत है। कहिए a lot of homework, या गिनना हो तो two pieces of homework."
+    - s: "There/pro are/v three/adj puppies/cn in/prep the/det box/cn ."
+      why:
+        puppies: "यहाँ puppies countable noun है। तीन puppies, गिन सकते हैं। Puppy का y हटकर ies लगा।"
+        box: "यहाँ box भी countable noun है, एक box. The लगा है, क्योंकि कौन सा box, ये पता है।"
+      hi: "कई गिनी जाने वाली चीज़ों के लिए there are: There are three puppies. एक के लिए there is: There is a box."
+    - s: "There/pro is/v some/det rice/un on/prep the/det plate/cn ."
+      why:
+        rice: "यहाँ rice uncountable noun है। चावल का एक एक दाना कोई नहीं गिनता। इसलिए a rice नहीं, rices नहीं, बस some rice. और uncountable के साथ there is, there are नहीं।"
+        plate: "यहाँ plate countable noun है, एक plate, दो plates."
+      hi: "Rice uncountable है, इसलिए there is some rice. Plate countable है, a plate, two plates."
+    - s: "How/adv many/det friends/cn came/v ?"
+      why:
+        friends: "यहाँ friends countable noun है। दोस्त गिने जाते हैं, इसलिए how many friends. Many गिनी जाने वाली चीज़ों के साथ आता है।"
+      hi: "कितने, गिनी जाने वाली चीज़ों के लिए how many: How many friends came?"
+    - s: "How/adv much/det water/un do/v you/pro drink/v ?"
+      why:
+        water: "यहाँ water uncountable noun है। पानी गिना नहीं जाता, इसलिए how much water. Much न गिनी जाने वाली चीज़ों के साथ आता है।"
+      hi: "कितना, न गिनी जाने वाली चीज़ों के लिए how much: How much water do you drink?"
+    - s: "Grandpa/n gave/v me/pro some/det good/adj advice/un ."
+      why:
+        advice: "यहाँ advice uncountable noun है। सलाह को English में गिनते नहीं, इसलिए an advice या advices नहीं। कहिए some advice, या a piece of advice."
+      hi: "Advice uncountable है। Grandpa gave me some advice. एक सलाह बोलनी हो तो a piece of advice."
+  find:
+    - s: "Riya/n has/v three/adj kites/cn ."
+      find: cn
+      hint_hi: "Countable noun यानी ऐसी चीज़ जिसे एक, दो, तीन करके गिन सकें। यहाँ क्या गिना गया है?"
+      why:
+        kites: "यहाँ kites countable noun है। तीन पतंगें, गिन सकते हैं, इसलिए s लगा।"
+      hi: "Kites countable noun है, three kites."
+    - s: "Please/adv pass/v the/det sugar/un ."
+      find: un
+      hint_hi: "Uncountable noun यानी ऐसी चीज़ जिसे एक, दो करके नहीं गिनते। चीनी के दाने कोई गिनता है?"
+      why:
+        sugar: "यहाँ sugar uncountable noun है। चीनी के दाने नहीं गिनते, इसलिए a sugar या sugars नहीं।"
+      hi: "Sugar uncountable noun है। A sugar नहीं कहते, कहिए some sugar या a spoon of sugar."
+    - s: "I/pro need/v an/det umbrella/cn ."
+      find: cn
+      hint_hi: "जिस शब्द के आगे an लगा है, वो एक गिनी जाने वाली चीज़ है। ढूँढिए।"
+      why:
+        umbrella: "यहाँ umbrella countable noun है, एक छाता। Umbrella a, e, i, o, u की आवाज़ से शुरू होता है, इसलिए a नहीं, an."
+      hi: "Umbrella countable noun है। एक है, और a, e, i, o, u की आवाज़ से शुरू है, इसलिए an umbrella."
+    - s: "We/pro listened/v to/prep music/un after/prep dinner/n ."
+      find: un
+      hint_hi: "Music को एक, दो करके गिन सकते हैं क्या? न गिनी जाने वाली चीज़ ढूँढिए।"
+      why:
+        music: "यहाँ music uncountable noun है। संगीत गिना नहीं जाता, इसलिए a music या musics नहीं। गाने गिनने हों तो songs कहिए।"
+      hi: "Music uncountable noun है। गिनना हो तो songs, two songs."
+    - s: "There/pro is/v some/det juice/un in/prep my/det bottle/cn ."
+      find: un
+      hint_hi: "Bottle में क्या है? जिसे एक, दो करके न गिनें, वो ढूँढिए।"
+      why:
+        juice: "यहाँ juice uncountable noun है, एक तरल चीज़, गिनते नहीं। इसलिए some juice."
+        bottle: "यहाँ bottle countable noun है, एक bottle, दो bottles."
+      hi: "Juice uncountable है, some juice. Bottle countable है, my bottle, two bottles."
+    - s: "Kabir/n has/v many/det books/cn but/conj not/adv much/det time/un ."
+      find: cn
+      hint_hi: "Many गिनी जाने वाली चीज़ के साथ आता है। Many के बाद क्या है?"
+      why:
+        books: "यहाँ books countable noun है। Books गिनी जाती हैं, इसलिए many books."
+        time: "यहाँ time uncountable noun है। समय को एक, दो करके नहीं गिनते, इसलिए much time."
+      hi: "Books countable है, इसलिए many books. Time uncountable है, इसलिए much time."
+    - s: "Diya/n bought/v two/adj loaves/cn of/prep bread/un ."
+      find: un
+      hint_hi: "Bread uncountable है, हम पाव गिनते हैं, bread नहीं। Bread ढूँढिए।"
+      why:
+        loaves: "यहाँ loaves countable noun है। Loaf यानी पाव, एक loaf, दो loaves. हम पाव गिनते हैं।"
+        bread: "यहाँ bread uncountable noun है। Breads नहीं कहते। गिनना हो तो two loaves of bread या two slices of bread."
+      hi: "Bread uncountable है। गिनने के लिए loaves या slices: two loaves of bread."
+    - s: "Is/v there/adv any/det cheese/un in/prep the/det fridge/cn ?"
+      find: un
+      hint_hi: "Cheese एक, दो करके गिनते हैं? न गिनी जाने वाली चीज़ ढूँढिए।"
+      why:
+        cheese: "यहाँ cheese uncountable noun है। इसलिए is there, और any cheese. सवाल में some की जगह अक्सर any आता है।"
+        fridge: "यहाँ fridge countable noun है, एक fridge."
+      hi: "Cheese uncountable है, इसलिए is there any cheese? Fridge countable है।"
+
+hook:
+  - type: hook
+    wrong: "Our teacher gave us many homeworks and an useful advice."
+    question: "Three words are wrong. Which ones?"
+    question_hi: "इस sentence में तीन शब्द गलत हैं। जो शब्द गलत लगें, उन पर tap कीजिए, फिर Check my guess दबाइए।"
+    right: "Our teacher gave us a lot of homework and some useful advice."
+    spot: [many, homeworks, an]
+    why: "homework and advice are uncountable: no -s, no a/an, not many. Say a lot of homework, some useful advice."
+    hi: "तीन गलतियाँ हैं। Homework गिना नहीं जाता, इसलिए homeworks नहीं, और many भी नहीं, कहिए a lot of homework. Advice भी गिना नहीं जाता, इसलिए an advice नहीं, कहिए some advice."
+
+concept:
+  - type: rule
+    checks: {skills: ["job:", "highlight:", "sort"], n: 2}
+    title: Count it, or not?
+    text: |
+      - **Countable:** things you count one by one: *a pencil, two pencils, an apple, three friends*. Singular needs **a / an** (or the, my…).
+      - **Uncountable:** things you don't count: *milk, water, rice, sugar, bread, money, music*, and ideas like *homework, advice, information, news, fun*. **No a / an, no -s.**
+      - To count an uncountable thing, count its container or piece: *a **glass** of milk, two **pieces** of advice, a **slice** of bread*.
+      - Test: can you say *two ___s*? Two pencils ✓ → countable. Two milks ✗ → uncountable.
+    sentences:
+      - "I/pro ate/v an/det apple/cn ."
+      - "I/pro drank/v some/det water/un ."
+    hi: "Countable noun वो है जिसे एक एक करके गिन सकें: a pencil, two pencils. एक हो तो आगे a या an. Uncountable noun वो है जिसे नहीं गिनते: milk, water, rice, और homework, advice, news जैसी बातें। इनके साथ a नहीं, s नहीं। गिनना हो तो उसका बर्तन या टुकड़ा गिनिए: a glass of milk, a slice of bread. आसान test: क्या two लगाकर s बोल सकते हैं? Two pencils, हाँ, तो countable. Two milks, नहीं, तो uncountable."
+  - type: rule
+    checks: {skills: ["gap:many", "gap:there", "gap:a"], n: 2}
+    title: "a / some, many / much, is / are"
+    text: |
+      - **a / an** + one countable thing: *a pen, an egg*. **some** + plurals or uncountables: *some pens, some milk*. In questions and with not, often **any**: *Do you have any milk?*
+      - **many** + countable plurals: *many friends*. **much** + uncountables: *much water* (mostly in questions and with not). **a lot of** works with both.
+      - **There is** + one thing or an uncountable: *There is a cat. There is some rice.* **There are** + plurals: *There are two cats.*
+    sentences:
+      - "There/pro are/v many/det books/cn ."
+      - "There/pro is/v much/det noise/un ."
+    hi: "एक गिनी जाने वाली चीज़ के लिए a या an: a pen, an egg. कई चीज़ों या न गिनी जाने वाली चीज़ के लिए some: some pens, some milk. सवाल और ना में अक्सर any: Do you have any milk? Many गिनी जाने वाली चीज़ों के साथ, many friends. Much न गिनी जाने वाली के साथ, much water. A lot of दोनों के साथ चलता है। There is एक चीज़ या न गिनी जाने वाली चीज़ के लिए, there is some rice. There are कई चीज़ों के लिए, there are two cats."
+
+compare_blocks:
+  - type: counter
+    checks: {skills: ["gap:s", "gap:a", "sort"], n: 2}
+    title: Count them
+    note: "Tap + to add one more. Countable words turn plural; uncountable words never do."
+    items:
+      - {word: pencil, tag: cn, plural: pencils, hi: "Pencil countable है। एक हो तो a pencil, दो हों तो two pencils, s लग जाता है।"}
+      - {word: milk, tag: un, measure: glass, measures: glasses, hi: "Milk uncountable है। एक हो तो some milk. ज़्यादा के लिए गिलास गिनते हैं: two glasses of milk. Two milks कभी नहीं।"}
+      - {word: apple, tag: cn, plural: apples, hi: "Apple countable है, और a, e, i, o, u की आवाज़ से शुरू होता है, इसलिए an apple. फिर two apples."}
+      - {word: bread, tag: un, measure: slice, measures: slices, hi: "Bread uncountable है। Some bread, और गिनना हो तो two slices of bread. Two breads नहीं।"}
+      - {word: puppy, tag: cn, plural: puppies, hi: "Puppy countable है। A puppy, two puppies. Y हटकर ies लगता है।"}
+      - {word: homework, tag: un, measure: piece, measures: pieces, hi: "Homework uncountable है। Some homework, और गिनना हो तो two pieces of homework. Two homeworks कभी नहीं।"}
+    hi: "हर card पर + दबाइए। Pencil, apple, puppy गिने जाते हैं, इसलिए two pencils, s लग जाता है। Milk, bread, homework गिने नहीं जाते, इसलिए s कभी नहीं लगता। इनके लिए हम गिलास, slice या piece गिनते हैं: two glasses of milk."
+  - type: pairs
+    checks: {skills: ["pair"], n: 2}
+    title: Same word, two families
+    note: "A few words can be both. One whole thing → countable; some of the stuff → uncountable."
+    items:
+      - {s: "Grandma baked a [cake] for my birthday.", answer: cn}
+      - {s: "Would you like some [cake]?", answer: un}
+      - {s: "There is a [chicken] in the farm.", answer: cn}
+      - {s: "We had [chicken] for dinner.", answer: un}
+    hi: "कुछ शब्द दोनों हो सकते हैं। A cake यानी एक पूरा cake, गिना जा सकता है। Some cake यानी cake का थोड़ा हिस्सा, गिनते नहीं। A chicken यानी एक मुर्गी, जानवर। Chicken for dinner यानी खाने वाला chicken, गिनते नहीं।"
+  - type: traps
+    checks: {skills: ["fix:"], n: 2}
+    title: Watch out
+    items:
+      - wrong: "We bought a new furniture."
+        right: "We bought some new furniture."
+        why: "furniture is uncountable: no a."
+        hi: "A furniture गलत है। Furniture uncountable है, इसलिए a नहीं: some new furniture, या a new table, a new chair."
+      - wrong: "Our teacher gave us many homeworks."
+        right: "Our teacher gave us a lot of homework."
+        why: "homework is uncountable: no -s, not many."
+        hi: "Many homeworks गलत है। Homework uncountable है, s नहीं लगता, और many नहीं, a lot of: a lot of homework."
+      - wrong: "There is many students in the hall."
+        right: "There are many students in the hall."
+        why: "plurals take there are."
+        hi: "There is many students गलत है। Students कई हैं, इसलिए there are."
+      - wrong: "Can you give me an information?"
+        right: "Can you give me some information?"
+        why: "information is uncountable."
+        hi: "An information गलत है। Information uncountable है, इसलिए some information, informations भी नहीं।"
+      - wrong: "I have a good news!"
+        right: "I have some good news!"
+        why: "news is uncountable, though it ends in -s."
+        hi: "A good news गलत है। News के आख़िर में s दिखता है, पर ये uncountable है: some good news, और the news is, are नहीं।"

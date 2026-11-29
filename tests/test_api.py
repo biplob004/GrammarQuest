@@ -86,7 +86,8 @@ def test_learn_teaches_before_asking(client):
     client.post("/api/login", json={"name": "Tester"})
     h = {"X-User": "Tester"}
     assert client.post("/api/units/1.1/session", headers=h).status_code in (404, 405)   # no guided session
-    for uid in ("1.1", "1.2", "1.3", "1.4"):
+    from backend import content
+    for uid in content.units():
         t = client.get(f"/api/units/{uid}", headers=h).json()["teach"]
         assert t["intro"]["hi"]["audio"] and "lines" not in t["intro"]
         assert t["samples"] and t["find"]

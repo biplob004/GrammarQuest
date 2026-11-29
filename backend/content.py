@@ -44,6 +44,10 @@ class Tags(M):
     pos: dict[str, Tag]
     helpers: dict[str, Tag]
     roles: dict[str, Tag]
+    forms: dict[str, Tag] = {}  # verb forms and noun kinds (Units 1.5–1.9): state verb, present continuous, countable…
+
+    def all(self) -> dict[str, Tag]:
+        return {**self.pos, **self.helpers, **self.roles, **self.forms}
 
 
 # ---------------- lesson blocks (hook / concept / compare steps) ----------------
@@ -146,7 +150,94 @@ class L1Order(M):
     checks: Checks | None = None
 
 
-Block = Annotated[Union[Hook, Rule, Lenses, SwapDemo, Pairs, Traps, Machine, L1Order], Field(discriminator="type")]
+class Chooser(M):
+    """Pick a subject (I, you, he…) and watch each verb change to its form (am/is/are, have/has, do/does)."""
+    type: Literal["chooser"]
+    title: str
+    note: str
+    subjects: list[str]
+    columns: list["ChooserColumn"]
+    hi: str = ""
+    checks: Checks | None = None
+
+
+class ChooserColumn(M):
+    label: str
+    forms: dict[str, str]        # subject → the verb form
+    after: str = ""              # the rest of the sentence shown after the form ("happy.")
+
+
+class TimelineItem(M):
+    s: str
+    when: Literal["habit", "now", "past", "future", "plan"]
+    hi: str
+
+
+class Timeline(M):
+    """Place each sentence on a time line: again and again, right now, before, later, or planned."""
+    type: Literal["timeline"]
+    title: str
+    note: str
+    items: list[TimelineItem]
+    hi: str = ""
+    checks: Checks | None = None
+
+
+class MorphCard(M):
+    steps: list[str]             # one word in each form: go → went → didn't go
+
+
+class Morph(M):
+    """Cards that flip through a word's forms (go → went → didn't go)."""
+    type: Literal["morph"]
+    title: str
+    note: str
+    labels: list[str]            # what each step is (Today, Yesterday, Not yesterday)
+    items: list[MorphCard]
+    hi: str = ""
+    checks: Checks | None = None
+
+
+class FlipItem(M):
+    statement: str
+    question: str
+    negative: str
+    hi: str
+
+
+class Flip(M):
+    """One sentence turned into a question and a negative: the helper jumps to the front, not slides in."""
+    type: Literal["flip"]
+    title: str
+    note: str
+    items: list[FlipItem]
+    hi: str = ""
+    checks: Checks | None = None
+
+
+class CounterItem(M):
+    word: str
+    tag: str                     # cn (countable) or un (uncountable)
+    plural: str = ""             # countable: pencils
+    measure: str = ""            # uncountable: glass (a glass of milk)
+    measures: str = ""           # glasses
+    hi: str
+
+
+class Counter(M):
+    """Tap + to add more: a countable noun turns plural; an uncountable one never does (2 glasses of milk)."""
+    type: Literal["counter"]
+    title: str
+    note: str
+    items: list[CounterItem]
+    hi: str = ""
+    checks: Checks | None = None
+
+
+Chooser.model_rebuild()
+
+Block = Annotated[Union[Hook, Rule, Lenses, SwapDemo, Pairs, Traps, Machine, L1Order, Chooser, Timeline, Morph, Flip, Counter],
+                  Field(discriminator="type")]
 
 
 # ---------------- banks ----------------
@@ -270,7 +361,7 @@ class UnitMeta(M):
     level: int
     title: str
     subtitle: str
-    taxonomy: Literal["pos", "roles"]
+    taxonomy: Literal["pos", "roles", "forms"]    # forms: any tag; verb forms and noun kinds on top of roles or word jobs
     compare: list[str]
     intro_hi: str
     goal: str
@@ -350,7 +441,7 @@ def _norm(s: str) -> str:
 def check_unit(u: Unit, tags: Tags) -> list[str]:
     """Rules pydantic can't express. Returns human-readable problems (empty = fine)."""
     errs: list[str] = []
-    known = set(tags.roles) if u.meta.taxonomy == "roles" else set(tags.pos) | set(tags.helpers)
+    known = {"roles": set(tags.roles), "pos": set(tags.pos) | set(tags.helpers), "forms": set(tags.all())}[u.meta.taxonomy]
     where = u.meta.id
 
     def tagged(s: str, ctx: str, full: bool = False):
@@ -473,6 +564,27 @@ def check_unit(u: Unit, tags: Tags) -> list[str]:
         elif isinstance(b, L1Order):
             tagged(b.english, "l1order", full=True)
             tagged(b.hindi, "l1order", full=True)
+        elif isinstance(b, Chooser):
+            for c in b.columns:
+                if set(c.forms) != set(b.subjects):
+                    errs.append(f"{where} chooser {c.label!r}: forms must cover exactly the subjects {b.subjects}")
+        elif isinstance(b, Timeline):
+            for it in b.items:
+                tagged(it.s, "timeline", full=True)
+        elif isinstance(b, Morph):
+            for c in b.items:
+                if len(c.steps) != len(b.labels):
+                    errs.append(f"{where} morph {c.steps}: needs one step per label {b.labels}")
+        elif isinstance(b, Flip):
+            for it in b.items:
+                for s in (it.statement, it.question, it.negative):
+                    tagged(s, "flip", full=True)
+        elif isinstance(b, Counter):
+            for it in b.items:
+                if it.tag not in known:
+                    errs.append(f"{where} counter {it.word!r}: unknown tag {it.tag!r}")
+                if it.tag == "cn" and not it.plural or it.tag == "un" and not (it.measure and it.measures):
+                    errs.append(f"{where} counter {it.word!r}: countable needs plural; uncountable needs measure(s)")
         ch = getattr(b, "checks", None)
         if ch and ch.skills:
             have = [q for q in u.practice if skill_matches(skill(q), ch.skills)]
@@ -663,7 +775,7 @@ def hi(text: str) -> dict:
 
 def block_payload(b) -> dict:
     d = b.model_dump()
-    if isinstance(b, (Hook, Rule, Lenses, SwapDemo, Pairs, Machine, L1Order)) and getattr(b, "hi", ""):
+    if not isinstance(b, Traps) and getattr(b, "hi", ""):
         d["hi"] = hi(b.hi)
     if isinstance(b, Hook):
         d["question_hi"] = hi(b.question_hi)
@@ -685,6 +797,13 @@ def block_payload(b) -> dict:
         d["chunks"] = [parse(c)[0].as_dict() for c in b.chunks]
     elif isinstance(b, L1Order):
         d["hindi"], d["english"] = sent(b.hindi), sent(b.english)
+    elif isinstance(b, Timeline):
+        d["items"] = [{"s": sent(x.s), "when": x.when, "hi": hi(x.hi)} for x in b.items]
+    elif isinstance(b, Flip):
+        d["items"] = [{"statement": sent(x.statement), "question": sent(x.question), "negative": sent(x.negative),
+                       "hi": hi(x.hi)} for x in b.items]
+    elif isinstance(b, Counter):
+        d["items"] = [{**x.model_dump(), "hi": hi(x.hi)} for x in b.items]
     return d
 
 
@@ -694,8 +813,9 @@ def task_hi(u: Unit, q) -> str:
     """What the question asks and how to decide, in Hindi. It is the only explanation of the task the
     learner sees (the English line only names the task), so it says what each word job means."""
     t = tags()
-    pool = {**t.pos, **t.helpers, **t.roles}
+    pool = t.all()
     opts = getattr(q, "options", None) or u.meta.compare
+    forms = u.meta.taxonomy == "forms"
 
     def meanings(codes) -> str:
         return " ".join(pool[c].job_hi for c in codes if c in pool)
@@ -705,6 +825,12 @@ def task_hi(u: Unit, q) -> str:
         n = sum(1 for x in parse(q.s) if x.tag == q.find)
         count = "एक है" if n == 1 else f"{n} हैं"
         return f"{tg.job_hi} इस sentence में हर {tg.name} पर tap कीजिए, यहाँ {count}। सारे चुनने के बाद Check दबाइए।"
+    if isinstance(q, Job) and forms:
+        return ("Highlight किया गया हिस्सा देखिए। ये किस तरह का है? " + meanings(opts) +
+                " बाकी sentence भी पढ़िए, जैसे now, every day, yesterday या tomorrow जैसे शब्द, वो भी मदद करते हैं। फिर सही option चुनिए।")
+    if isinstance(q, Pair) and forms:
+        return ("दो sentences हैं। हर sentence में highlight किया हिस्सा किस तरह का है? " + meanings(opts) +
+                " पूरा sentence पढ़िए, फिर हर एक के लिए सही option चुनिए और Check दबाइए।")
     if isinstance(q, Job):
         return ("Highlight किया गया शब्द देखिए। ये इस sentence में क्या काम कर रहा है? " + meanings(opts) +
                 " एक ही शब्द अलग अलग काम कर सकता है, इसलिए देखिए यहाँ कैसे use हुआ है, फिर सही option चुनिए।")
@@ -725,6 +851,12 @@ def task_hi(u: Unit, q) -> str:
         return "इस sentence में एक गलती है।" + look + " सिर्फ गलत हिस्सा बदलकर पूरा sentence नीचे type कीजिए, फिर Check दबाइए।"
     if isinstance(q, Transform):
         return q.prompt_hi + " मतलब वही रखिए। पूरा नया sentence type कीजिए, फिर Check दबाइए।"
+    if isinstance(q, Order) and any(parse(x)[0].tag == "aux" for x in q.tiles):
+        return ("Parts को सही क्रम में tap कीजिए और सवाल बनाइए। English के सवाल में helper, जैसे do, does, did, is, are या will, "
+                "कौन से पहले आता है। फिर कौन, यानी subject, फिर काम वाला शब्द, और फिर बाकी बातें। What या where हो, तो वो सबसे पहले।")
+    if isinstance(q, Order) and forms:
+        return ("Parts को English के सही क्रम में tap कीजिए। पहले कौन, यानी subject, फिर verb, यानी काम या है वाला हिस्सा, "
+                "फिर किसे या क्या, और आख़िर में कब, कहाँ या कैसे।")
     if isinstance(q, Order):
         return ("Parts को English के सही क्रम में tap कीजिए। पहले कौन, यानी subject, फिर क्या किया, यानी verb, "
                 "फिर किस पर, यानी object, और आख़िर में कब, कहाँ या कैसे।")
@@ -734,7 +866,8 @@ def task_hi(u: Unit, q) -> str:
 def task_en(u: Unit, q) -> dict:
     """The task in one short English line (what to do). How to decide is said in Hindi (task_hi)."""
     t = tags()
-    pool = {**t.pos, **t.helpers, **t.roles}
+    pool = t.all()
+    forms = u.meta.taxonomy == "forms"
     if isinstance(q, Highlight):
         n = sum(1 for x in parse(q.s) if x.tag == q.find)
         return {"do": f"Tap every {pool[q.find].name.lower()} in this sentence ({'there is 1' if n == 1 else f'there are {n}'}), then press Check."}
@@ -749,6 +882,12 @@ def task_en(u: Unit, q) -> dict:
     }
     if isinstance(q, Transform):
         return {"do": q.prompt}
+    if forms and isinstance(q, Job):
+        return {"do": "Which kind is the highlighted part? Pick one."}
+    if forms and isinstance(q, Pair):
+        return {"do": "Choose the kind of the highlighted part in each sentence, then press Check."}
+    if isinstance(q, Order) and any(parse(x)[0].tag == "aux" for x in q.tiles):
+        return {"do": "Tap the parts in the right order to make the question."}
     return {"do": next((v for k, v in do.items() if isinstance(q, k)), "")}
 
 
@@ -853,7 +992,7 @@ def unit_context(u: Unit, step: str = "", gid: str = "", answered: bool = False,
     """A compact, plain-text picture of what the learner is studying (for the chat's system prompt)."""
     m = u.meta
     t = tags()
-    pool = t.roles if m.taxonomy == "roles" else {**t.pos, **t.helpers}
+    pool = {"roles": t.roles, "pos": {**t.pos, **t.helpers}, "forms": t.all()}[m.taxonomy]
     lines = [f"Unit {m.id}: {m.title}. {m.subtitle}",
              "Compares: " + "; ".join(f"{pool[c].name} ({pool[c].job})" for c in m.compare if c in pool)]
     for b in m.hook + m.concept + m.compare_blocks:
@@ -861,7 +1000,7 @@ def unit_context(u: Unit, step: str = "", gid: str = "", answered: bool = False,
             lines.append(f"Hook: wrong “{b.wrong}” → right “{b.right}”. {b.why}")
         elif isinstance(b, Rule):
             lines.append(f"Rule – {b.title}:\n{b.text.strip()}")
-        elif isinstance(b, (Lenses, Pairs, Machine, L1Order, SwapDemo)):
+        elif isinstance(b, (Lenses, Pairs, Machine, L1Order, SwapDemo, Chooser, Timeline, Morph, Flip, Counter)):
             lines.append(f"{b.title}: {getattr(b, 'note', '')}")
         elif isinstance(b, Traps):
             lines.append("Common mistakes: " + "; ".join(f"“{x.wrong}” → “{x.right}” ({x.why})" for x in b.items))

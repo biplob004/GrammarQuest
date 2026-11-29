@@ -1,0 +1,41 @@
+# Unit 1.7 examples: parts tagged with their role, and the verb with its time. past = past simple, will = will future, going = going to future. Sentences from school, friends and home.
+- {id: pf-01, s: "{We}/S {played}/past {cricket}/O {yesterday}/M .", note: "play + ed.", hi: "Played past simple है। Yesterday बीता कल है, और play पर ed लगाकर बीता रूप बना।"}
+- {id: pf-02, s: "{Riya}/S {went}/past {to Jaipur}/M {last week}/M .", note: "go → went.", hi: "Went past simple है। Go का बीता रूप went है, goed नहीं। Last week यानी पिछला हफ़्ता।"}
+- {id: pf-03, s: "{I}/S {ate}/past {two parathas}/O {for breakfast}/M .", note: "eat → ate.", hi: "Ate past simple है। Eat का बीता रूप ate है, ये याद करने वाला verb है।"}
+- {id: pf-04, s: "{Kabir}/S {saw}/past {a rainbow}/O .", note: "see → saw.", hi: "Saw past simple है। See का बीता रूप saw है।"}
+- {id: pf-05, s: "{Grandma}/S {came}/past {by train}/M .", note: "come → came.", hi: "Came past simple है। Come का बीता रूप came है।"}
+- {id: pf-06, s: "{Dad}/S {bought}/past {a new football}/O .", note: "buy → bought.", hi: "Bought past simple है। Buy का बीता रूप bought है, buyed नहीं।"}
+- {id: pf-07, s: "{Meera}/S {danced}/past {at the party}/M .", note: "dance + d.", hi: "Danced past simple है। Dance के आख़िर में पहले से e है, इसलिए सिर्फ़ d लगता है।"}
+- {id: pf-08, s: "{Diya}/S {studied}/past {for two hours}/M .", note: "study → studied.", hi: "Studied past simple है। Study का y हटकर ied लगता है: studied."}
+- {id: pf-09, s: "{The bus}/S {stopped}/past {near our gate}/M .", note: "stop → stopped.", hi: "Stopped past simple है। Stop पर ed लगाते समय p दो बार: stopped."}
+- {id: pf-10, s: "{I}/S {did not go}/past {to the party}/M .", note: "didn't + plain verb.", hi: "Did not go past simple है, ना वाला। Did not के बाद सादा verb go, went नहीं।"}
+- {id: pf-11, s: "{She}/S {did not eat}/past {her lunch}/O .", note: "not 'didn't ate'.", hi: "Did not eat ना वाला past है। Did ने समय बता दिया, इसलिए eat सादा रहता है, ate नहीं।"}
+- {id: pf-12, s: "{We}/S {had}/past {a picnic}/O {last Sunday}/M .", note: "have → had.", hi: "Had past simple है। Have का बीता रूप had है।"}
+- {id: pf-13, s: "{Rohan}/S {wrote}/past {a poem}/O {for his mom}/M .", note: "write → wrote.", hi: "Wrote past simple है। Write का बीता रूप wrote है।"}
+- {id: pf-14, s: "{The puppy}/S {broke}/past {my pencil}/O .", note: "break → broke.", hi: "Broke past simple है। Break का बीता रूप broke है।"}
+- {id: pf-15, s: "{Our team}/S {won}/past {the match}/O .", note: "win → won.", hi: "Won past simple है। Win का बीता रूप won है।"}
+- {id: pf-16, s: "{I}/S {found}/past {my lost eraser}/O .", note: "find → found.", hi: "Found past simple है। Find का बीता रूप found है।"}
+- {id: pf-17, s: "{Aarav}/S {ran}/past {to the shop}/M .", note: "run → ran.", hi: "Ran past simple है। Run का बीता रूप ran है।"}
+- {id: pf-18, s: "{I}/S {will help}/will {you}/O {with the sums}/M .", note: "A promise, offer: will.", hi: "Will help, will future है। ये मदद की पेशकश है। Will के बाद सादा verb help."}
+- {id: pf-19, s: "{It}/S {will be}/will {sunny}/C {tomorrow}/M .", note: "A guess about the weather.", hi: "Will be, will future है। कल धूप होगी, ये अंदाज़ा है।"}
+- {id: pf-20, s: "{I}/S {will call}/will {you}/O {tonight}/M .", note: "A promise.", hi: "Will call, will future है। ये वादा है: मैं आज रात तुम्हें phone करूँगा।"}
+- {id: pf-21, s: "{Maybe}/M {we}/S {will go}/will {to the beach}/M .", note: "maybe = a guess → will.", hi: "Will go, will future है। Maybe यानी शायद, अंदाज़ा, पक्का plan नहीं।"}
+- {id: pf-22, s: "{I}/S {will not tell}/will {anyone}/O .", note: "won't = will not.", hi: "Will not tell, will वाला ना है, छोटा करके won't. ये वादा है: मैं किसी को नहीं बताऊँगा।"}
+- {id: pf-23, s: "{We}/S {are going to visit}/going {Grandma}/O {on Sunday}/M .", note: "A plan made before.", hi: "Are going to visit, going to future है। दादी के घर जाने का plan पहले से है।"}
+- {id: pf-24, s: "{Diya}/S {is going to learn}/going {swimming}/O .", note: "she → is going to.", hi: "Is going to learn, going to future है। She के साथ is, फिर going to, फिर सादा verb."}
+- {id: pf-25, s: "{I}/S {am going to wear}/going {my new shoes}/O .", note: "I → am going to.", hi: "Am going to wear, going to future है। नए जूते पहनने का plan पहले से है।"}
+- {id: pf-26, s: "{Look}/V ! {The glass}/S {is going to fall}/going !", note: "You can see it coming.", hi: "Is going to fall, going to future है। गिलास गिरता हुआ दिख रहा है, निशानी सामने है।"}
+- {id: pf-27, s: "{Those clouds}/S {are}/V {black}/C . {It}/S {is going to rain}/going .", note: "Evidence → going to.", hi: "Is going to rain, going to future है। काले बादल निशानी हैं कि बारिश आने वाली है।"}
+- {id: pf-28, s: "{They}/S {are going to play}/going {a match}/O {after school}/M .", note: "they → are going to.", hi: "Are going to play, going to future है। They के साथ are. Match का plan पहले से है।"}
+- {id: pf-29, s: "{Kabir}/S {visited}/past {the museum}/O {two days ago}/M .", note: "two days ago = past.", hi: "Visited past simple है। Two days ago यानी दो दिन पहले, बीता समय।"}
+- {id: pf-30, s: "{Mom}/S {made}/past {kheer}/O {for my birthday}/M .", note: "make → made.", hi: "Made past simple है। Make का बीता रूप made है।"}
+- {id: pf-31, s: "{I}/S {slept}/past {early}/M {last night}/M .", note: "sleep → slept.", hi: "Slept past simple है। Sleep का बीता रूप slept है।"}
+- {id: pf-32, s: "{The kite}/S {flew}/past {over the roof}/M .", note: "fly → flew.", hi: "Flew past simple है। Fly का बीता रूप flew है।"}
+- {id: pf-33, s: "{We}/S {did not watch}/past {TV}/O {yesterday}/M .", note: "didn't + watch.", hi: "Did not watch ना वाला past है। Did not के बाद सादा watch, watched नहीं।"}
+- {id: pf-34, s: "{It}/S {is}/V {heavy}/C . {I}/S {will carry}/will {it}/O .", note: "Decided just now.", hi: "Will carry, will future है। भारी है, देखा और अभी तय किया: मैं उठा लूँगा।"}
+- {id: pf-35, s: "{Meera}/S {is going to be}/going {a doctor}/C .", note: "A plan for later.", hi: "Is going to be, going to future है। Meera ने पहले से सोचा है कि वो doctor बनेगी।"}
+- {id: pf-36, s: "{The teacher}/S {gave}/past {us}/O {a gold star}/O .", note: "give → gave.", hi: "Gave past simple है। Give का बीता रूप gave है।"}
+- {id: pf-37, s: "{I}/S {think}/V {you}/S {will like}/will {this book}/O .", note: "I think → a guess → will.", hi: "Will like, will future है। I think यानी मुझे लगता है, ये अंदाज़ा है।"}
+- {id: pf-38, s: "{My cousins}/S {arrived}/past {at night}/M .", note: "arrive + d.", hi: "Arrived past simple है। Arrive के आख़िर में e है, इसलिए सिर्फ़ d."}
+- {id: pf-39, s: "{We}/S {are going to plant}/going {a tree}/O {tomorrow}/M .", note: "Planned already.", hi: "Are going to plant, going to future है। कल पेड़ लगाने का plan पहले से बना है।"}
+- {id: pf-40, s: "{Riya}/S {told}/past {me}/O {a secret}/O .", note: "tell → told.", hi: "Told past simple है। Tell का बीता रूप told है।"}

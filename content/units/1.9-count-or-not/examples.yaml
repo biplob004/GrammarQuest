@@ -1,0 +1,41 @@
+# Unit 1.9 examples: every word tagged with its job; nouns as cn (countable) or un (uncountable). Sentences from school, friends and home.
+- {id: cu-01, s: "I/pro have/v a/det pencil/cn .", note: "one countable thing: a.", hi: "Pencil countable noun है, यानी गिन सकते हैं। एक है, इसलिए आगे a: a pencil."}
+- {id: cu-02, s: "I/pro have/v three/adj pencils/cn .", note: "plural: -s.", hi: "Pencils countable noun है। तीन हैं, इसलिए आख़िर में s: three pencils."}
+- {id: cu-03, s: "Mom/n poured/v some/det milk/un .", note: "milk: no a, no -s.", hi: "Milk uncountable noun है, यानी गिनते नहीं। इसलिए a milk नहीं, some milk."}
+- {id: cu-04, s: "I/pro drank/v two/adj glasses/cn of/prep milk/un .", note: "count the glasses.", hi: "Glasses countable है, गिलास गिन सकते हैं। Milk uncountable है। इसलिए two glasses of milk, two milks नहीं।"}
+- {id: cu-05, s: "She/pro ate/v an/det apple/cn .", note: "an before a vowel sound.", hi: "Apple countable noun है। A, e, i, o, u की आवाज़ से शुरू होता है, इसलिए an apple."}
+- {id: cu-06, s: "We/pro have/v a/det lot/n of/prep homework/un .", note: "homework is uncountable.", hi: "Homework uncountable noun है। Homeworks नहीं कहते, कहिए a lot of homework."}
+- {id: cu-07, s: "There/pro is/v some/det rice/un in/prep the/det pot/cn .", note: "rice → there is.", hi: "Rice uncountable है, इसलिए there is some rice. Pot countable है, एक बर्तन।"}
+- {id: cu-08, s: "There/pro are/v five/adj ducks/cn in/prep the/det pond/cn .", note: "plural → there are.", hi: "Ducks countable है, पाँच हैं, इसलिए there are. Pond भी countable है, एक तालाब।"}
+- {id: cu-09, s: "Can/v I/pro have/v some/det water/un ?", note: "water: some.", hi: "Water uncountable noun है। A water नहीं, some water, या a glass of water."}
+- {id: cu-10, s: "Riya/n has/v long/adj hair/un .", note: "hair (on your head) is uncountable.", hi: "Hair uncountable noun है जब सिर के सारे बालों की बात हो। इसलिए long hair, long hairs नहीं।"}
+- {id: cu-11, s: "Grandpa/n gave/v me/pro some/det advice/un .", note: "advice: no a, no -s.", hi: "Advice uncountable है। An advice या advices नहीं, some advice."}
+- {id: cu-12, s: "Here/adv is/v a/det piece/cn of/prep advice/un .", note: "a piece of advice.", hi: "Piece countable है, एक टुकड़ा। Advice uncountable है। एक सलाह कहनी हो तो a piece of advice."}
+- {id: cu-13, s: "We/pro bought/v some/det new/adj furniture/un .", note: "furniture is uncountable.", hi: "Furniture uncountable है। A furniture नहीं, some furniture. गिनना हो तो two chairs, a table."}
+- {id: cu-14, s: "I/pro have/v some/det good/adj news/un !", note: "news looks plural, but is uncountable.", hi: "News uncountable है, आख़िर में s होने पर भी। A news नहीं, some good news."}
+- {id: cu-15, s: "How/adv many/det cousins/cn do/v you/pro have/v ?", note: "many + countable.", hi: "Cousins countable है, इसलिए how many cousins, कितने."}
+- {id: cu-16, s: "How/adv much/det sugar/un do/v you/pro want/v ?", note: "much + uncountable.", hi: "Sugar uncountable है, इसलिए how much sugar, कितनी."}
+- {id: cu-17, s: "There/pro are/v many/det children/cn in/prep the/det park/cn .", note: "children = plural of child.", hi: "Children countable है, child का बहुवचन, बिना s के। कई हैं, इसलिए there are many children."}
+- {id: cu-18, s: "We/pro don't/v have/v much/det time/un .", note: "much with not.", hi: "Time uncountable है, इसलिए much time. Not के साथ much अक्सर आता है।"}
+- {id: cu-19, s: "She/pro has/v a/det lot/n of/prep friends/cn .", note: "a lot of + countable.", hi: "Friends countable है। A lot of गिनी जाने वाली और न गिनी जाने वाली, दोनों के साथ चलता है।"}
+- {id: cu-20, s: "Dad/n bought/v two/adj loaves/cn of/prep bread/un .", note: "count the loaves.", hi: "Loaves countable है, पाव गिन सकते हैं। Bread uncountable है। Two breads नहीं, two loaves of bread."}
+- {id: cu-21, s: "I/pro want/v a/det slice/cn of/prep cake/un .", note: "a slice of cake.", hi: "Slice countable है, एक टुकड़ा। यहाँ cake का थोड़ा हिस्सा है, इसलिए uncountable: a slice of cake."}
+- {id: cu-22, s: "Grandma/n baked/v a/det big/adj cake/cn .", note: "a whole cake → countable.", hi: "यहाँ cake countable है, एक पूरा cake. इसलिए a big cake."}
+- {id: cu-23, s: "Is/v there/adv any/det juice/un left/adj ?", note: "any in questions.", hi: "Juice uncountable है। सवाल में अक्सर any आता है: Is there any juice left?"}
+- {id: cu-24, s: "There/pro aren't/v any/det bananas/cn .", note: "any with not.", hi: "Bananas countable है, कई। Not के साथ any: There aren't any bananas."}
+- {id: cu-25, s: "We/pro had/v fun/un at/prep the/det fair/cn .", note: "fun is uncountable.", hi: "Fun uncountable है। A fun नहीं, बस fun, या a lot of fun."}
+- {id: cu-26, s: "I/pro need/v some/det information/un .", note: "information: no -s.", hi: "Information uncountable है। Informations या an information नहीं, some information."}
+- {id: cu-27, s: "The/det box/cn is/v full/adj of/prep toys/cn .", note: "both countable.", hi: "Box और toys दोनों countable हैं। एक box, कई toys."}
+- {id: cu-28, s: "Kabir/n spilled/v some/det paint/un on/prep the/det floor/cn .", note: "paint is uncountable.", hi: "Paint uncountable है, रंग गिनते नहीं। इसलिए some paint. Floor countable है, एक फ़र्श।"}
+- {id: cu-29, s: "My/det piggy/adj bank/cn has/v a/det lot/n of/prep money/un .", note: "money is uncountable.", hi: "Money uncountable है, moneys नहीं। Coins गिनते हैं, two coins, पर money नहीं।"}
+- {id: cu-30, s: "I/pro found/v three/adj coins/cn .", note: "coins are countable.", hi: "Coins countable है, तीन सिक्के, गिन सकते हैं।"}
+- {id: cu-31, s: "We/pro listened/v to/prep music/un .", note: "music is uncountable.", hi: "Music uncountable है। गाने गिनने हों तो songs: two songs."}
+- {id: cu-32, s: "Meera/n sang/v two/adj songs/cn .", note: "songs are countable.", hi: "Songs countable है, दो गाने।"}
+- {id: cu-33, s: "Add/v a/det spoon/cn of/prep salt/un .", note: "salt is uncountable.", hi: "Salt uncountable है, नमक गिनते नहीं। Spoon countable है: a spoon of salt."}
+- {id: cu-34, s: "There/pro is/v an/det egg/cn in/prep the/det nest/cn .", note: "an egg; there is.", hi: "Egg countable है, एक अंडा, an egg. एक चीज़ के लिए there is."}
+- {id: cu-35, s: "The/det baby/cn has/v two/adj teeth/cn .", note: "tooth → teeth.", hi: "Teeth countable है, tooth का बहुवचन, बिना s के। Two teeth."}
+- {id: cu-36, s: "Our/det luggage/un is/v very/adv heavy/adj .", note: "luggage is uncountable.", hi: "Luggage uncountable है, सामान। Luggages नहीं, और साथ में is: our luggage is heavy."}
+- {id: cu-37, s: "I/pro have/v two/adj bags/cn .", note: "bags are countable.", hi: "Bags countable है, दो bags. सामान की गिनती bags से करते हैं।"}
+- {id: cu-38, s: "We/pro saw/v a/det chicken/cn at/prep the/det farm/cn .", note: "a chicken = the bird.", hi: "यहाँ chicken countable है, एक मुर्गी, जानवर। इसलिए a chicken."}
+- {id: cu-39, s: "There/pro is/v too/adv much/det noise/un in/prep class/cn .", note: "noise here is uncountable.", hi: "Noise uncountable है, शोर। इसलिए too much noise."}
+- {id: cu-40, s: "Please/adv buy/v some/det eggs/cn and/conj some/det butter/un .", note: "some + plural, some + uncountable.", hi: "Eggs countable है, कई अंडे। Butter uncountable है। Some दोनों के साथ चलता है।"}
