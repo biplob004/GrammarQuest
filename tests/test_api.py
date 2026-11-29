@@ -9,6 +9,8 @@ from backend import progress
 def client(tmp_path, monkeypatch):
     monkeypatch.setattr(progress, "DB", tmp_path / "test.db")
     monkeypatch.setattr(progress, "_migrated", False)
+    monkeypatch.setenv("LOGIN_PASS", "")                # no password unless a test sets one
+    monkeypatch.setenv("COURSE_LOCK_ENABLED", "true")
     from backend.main import app
     return TestClient(app)
 
@@ -187,3 +189,47 @@ def test_daily_limits(client, monkeypatch):
     assert lim == {"tts": {"used": 1, "limit": 1}, "llm": {"used": 2, "limit": 2}}
     st = client.get("/api/limits", headers=h).json()
     assert st["tts"]["reached"] and st["llm"]["reached"] and "सीमा" in st["llm"]["message"]
+
+
+def test_password_login(client, monkeypatch):
+    from backend import auth
+    monkeypatch.setenv("LOGIN_PASS", "secret-123")
+    monkeypatch.setattr(auth, "_fails", {})
+    h = {"X-User": "Tester"}
+    assert client.get("/api/auth").json() == {"required": True, "ok": False}
+    assert client.get("/api/users").status_code == 401                  # strangers see nothing
+    assert client.post("/api/check", json={"answer": "x"}).status_code == 401
+    assert client.get("/api/audio/whatever.mp3").status_code == 401
+    assert client.post("/api/login", json={"name": "Tester", "password": "nope"}).status_code == 401
+    assert client.get("/api/course", headers=h).status_code == 401      # the X-User header alone is not enough
+    r = client.post("/api/login", json={"name": "Tester", "password": "secret-123"})
+    assert r.status_code == 200 and auth.COOKIE in r.cookies
+    assert client.get("/api/auth").json() == {"required": True, "ok": True}
+    assert client.get("/api/course", headers=h).status_code == 200
+    assert client.post("/api/login", json={"name": "Second"}).status_code == 200   # switching player: no password again
+    monkeypatch.setenv("LOGIN_PASS", "changed")                         # a new password signs everyone out
+    assert client.get("/api/course", headers=h).status_code == 401
+
+
+def test_password_guessing_is_blocked(client, monkeypatch):
+    from backend import auth
+    monkeypatch.setenv("LOGIN_PASS", "secret-123")
+    monkeypatch.setattr(auth, "_fails", {})
+    for _ in range(auth.MAX_FAILS):
+        assert client.post("/api/login", json={"name": "T", "password": "bad"}).status_code == 401
+    r = client.post("/api/login", json={"name": "T", "password": "secret-123"})
+    assert r.status_code == 429                                           # even the right one, while blocked
+
+
+def test_course_lock_can_be_turned_off(client, monkeypatch):
+    client.post("/api/login", json={"name": "Tester"})
+    h = {"X-User": "Tester"}
+
+    def units():
+        return {u["id"]: u for lvl in client.get("/api/course", headers=h).json()["levels"]
+                for u in lvl["units"] if u["available"]}
+    us = units()
+    assert us["1.1"]["unlocked"] and not us["1.2"]["unlocked"]           # locked by default
+    monkeypatch.setenv("COURSE_LOCK_ENABLED", "false")
+    assert all(u["unlocked"] for u in units().values())
+    assert client.get("/api/units/1.3", headers=h).json()["status"]["unlocked"]

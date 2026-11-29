@@ -24,7 +24,9 @@ function cached<T>(url: string): Promise<T> {
 }
 
 export const api = {
-  login: (name: string) => post<{ name: string; new: boolean; claimed: number }>('/api/login', { name }),
+  login: (name: string, password = '') => post<{ name: string; new: boolean; claimed: number }>('/api/login', { name, password }),
+  /** Whether a password is needed, and whether this browser has already given it. */
+  auth: () => fetch('/api/auth').then(r => j<{ required: boolean; ok: boolean }>(r)),
   players: () => fetch('/api/users').then(r => j<Player[]>(r)),
   /** Activity log (page views, finished rounds). Fire and forget. */
   activity: (kind: string, detail = '') => { void post('/api/activity', { kind, detail }).catch(() => {}) },

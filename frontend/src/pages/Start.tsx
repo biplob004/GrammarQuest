@@ -5,17 +5,25 @@ import type { Player } from '../kit/types'
 
 const BRAND = ['#5B9BFF', '#B794FF', '#FF7A7A', '#3DDC97', '#FF9F43', '#2ED3E6', '#FF70C0', '#C6E85A']
 
-/** Start screen: type a name to play. No password; progress is stored per name. */
+/** Start screen: type a name to play; progress is stored per name. When the server has a password
+ *  (LOGIN_PASS), a new browser types it once; after that, switching player needs only the name. */
 export default function Start() {
   const [name, setName] = useState('')
   const [players, setPlayers] = useState<Player[]>([])
   const [error, setError] = useState<string | null>(null)
   const [busy, setBusy] = useState(false)
-  useEffect(() => { api.players().then(setPlayers).catch(() => {}) }, [])
+  const [pass, setPass] = useState('')
+  const [needPass, setNeedPass] = useState(false)       // a password is set and this browser hasn't given it
+  useEffect(() => {
+    api.auth().then(a => {
+      setNeedPass(a.required && !a.ok)
+      if (a.ok) api.players().then(setPlayers).catch(() => {})
+    }).catch(() => {})
+  }, [])
   const start = async (n: string) => {
-    if (!n.trim() || busy) return
+    if (!n.trim() || busy || (needPass && !pass)) return
     setBusy(true); setError(null)
-    try { setUser((await api.login(n)).name) } catch (e) { setError((e as Error).message); setBusy(false) }
+    try { setUser((await api.login(n, pass)).name) } catch (e) { setError((e as Error).message); setBusy(false) }
   }
   const submit = (e: FormEvent) => { e.preventDefault(); void start(name) }
   return (
@@ -31,12 +39,21 @@ export default function Start() {
           <label htmlFor="player" className="font-semibold">Your name</label>
           <input id="player" autoFocus autoComplete="nickname" maxLength={24} value={name} onChange={e => setName(e.target.value)} placeholder="e.g. Biplob"
             className="min-h-14 rounded-2xl border-2 border-line-2 bg-deep px-5 text-lg text-ink outline-none placeholder:text-faint focus:border-gold" />
+          {needPass && (
+            <>
+              <label htmlFor="pass" className="mt-2 font-semibold">Password <span className="font-normal text-muted">· पासवर्ड</span></label>
+              <input id="pass" type="password" autoComplete="current-password" value={pass} onChange={e => setPass(e.target.value)}
+                className="min-h-14 rounded-2xl border-2 border-line-2 bg-deep px-5 text-lg text-ink outline-none placeholder:text-faint focus:border-gold" />
+            </>
+          )}
           {error && <p role="alert" className="m-0 text-sm font-semibold text-[#FF9A9A]">{error}</p>}
-          <button type="submit" disabled={!name.trim() || busy}
+          <button type="submit" disabled={!name.trim() || busy || (needPass && !pass)}
             className="mt-1.5 min-h-14 rounded-2xl bg-gold font-display text-lg font-bold text-gold-ink shadow-[inset_0_-4px_0_var(--color-gold-edge)] disabled:bg-[#262B52] disabled:text-faint disabled:shadow-none">
             {busy ? 'Starting…' : name.trim() ? `Start as ${name.trim()}` : 'Start'}
           </button>
-          <p className="m-0 text-[13px] text-muted">No password needed. Your progress and mistakes are saved under this name on this computer.</p>
+          <p className="m-0 text-[13px] text-muted">{needPass
+            ? 'Ask your teacher or parent for the password. You type it only once on this device. पासवर्ड टीचर या मम्मी-पापा से पूछो, इस device पर बस एक बार डालना है।'
+            : 'Your progress and mistakes are saved under this name.'}</p>
         </form>
         {players.length > 0 && (
           <section aria-labelledby="cont" className="flex flex-col gap-2.5">

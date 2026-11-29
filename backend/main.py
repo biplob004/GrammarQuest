@@ -2,13 +2,14 @@ from __future__ import annotations
 
 import asyncio
 import datetime as dt
+import os
 import random
 import time
 from pathlib import Path
 from urllib.parse import unquote
 
 from dotenv import load_dotenv
-from fastapi import Depends, FastAPI, Header, HTTPException
+from fastapi import Depends, FastAPI, Header, HTTPException, Request
 from fastapi.responses import FileResponse, JSONResponse, Response
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel
@@ -16,7 +17,7 @@ from pydantic import BaseModel
 ROOT = Path(__file__).resolve().parent.parent
 load_dotenv(ROOT / ".env")
 
-from . import audio, content, learning, live_tts, llm, progress, usage  # noqa: E402
+from . import audio, auth, content, learning, live_tts, llm, progress, usage  # noqa: E402
 
 app = FastAPI(title="GrammarQuest")
 content.load()  # validate all course content at startup: a broken file fails loudly here
@@ -33,7 +34,16 @@ def limit_reached(_req, e: usage.LimitReached):
     return JSONResponse({"detail": LIMIT_MESSAGES.get(str(e), LIMIT_MESSAGES["llm"])}, status_code=429)
 
 
-# ---------------- players ----------------
+# ---------------- password and players ----------------
+
+@app.middleware("http")
+async def need_password(request: Request, call_next):
+    """With LOGIN_PASS set, every API call needs the cookie from a password login (see auth.py)."""
+    path = request.url.path
+    if path.startswith("/api/") and path not in auth.OPEN and not auth.valid(request.cookies.get(auth.COOKIE)):
+        return JSONResponse({"detail": "Log in first"}, status_code=401)
+    return await call_next(request)
+
 
 def current_user(x_user: str | None = Header(default=None)) -> int:
     """The logged-in player, from the X-User header (URL-encoded name)."""
@@ -47,14 +57,37 @@ def current_user(x_user: str | None = Header(default=None)) -> int:
 
 class LoginIn(BaseModel):
     name: str
+    password: str = ""
+
+
+@app.get("/api/auth")
+def auth_state(request: Request):
+    """Whether a password is needed, and whether this browser has already given it."""
+    return {"required": auth.required(), "ok": auth.valid(request.cookies.get(auth.COOKIE))}
 
 
 @app.post("/api/login")
-def login(body: LoginIn):
+def login(body: LoginIn, request: Request):
+    """Log in by name. With LOGIN_PASS set, the password is needed too, unless this browser
+    already gave it (then it just switches player)."""
+    ip = request.client.host if request.client else "?"
+    if auth.required() and not auth.valid(request.cookies.get(auth.COOKIE)):
+        if auth.blocked(ip):
+            raise HTTPException(429, "Too many wrong passwords. Try again in 15 minutes. "
+                                     "बहुत बार गलत पासवर्ड। 15 मिनट बाद फिर से कोशिश करो।")
+        if not auth.check_password(body.password):
+            auth.failed(ip)
+            raise HTTPException(401, "Wrong password. पासवर्ड गलत है।")
+        auth.succeeded(ip)
     try:
-        return progress.login(body.name)
+        player = progress.login(body.name)
     except ValueError as e:
         raise HTTPException(400, str(e))
+    r = JSONResponse(player)
+    if auth.required():
+        r.set_cookie(auth.COOKIE, auth.token(), max_age=auth.MAX_AGE, httponly=True, samesite="lax",
+                     secure=request.url.scheme == "https", path="/")
+    return r
 
 
 @app.get("/api/users")
@@ -96,6 +129,15 @@ def _cands(unit_ids: list[str]) -> list[learning.Cand]:
 STATUS_BOSS_ONLY_FROM = dt.datetime.combine(learning.GOAL_START, dt.time()).timestamp()
 
 
+def course_lock_enabled() -> bool:
+    """COURSE_LOCK_ENABLED in .env (default true). false: every unit is open from the start."""
+    return os.getenv("COURSE_LOCK_ENABLED", "true").strip().lower() not in ("false", "0", "no", "off")
+
+
+def _unlocked(order: list[str], status: dict[str, int]) -> set[str]:
+    return learning.unlocked(order, status) if course_lock_enabled() else set(order)
+
+
 def _status_map(uid: int) -> dict[str, int]:
     by_unit: dict[str, list[dict]] = {}
     for r in progress.rounds(uid):
@@ -109,7 +151,7 @@ def _status_map(uid: int) -> dict[str, int]:
 def _status(uid: int) -> dict:
     order = content.unit_order()
     status = _status_map(uid)
-    open_ = learning.unlocked(order, status)
+    open_ = _unlocked(order, status)
     st = progress.states(uid)
     due = learning.due_review(_cands(order), st, time.time(), limit=10_000)
     due_by: dict[str, int] = {}
@@ -351,7 +393,7 @@ class RoundIn(BaseModel):
 def finish_round(r: RoundIn, uid: int = Depends(current_user)):
     """Store one row per unit in the round; report unit status (new/passed/mastered) before/after and new unlocks."""
     before = _status_map(uid)
-    open_before = learning.unlocked(content.unit_order(), before)
+    open_before = _unlocked(content.unit_order(), before)
     per: dict[str, list[int]] = {}
     for x in r.results:
         u, q = content.find_item(x.gid)
@@ -363,7 +405,7 @@ def finish_round(r: RoundIn, uid: int = Depends(current_user)):
         progress.add_round(uid, unit_id, r.kind, right, total)
     progress.log_activity(uid, "round", f"{r.kind} " + ", ".join(f"{u}: {a}/{b}" for u, (a, b) in per.items()))
     after = _status_map(uid)
-    open_after = learning.unlocked(content.unit_order(), after)
+    open_after = _unlocked(content.unit_order(), after)
     return {"units": {u: {"before": before.get(u, 0), "after": after.get(u, 0)} for u in per},
             "unlocked": [u for u in content.unit_order() if u in open_after and u not in open_before],
             "profile": progress.profile(uid)}
