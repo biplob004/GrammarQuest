@@ -1,0 +1,220 @@
+id: "1.4"
+slug: sentence-skeleton
+level: 1
+title: "Word order"
+subtitle: English builds every sentence the same way, Subject + Verb + the rest. Hindi puts the verb last; English puts it second.
+taxonomy: roles
+compare: [S, V, O, C, M]
+intro_hi: "इस unit में हम English sentence का क्रम सीखेंगे। Hindi में काम वाला शब्द आख़िर में आता है, मैं school जाता हूँ। English में ये कौन के ठीक बाद आता है, I go to school."
+goal: "English word order: who (subject), does what (verb), to what (object), then when and where. English puts the verb second, not at the end like Hindi."
+can_do:
+  - "Build sentences in English order"
+  - "Never leave out the subject or the verb: It is raining, He is busy"
+  - "Turn a Hindi-order sentence into English order"
+goal_hi: "इस unit के बाद आप English के क्रम में sentence बना पाएँगे: पहले कौन, फिर क्या किया, फिर किसे या क्या, और आख़िर में कब और कहाँ।"
+
+
+# Learn: what this unit teaches (Hindi audio), then coloured samples with a reason for every part,
+# then guided finds (tap the part, or Show answer). Hindi only: it must explain everything.
+teach:
+  intro:
+    hi: "नमस्ते! आज हम सीखेंगे English sentence किस क्रम में बनता है। Hindi में हम कहते हैं, मैं school जाता हूँ, काम वाला शब्द जाता हूँ आख़िर में। English में कहते हैं, I go to school, काम वाला शब्द go तुरंत I के बाद। हर हिस्से का एक नाम है। Subject यानी काम करने वाला, कौन? Verb यानी काम वाला शब्द, क्या किया? Object यानी जिस पर काम हुआ, किसे या क्या? Complement यानी is या was के बाद वाला हिस्सा, जो बताए subject कैसा है। और more info यानी कब, कहाँ या कैसे। अब रंगीन sentences देखिए और किसी भी हिस्से पर tap कीजिए।"
+  samples:
+    - s: "{Riya}/S {sent}/V {a letter}/O {yesterday}/M ."
+      why:
+        Riya: "यहाँ Riya subject है। Subject यानी काम करने वाला। सवाल पूछिए: किसने भेजा? Riya ने। English में subject सबसे पहले आता है।"
+        sent: "यहाँ sent verb है, यानी काम वाला शब्द। सवाल पूछिए: Riya ने क्या किया? भेजा, sent. English में verb, subject के ठीक बाद आता है, आख़िर में नहीं।"
+        a letter: "यहाँ a letter object है। Object यानी जिस पर काम हुआ। सवाल पूछिए: क्या भेजा? A letter, चिट्ठी। Object, verb के बाद आता है।"
+        yesterday: "यहाँ yesterday more info है, यानी कब, कहाँ या कैसे वाली बात। सवाल पूछिए: कब भेजा? Yesterday, कल। ऐसी बातें आम तौर पर आख़िर में आती हैं।"
+      hi: "Hindi में कहते हैं, Riya ने कल चिट्ठी भेजी, काम वाला शब्द आख़िर में। English में क्रम है: कौन, Riya. क्या किया, sent. क्या, a letter. कब, yesterday. Riya sent a letter yesterday."
+    - s: "{The children}/S {liked}/V {the new park}/O ."
+      why:
+        The children: "यहाँ the children subject है, यानी काम करने वाले। सवाल पूछिए: किसने पसंद किया? बच्चों ने। Hindi में बच्चों को park पसंद आया कहते हैं, पर English में पसंद करने वाले बच्चे सबसे पहले आते हैं।"
+        liked: "यहाँ liked verb है, यानी काम वाला शब्द, पसंद किया। ये subject के ठीक बाद आया है।"
+        the new park: "यहाँ the new park object है, यानी जिस पर काम हुआ। सवाल पूछिए: क्या पसंद किया? The new park."
+      hi: "English का क्रम: कौन, the children. क्या किया, liked. क्या, the new park. The children liked the new park."
+    - s: "{I}/S {go}/V {to school}/M {every day}/M ."
+      why:
+        I: "यहाँ I subject है, यानी काम करने वाला, मैं। सवाल पूछिए: कौन जाता है? मैं, I."
+        go: "यहाँ go verb है, यानी काम वाला शब्द, जाना। ये I के ठीक बाद आया है, I go."
+        to school: "यहाँ to school more info है। सवाल पूछिए: कहाँ जाता हूँ? School. Go के साथ object नहीं होता, सीधे जगह आती है।"
+        every day: "यहाँ every day more info है। सवाल पूछिए: कब जाता हूँ? हर दिन। समय सबसे आख़िर में।"
+      hi: "Hindi में, मैं रोज़ school जाता हूँ। English में पहले कौन, I. फिर काम, go. फिर कहाँ, to school. और आख़िर में कब, every day."
+    - s: "{She}/S {is}/V {a teacher}/C ."
+      why:
+        She: "यहाँ she subject है। ये sentence उसी के बारे में है। सवाल पूछिए: किसके बारे में बात है? She, वो।"
+        is: "यहाँ is verb है। Is कोई काम नहीं दिखाता, बस subject को उसकी पहचान से जोड़ता है, she is, वो है। फिर भी ये verb है, और हर sentence में verb चाहिए।"
+        a teacher: "यहाँ a teacher complement है। Complement यानी is, am, are या was के बाद आने वाला हिस्सा जो बताए subject कौन है या कैसा है। वो कौन है? A teacher. इस पर कोई काम नहीं हुआ, इसलिए ये object नहीं है।"
+      hi: "She is a teacher. Is के बाद a teacher बताता है वो कौन है। ये complement है।"
+    - s: "{The party}/S {was}/V {great}/C ."
+      why:
+        The party: "यहाँ the party subject है, sentence इसी के बारे में है।"
+        was: "यहाँ was verb है, is का बीते समय वाला रूप। ये party को उसके बारे में बताने वाले शब्द से जोड़ता है।"
+        great: "यहाँ great complement है। सवाल पूछिए: party कैसी थी? Great, बहुत अच्छी। Was के बाद subject के बारे में बताने वाला हिस्सा complement है।"
+      hi: "The party was great. Was के बाद great बताता है party कैसी थी। ये complement है।"
+    - s: "{It}/S {is}/V {raining}/C ."
+      why:
+        It: "यहाँ it subject है। हिंदी में कहते हैं बारिश हो रही है, बिना किसी के। पर English में हर sentence को subject चाहिए, इसलिए मौसम के लिए it लगाते हैं। Is raining अकेला गलत है।"
+        is: "यहाँ is verb है। इसे छोड़ नहीं सकते, हर sentence में verb चाहिए।"
+        raining: "यहाँ raining बताता है मौसम कैसा है, बारिश हो रही है। Is के बाद वाला ये हिस्सा complement है।"
+      hi: "बारिश हो रही है, इसके लिए English में कहते हैं It is raining. Subject it और verb is, दोनों ज़रूरी हैं।"
+    - s: "{My friend}/S {called}/V {me}/O {this morning}/M ."
+      why:
+        My friend: "यहाँ my friend subject है, यानी काम करने वाला। सवाल पूछिए: किसने call किया? मेरे दोस्त ने।"
+        called: "यहाँ called verb है, यानी काम, फ़ोन किया। Subject के ठीक बाद।"
+        me: "यहाँ me object है, यानी जिस पर काम हुआ। सवाल पूछिए: किसे call किया? मुझे, me."
+        this morning: "यहाँ this morning more info है। सवाल पूछिए: कब? आज सुबह। आख़िर में।"
+      hi: "कौन, my friend. क्या किया, called. किसे, me. कब, this morning. यही English का क्रम है।"
+    - s: "{We}/S {will play}/V {tomorrow}/M ."
+      why:
+        We: "यहाँ we subject है, हम। सवाल पूछिए: कौन खेलेंगे? हम।"
+        will play: "यहाँ will play पूरा verb है। Will बताता है ये काम आगे होगा, play असली काम है। दोनों साथ रहते हैं, subject के ठीक बाद।"
+        tomorrow: "यहाँ tomorrow more info है। सवाल पूछिए: कब? कल। आख़िर में।"
+      hi: "We will play tomorrow. Will play साथ रहता है और we के ठीक बाद आता है, फिर कब, tomorrow."
+  find:
+    - s: "{Dad}/S {fixed}/V {the fan}/O ."
+      find: S
+      hint_hi: "Subject यानी काम करने वाला। सवाल पूछिए: पंखा किसने ठीक किया?"
+      why:
+        Dad: "यहाँ Dad subject है। सवाल पूछिए: किसने ठीक किया? Papa ने। काम करने वाला subject है, और सबसे पहले आता है।"
+        fixed: "यहाँ fixed verb है, यानी काम, ठीक किया।"
+        the fan: "यहाँ the fan object है। सवाल पूछिए: क्या ठीक किया? The fan, पंखा।"
+      hi: "Dad subject है, क्योंकि काम उन्होंने किया। English में subject सबसे पहले आता है।"
+    - s: "{The class}/S {finished}/V {the project}/O {on Friday}/M ."
+      find: V
+      hint_hi: "Verb यानी काम वाला शब्द। सवाल पूछिए: class ने क्या किया? ये subject के ठीक बाद आता है।"
+      why:
+        The class: "यहाँ the class subject है, काम करने वाली class."
+        finished: "यहाँ finished verb है। सवाल पूछिए: class ने क्या किया? ख़त्म किया, finished. ये the class के ठीक बाद आया है।"
+        the project: "यहाँ the project object है, क्या ख़त्म किया।"
+        on Friday: "यहाँ on Friday more info है, कब। आख़िर में।"
+      hi: "Finished verb है, ये काम बताता है, और subject the class के ठीक बाद आता है।"
+    - s: "{Aarav}/S {bought}/V {a new kite}/O ."
+      find: O
+      hint_hi: "Object यानी जिस पर काम हुआ। सवाल पूछिए: Aarav ने क्या ख़रीदा?"
+      why:
+        Aarav: "यहाँ Aarav subject है, ख़रीदने वाला।"
+        bought: "यहाँ bought verb है, काम, ख़रीदा।"
+        a new kite: "यहाँ a new kite object है। सवाल पूछिए: क्या ख़रीदा? A new kite, नई पतंग। जिस पर काम हुआ, वो object."
+      hi: "A new kite object है, क्योंकि ख़रीदने का काम उस पर हुआ। Object, verb के बाद आता है।"
+    - s: "{The puppies}/S {are}/V {very sleepy}/C ."
+      find: C
+      hint_hi: "Complement यानी is, am, are या was के बाद आने वाला हिस्सा, जो बताए subject कैसा है। Puppies कैसे हैं?"
+      why:
+        The puppies: "यहाँ the puppies subject है, sentence इन्हीं के बारे में है।"
+        are: "यहाँ are verb है, ये subject को उसके बारे में बताने वाले हिस्से से जोड़ता है।"
+        very sleepy: "यहाँ very sleepy complement है। सवाल पूछिए: puppies कैसे हैं? बहुत नींद में। Are के बाद subject के बारे में बताने वाला हिस्सा complement है।"
+      hi: "Very sleepy complement है। Are के बाद ये बताता है puppies कैसे हैं। इन पर कोई काम नहीं हुआ, इसलिए ये object नहीं है।"
+    - s: "{Meera}/S {joined}/V {the dance class}/O {last year}/M ."
+      find: M
+      hint_hi: "More info यानी कब, कहाँ या कैसे वाली बात। सवाल पूछिए: Meera ने कब join किया?"
+      why:
+        Meera: "यहाँ Meera subject है, join करने वाली।"
+        joined: "यहाँ joined verb है, काम।"
+        the dance class: "यहाँ the dance class object है, क्या join किया।"
+        last year: "यहाँ last year more info है। सवाल पूछिए: कब? पिछले साल। आख़िर में।"
+      hi: "Last year more info है, ये बताता है कब, और आख़िर में आता है।"
+    - s: "{He}/S {explained}/V {the game}/O {clearly}/M ."
+      find: M
+      hint_hi: "सवाल पूछिए: उसने कैसे समझाया? कैसे वाली बात भी more info है।"
+      why:
+        He: "यहाँ he subject है, समझाने वाला।"
+        explained: "यहाँ explained verb है, समझाया।"
+        the game: "यहाँ the game object है, क्या समझाया।"
+        clearly: "यहाँ clearly more info है। सवाल पूछिए: कैसे समझाया? साफ़ साफ़। ये object के बाद आख़िर में आता है।"
+      hi: "Clearly more info है, ये बताता है कैसे, और आख़िर में आता है।"
+    - s: "{The birds}/S {sing}/V {in the morning}/M ."
+      find: V
+      hint_hi: "सवाल पूछिए: चिड़ियाँ क्या करती हैं? वही काम वाला शब्द verb है।"
+      why:
+        The birds: "यहाँ the birds subject है।"
+        sing: "यहाँ sing verb है। सवाल पूछिए: चिड़ियाँ क्या करती हैं? गाती हैं। Subject के ठीक बाद।"
+        in the morning: "यहाँ in the morning more info है, कब, सुबह में। यहाँ object नहीं है।"
+      hi: "Sing verb है, subject के ठीक बाद। उसके बाद सीधे समय आया, in the morning."
+    - s: "{I}/S {gave}/V {my friend}/O {a gift}/O ."
+      find: O
+      hint_hi: "यहाँ दो objects हैं। सवाल पूछिए: किसे दिया? और क्या दिया? दोनों ढूँढिए।"
+      why:
+        I: "यहाँ I subject है, देने वाला।"
+        gave: "यहाँ gave verb है, दिया।"
+        my friend: "यहाँ my friend object है। सवाल पूछिए: किसे दिया? मेरे दोस्त को।"
+        a gift: "यहाँ a gift भी object है। सवाल पूछिए: क्या दिया? A gift, तोहफ़ा।"
+      hi: "यहाँ दो objects हैं: किसे, my friend, और क्या, a gift. पहले किसे, फिर क्या।"
+
+hook:
+  - type: hook
+    wrong: "Yesterday I the gift to my friend gave."
+    question: "All the words are right, but the order is Hindi-style. How would English say it?"
+    question_hi: "इसमें सारे शब्द सही हैं, बस क्रम Hindi वाला है। पहले मन में सोचिए, English में इसे कैसे बोलेंगे? फिर Show the fix दबाइए।"
+    right: "Yesterday I gave the gift to my friend."
+    why: "In English the verb comes right after the subject: I gave… Details like “to my friend” come after."
+    hi: "इसमें सारे शब्द सही हैं, बस क्रम Hindi वाला है, मैंने gift दोस्त को दिया। English में काम वाला शब्द कौन के ठीक बाद आता है, I gave. बाकी बातें, जैसे to my friend, उसके बाद: Yesterday I gave the gift to my friend."
+
+concept:
+  - type: rule
+    checks: {skills: ["job:", "highlight:"], n: 2}
+    title: "English order: S + V + O"
+    text: |
+      - **S**ubject: who or what does it (*Riya, the class, I*).
+      - **V**erb: what happens, right after the subject (*sent, plays, is*).
+      - **O**bject: who or what gets the action (*the letter, the ball*).
+      - **M**ore info, like time, place or manner, usually goes at the **end** (*at 9, in Pune, slowly*). A time can also start the sentence.
+    sentences:
+      - "{Dad}/S {fixed}/V {the fan}/O {last night}/M ."
+      - "{I}/S {go}/V {to school}/M {every day}/M ."
+    hi: "English का क्रम: पहले subject, यानी कौन, Dad. फिर verb, यानी क्या किया, fixed. फिर object, यानी क्या, the fan. और आख़िर में कब, कहाँ या कैसे, last night. Dad fixed the fan last night."
+  - type: rule
+    checks: {skills: ["fix:S", "fix:V", "gap:"], n: 2}
+    title: Every sentence needs a subject and a verb
+    text: |
+      - *Is raining* ✗ → *It is raining* ✓. English always needs a subject, even an empty *it*.
+      - *He very tired* ✗ → *He is very tired* ✓. English always needs a verb; use *is/am/are* when nothing happens.
+      - After *be*, the next part describes the subject: a **complement** (*She is **a teacher***, *The party was **great***).
+      - Only one main verb: *I am agree* ✗ → *I agree* ✓.
+    sentences:
+      - "{It}/S {is}/V {late}/C ."
+      - "{She}/S {is}/V {a teacher}/C ."
+    hi: "English में हर sentence में subject और verb, दोनों चाहिए। Is raining अधूरा है, सही है It is raining, मौसम के लिए it. He very tired भी अधूरा है, सही है He is very tired, कुछ हो नहीं रहा तो is. Is या was के बाद वाला हिस्सा, जैसे a teacher, complement है, जो बताए subject कौन या कैसा है। और एक ही काम वाला शब्द, I am agree नहीं, सिर्फ I agree."
+
+compare_blocks:
+  - type: l1order
+    checks: {skills: ["order"], n: 2}
+    title: Hindi order vs English order
+    hindi: "मैं/S {school}/M {जाता हूँ}/V ।"
+    english: "{I}/S {go}/V {to school}/M ."
+    note: "Hindi: Subject … Verb at the end. English: Subject + Verb first, then the rest."
+    hi: "Hindi में, मैं school जाता हूँ, काम वाला शब्द आख़िर में। English में, I go to school, काम वाला शब्द go तुरंत I के बाद। बस ये एक बदलाव याद रखिए, ज़्यादातर गलतियाँ ठीक हो जाएँगी।"
+  - type: machine
+    checks: {skills: ["order"], n: 2}
+    title: Build it in English order
+    note: "Tap the parts in order: who, does what, to what, then when."
+    chunks: ["Diya/S", "called/V", "{her grandma}/O", "{this morning}/M"]
+    hi: "हिस्सों को सही क्रम में लगाइए। पहले कौन, Diya. फिर क्या किया, called. फिर किसे, her grandma. और आख़िर में कब, this morning."
+  - type: lenses
+    checks: {skills: ["job:S", "job:O"], n: 2}
+    title: Position decides who did it
+    note: Same words, different order, different meaning.
+    items:
+      - {tag: S, s: "{The teacher}/S {thanked}/V {Rohan}/O .", ask: "The teacher did the thanking."}
+      - {tag: S, s: "{Rohan}/S {thanked}/V {the teacher}/O .", ask: "Now Rohan did it. Only the order changed."}
+    hi: "English में शब्दों की जगह बताती है कि काम किसने किया। The teacher thanked Rohan, यहाँ teacher ने धन्यवाद कहा। Rohan thanked the teacher, यहाँ Rohan ने। शब्द वही, बस क्रम बदला, और मतलब बदल गया।"
+  - type: traps
+    checks: {skills: ["fix:"], n: 2}
+    title: Watch out
+    items:
+      - wrong: "I daily school go."
+        right: "I go to school every day."
+        why: "Verb right after the subject; place and time at the end."
+        hi: "I daily school go गलत है, ये Hindi का क्रम है। काम वाला शब्द go, I के ठीक बाद आता है। फिर कहाँ, फिर कब: I go to school every day."
+      - wrong: "Is raining since morning."
+        right: "It has been raining since morning."
+        why: "English needs a subject, even an empty “it”."
+        hi: "Is raining गलत है, इसमें कौन नहीं है। English में मौसम के लिए भी subject चाहिए, it: It has been raining since morning."
+      - wrong: "He very busy today."
+        right: "He is very busy today."
+        why: "Every sentence needs a verb; use “is” when nothing happens."
+        hi: "He very busy गलत है, इसमें काम वाला शब्द नहीं है। हर sentence में verb चाहिए। कुछ हो नहीं रहा, तो is लगाइए: He is very busy."
+      - wrong: "I am agree with you."
+        right: "I agree with you."
+        why: "“agree” is already the verb; don’t add “am”."
+        hi: "I am agree गलत है। Agree खुद काम वाला शब्द है, उसके साथ am की ज़रूरत नहीं: I agree with you."

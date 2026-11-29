@@ -1,0 +1,181 @@
+id: "1.3"
+slug: linking-words
+level: 1
+title: "Preposition, conjunction, interjection"
+subtitle: Prepositions link a noun, conjunctions link whole ideas, interjections show a feeling. Same small words, different jobs.
+taxonomy: pos
+compare: [prep, conj, int]
+intro_hi: "इस unit में हम तीन तरह के छोटे शब्द सीखेंगे। Preposition, जिसके ठीक बाद कोई नाम आता है, जैसे on the table. Conjunction, जो दो बातों को जोड़ता है, जैसे and, but, because. और interjection, जो अचानक की भावना दिखाता है, जैसे Oops, Wow."
+goal: "The small linking words: ones that link a noun (preposition: after lunch), ones that join two ideas (conjunction: after we eat), and feeling words (interjection: Oops!)."
+can_do:
+  - "Tell when after, before or since links a noun or a whole idea"
+  - "Stop saying “discuss about” and “call to”"
+  - "Join two ideas with one linking word, not two"
+goal_hi: "इस unit के बाद आप पहचान पाएँगे: कौन सा छोटा शब्द नाम से पहले आता है, यानी preposition. कौन सा दो बातें जोड़ता है, यानी conjunction. और कौन सा भावना दिखाता है, यानी interjection."
+
+
+# Learn: what this unit teaches (Hindi audio), then coloured samples with a reason for every word,
+# then guided finds (tap the word, or Show answer). Hindi only: it must explain everything.
+teach:
+  intro:
+    hi: "नमस्ते! आज हम तीन तरह के छोटे शब्द सीखेंगे। पहला, preposition. ये छोटा शब्द है जिसके ठीक बाद कोई नाम आता है, जैसे on the table, after lunch. दूसरा, conjunction. ये दो बातों को जोड़ता है, जैसे and, but, because. तीसरा, interjection. ये अचानक की भावना है, जैसे Oops, Wow, हिंदी में अरे! या वाह! एक आसान test याद रखिए: शब्द के ठीक बाद देखिए। नाम आया, तो preposition. पूरी बात आई, जिसमें अपना काम वाला शब्द हो, तो conjunction. अब रंगीन sentences देखिए और किसी भी रंगीन शब्द पर tap कीजिए।"
+  samples:
+    - s: "My/det bag/n is/v on/prep the/det table/n ."
+      why:
+        on: "यहाँ on एक preposition है। Preposition यानी छोटा जोड़ने वाला शब्द, जिसके ठीक बाद कोई नाम आता है। On के ठीक बाद नाम आया है, the table. On बताता है bag कहाँ है, table के ऊपर। इसलिए on preposition है।"
+      hi: "On एक preposition है। Test: इसके ठीक बाद देखिए, नाम आया है, the table. नाम से पहले आने वाला छोटा जोड़ने वाला शब्द preposition होता है।"
+    - s: "We/pro play/v after/prep lunch/n ."
+      why:
+        after: "यहाँ after एक preposition है, क्योंकि इसके ठीक बाद सिर्फ एक नाम है, lunch. After lunch यानी खाने के बाद। नाम से पहले आया, इसलिए preposition."
+      hi: "After lunch में after के ठीक बाद सिर्फ नाम है, lunch, इसलिए preposition. अगले example में यही after कुछ और बनेगा, ध्यान से देखिए।"
+    - s: "We/pro play/v after/conj we/pro eat/v ."
+      why:
+        after: "यहाँ after एक conjunction है। Conjunction यानी दो बातों को जोड़ने वाला शब्द। इस बार after के बाद नाम नहीं, पूरी बात है, we eat, यानी हम खाते हैं। इसमें अपना काम वाला शब्द है, eat. पूरी बात को जोड़ा, इसलिए conjunction."
+      hi: "शब्द वही, after. After lunch में बाद में नाम था, तो preposition. After we eat में बाद में पूरी बात है, जिसमें काम वाला शब्द eat है, तो conjunction."
+    - s: "I/pro called/v Kabir/n , but/conj he/pro was/v asleep/adj ."
+      why:
+        but: "यहाँ but एक conjunction है, यानी दो बातें जोड़ने वाला शब्द। पहली बात, I called Kabir, मैंने Kabir को फ़ोन किया। दूसरी बात, he was asleep, वो सो रहा था। But इन दोनों को जोड़ता है और बताता है कि दूसरी बात उल्टी है, लेकिन।"
+      hi: "But दो पूरी बातों को जोड़ता है: मैंने फ़ोन किया, लेकिन वो सो रहा था। इसलिए but conjunction है।"
+    - s: "Oops/int ! I/pro spilled/v the/det milk/n ."
+      why:
+        Oops: "यहाँ Oops एक interjection है। Interjection यानी अचानक की भावना वाला शब्द, जैसे हिंदी में अरे! या उफ़! दूध गिरा, तो मुँह से Oops निकला। Test: Oops हटा दीजिए, I spilled the milk फिर भी पूरा sentence है। इसलिए interjection."
+      hi: "Oops कुछ नहीं जोड़ता, बस अचानक की भावना दिखाता है, जैसे अरे! इसलिए interjection. इसके बाद अक्सर ! आता है।"
+    - s: "Diya/n and/conj Anaya/n live/v in/prep Pune/n ."
+      why:
+        and: "यहाँ and एक conjunction है, यानी जोड़ने वाला शब्द। ये दो नामों को जोड़ता है, Diya और Anaya. इसलिए conjunction."
+        in: "यहाँ in एक preposition है, क्योंकि इसके ठीक बाद नाम आया है, Pune. In Pune यानी Pune में।"
+      hi: "And दो नामों को जोड़ता है, Diya और Anaya, इसलिए conjunction. In के ठीक बाद नाम Pune आया है, इसलिए preposition."
+    - s: "Wow/int , the/det kite/n is/v flying/v !"
+      why:
+        Wow: "यहाँ Wow एक interjection है, अचानक की खुशी या हैरानी, जैसे हिंदी में वाह! Wow हटा दीजिए, the kite is flying फिर भी पूरा sentence है।"
+      hi: "Wow एक भावना है, वाह! ये comma से अलग है और कुछ नहीं जोड़ता, इसलिए interjection."
+    - s: "I/pro stayed/v inside/adv because/conj it/pro was/v raining/v ."
+      why:
+        because: "यहाँ because एक conjunction है। पहली बात, I stayed inside, मैं अंदर रहा। दूसरी बात, it was raining, बारिश हो रही थी। Because इन्हें जोड़ता है और बताता है क्यों, क्योंकि।"
+      hi: "Because के बाद पूरी बात है, it was raining, जिसमें काम वाला शब्द है। Because दो बातों को जोड़ता है और कारण बताता है, इसलिए conjunction."
+  find:
+    - s: "The/det pencil/n is/v in/prep the/det box/n ."
+      find: prep
+      hint_hi: "Preposition यानी छोटा जोड़ने वाला शब्द, जिसके ठीक बाद कोई नाम आता है। The box से ठीक पहले कौन सा छोटा शब्द है?"
+      why:
+        in: "यहाँ in एक preposition है, क्योंकि इसके ठीक बाद नाम आया है, the box. In the box यानी डिब्बे के अंदर।"
+      hi: "In के ठीक बाद नाम है, the box, और in बताता है pencil कहाँ है। इसलिए in preposition है।"
+    - s: "She/pro came/v home/n at/prep five/n ."
+      find: prep
+      hint_hi: "समय से ठीक पहले कौन सा छोटा शब्द आया है? घड़ी के समय से पहले at लगता है।"
+      why:
+        at: "यहाँ at एक preposition है, क्योंकि इसके ठीक बाद समय आया है, five. घड़ी के समय से पहले at लगता है, at five."
+      hi: "At के ठीक बाद five है, यानी समय का नाम। इसलिए at preposition है।"
+    - s: "I/pro was/v tired/adj , so/conj I/pro slept/v early/adv ."
+      find: conj
+      hint_hi: "Conjunction यानी दो बातें जोड़ने वाला शब्द। यहाँ दो बातें हैं: मैं थका था, और मैं जल्दी सो गया। इन्हें कौन सा शब्द जोड़ता है?"
+      why:
+        so: "यहाँ so एक conjunction है। पहली बात, I was tired, मैं थका था। दूसरी बात, I slept early, मैं जल्दी सो गया। So दोनों को जोड़ता है और बताता है नतीजा, इसलिए।"
+      hi: "So दो पूरी बातों को जोड़ता है: मैं थका था, इसलिए जल्दी सो गया। इसलिए so conjunction है।"
+    - s: "Call/v me/pro before/prep dinner/n ."
+      find: prep
+      hint_hi: "Before के ठीक बाद देखिए। सिर्फ नाम है, या पूरी बात जिसमें काम वाला शब्द हो?"
+      why:
+        before: "यहाँ before एक preposition है, क्योंकि इसके ठीक बाद सिर्फ नाम है, dinner. Before dinner यानी रात के खाने से पहले।"
+      hi: "Before के बाद सिर्फ नाम है, dinner, इसलिए यहाँ before preposition है।"
+    - s: "Call/v me/pro before/conj you/pro leave/v ."
+      find: conj
+      hint_hi: "इस बार before के बाद पूरी बात है, you leave, जिसमें काम वाला शब्द leave है। जोड़ने वाला शब्द कौन सा है?"
+      why:
+        before: "यहाँ before एक conjunction है, क्योंकि इसके बाद पूरी बात है, you leave, यानी तुम जाओ। इसमें काम वाला शब्द leave है। पूरी बात जोड़ी, इसलिए conjunction."
+      hi: "Before you leave में before के बाद पूरी बात है, इसलिए conjunction. पिछले sentence में before dinner था, वहाँ preposition."
+    - s: "{Oh no}/int , my/det balloon/n burst/v !"
+      find: int
+      hint_hi: "Interjection यानी अचानक की भावना वाले शब्द, जैसे अरे! या हाय! कौन से शब्द भावना दिखाते हैं?"
+      why:
+        "Oh no": "यहाँ Oh no एक interjection है, अचानक की परेशानी, जैसे हिंदी में अरे नहीं! इसे हटा दीजिए, my balloon burst फिर भी पूरा sentence है।"
+      hi: "Oh no अचानक की परेशानी दिखाता है, और comma से अलग है। इसलिए interjection."
+    - s: "We/pro discussed/v the/det game/n with/prep the/det coach/n ."
+      find: prep
+      hint_hi: "The coach से ठीक पहले कौन सा छोटा शब्द है? और ध्यान दीजिए, discussed the game कहते हैं, discussed about नहीं।"
+      why:
+        with: "यहाँ with एक preposition है, क्योंकि इसके ठीक बाद नाम आया है, the coach. With the coach यानी coach के साथ।"
+      hi: "With के ठीक बाद नाम है, the coach, इसलिए preposition. और discuss के बाद about नहीं आता, सीधे discussed the game."
+    - s: "Rohan/n draws/v pictures/n and/conj Sara/n colours/v them/pro ."
+      find: conj
+      hint_hi: "यहाँ दो बातें हैं: Rohan चित्र बनाता है, और Sara उनमें रंग भरती है। कौन सा शब्द इन्हें जोड़ता है?"
+      why:
+        and: "यहाँ and एक conjunction है, क्योंकि ये दो पूरी बातें जोड़ता है: Rohan draws pictures, और Sara colours them."
+      hi: "And दो पूरी बातों को जोड़ता है, इसलिए conjunction है।"
+
+hook:
+  - type: hook
+    wrong: "Let’s discuss about the game after we will reach to school."
+    question: "Three small words are wrong or extra. Which ones?"
+    question_hi: "यहाँ तीन छोटे शब्द गलत हैं या फालतू हैं। जो शब्द गलत या फालतू लगें, उन पर tap कीजिए, फिर Check my guess दबाइए।"
+    right: "Let’s discuss the game after we reach school."
+    why: "“discuss” and “reach” take no preposition, and after the conjunction “after” we use the present (“we reach”), not “will”."
+    hi: "यहाँ तीन गलतियाँ हैं। Discuss के बाद about नहीं लगता, सीधे discuss the game. Reach के बाद to नहीं लगता, सीधे reach school. और after के बाद जब पूरी बात आए, तो will नहीं, सीधे after we reach."
+
+concept:
+  - type: rule
+    checks: {skills: ["job:", "highlight:"], n: 2}
+    title: Three linking jobs
+    text: |
+      - A **preposition** comes before a **noun or pronoun** and links it to the sentence: *after **lunch**, in **the drawer**, with **him***.
+      - A **conjunction** joins **words or whole clauses** (a subject + verb): *and, but, so, because, although, when, if, unless*.
+      - An **interjection** shows a sudden feeling and stands apart: *Wow, Oops, Phew, Hmm*.
+    sentences:
+      - "We/pro played/v after/prep lunch/n ."
+      - "We/pro played/v after/conj we/pro ate/v ."
+      - "Oops/int , I/pro took/v the/det wrong/adj book/n ."
+    hi: "पहले sentence में after के ठीक बाद सिर्फ नाम है, lunch, इसलिए preposition. दूसरे में after के बाद पूरी बात है, we ate, जिसमें काम वाला शब्द ate है, इसलिए conjunction. और Oops अचानक की भावना है, जैसे अरे! इसलिए interjection."
+  - type: rule
+    checks: {skills: ["job:prep", "job:conj", "job:adv"], n: 2}
+    title: The test that decides
+    text: |
+      - Look at what comes **right after** the word. A noun or pronoun → **preposition**. A subject and a verb → **conjunction**.
+      - **to + noun** (*to the park*) is a preposition; **to + verb** (*to play*) is not.
+      - Some verbs take **no preposition**: *discuss the plan, ask your teacher, reach school, enter the room*.
+      - Don’t double up: *although … but* and *because … so* use two words for one link.
+    hi: "बस ये देखिए कि शब्द के ठीक बाद क्या आता है। नाम आया, जैसे lunch या him, तो preposition. पूरी बात आई, जिसमें अपना काम वाला शब्द हो, जैसे we ate, तो conjunction. To के बाद काम वाला शब्द आए, जैसे to play, तो वो preposition नहीं है। Discuss, ask, reach और enter के बाद कोई छोटा शब्द नहीं लगता। और एक जोड़ के लिए एक ही जोड़ने वाला शब्द, although के साथ but नहीं, because के साथ so नहीं।"
+
+compare_blocks:
+  - type: lenses
+    checks: {skills: ["highlight:"], n: 2}
+    title: One word, three jobs
+    note: "“after” can be a preposition or a conjunction; an interjection stands alone with a comma."
+    items:
+      - {tag: prep, s: "Call/v me/pro after/prep the/det match/n .", ask: "A noun follows: the match."}
+      - {tag: conj, s: "Call/v me/pro after/conj the/det match/n ends/v .", ask: "A whole clause follows: the match ends."}
+      - {tag: int,  s: "Phew/int , the/det rain/n stopped/v !", ask: "A feeling, set apart by a comma."}
+    hi: "Call me after the match में after के ठीक बाद नाम है, the match, इसलिए preposition. Call me after the match ends में पूरी बात है, the match ends, इसलिए conjunction. और Phew एक भावना है, राहत की, comma से अलग, इसलिए interjection."
+  - type: pairs
+    checks: {skills: ["pair"], n: 2}
+    title: Same small word, different job
+    note: "Look right after the word: a noun, or a subject + verb?"
+    items:
+      - {s: "We waited [until] Friday.", answer: prep}
+      - {s: "We waited [until] he replied.", answer: conj}
+      - {s: "I have worked here [since] March.", answer: prep}
+      - {s: "I have made many friends [since] I joined.", answer: conj}
+    hi: "Until Friday में until के ठीक बाद नाम है, Friday, तो preposition. Until he replied में पूरी बात है, he replied, तो conjunction. Since के साथ भी यही test: since March में नाम, since I joined में पूरी बात।"
+  - type: traps
+    checks: {skills: ["fix:", "gap:"], n: 2}
+    title: Watch out
+    items:
+      - wrong: "Let’s discuss about the picnic."
+        right: "Let’s discuss the picnic."
+        why: "“discuss” already means “talk about”: no preposition."
+        hi: "Discuss about गलत है। Discuss का मतलब ही है किसी बारे में बात करना, इसलिए about नहीं लगता। सही है discuss the picnic."
+      - wrong: "Please call to your mother."
+        right: "Please call your mother."
+        why: "“call” takes the person directly."
+        hi: "Call to गलत है। Call के बाद सीधे इंसान आता है, call your mother."
+      - wrong: "Although it was late, but we continued."
+        right: "Although it was late, we continued."
+        why: "Use one conjunction for one link: although OR but."
+        hi: "Although और but दोनों जोड़ने वाले शब्द हैं। एक जोड़ के लिए एक ही काफ़ी है, या although, या but."
+      - wrong: "Unless you don’t hurry, we will miss the bus."
+        right: "Unless you hurry, we will miss the bus."
+        why: "“unless” already means “if not”."
+        hi: "Unless का मतलब ही है अगर नहीं। फिर don't लगाने से दो बार नहीं हो जाता। सही है unless you hurry."
+      - wrong: "Please explain me the sum."
+        right: "Please explain the sum to me."
+        why: "We explain something to someone."
+        hi: "Explain me गलत है। हम कोई चीज़ किसी को समझाते हैं, explain the sum to me."

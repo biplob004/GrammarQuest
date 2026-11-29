@@ -1,0 +1,232 @@
+id: "1.1"
+slug: who-and-what
+level: 1
+title: "Noun, pronoun and verb"
+subtitle: Noun, pronoun and verb build the core of every sentence. Learn them together, by comparing them.
+taxonomy: pos
+compare: [n, pro, v]
+intro_hi: "इस unit में हम तीन तरह के शब्द सीखेंगे। Noun यानी नाम वाला शब्द। Pronoun यानी नाम की जगह आने वाला शब्द। Verb यानी काम वाला शब्द।"
+goal: "How to spot which word names something (noun), which word stands in for a name (pronoun), and which word shows the action (verb)."
+can_do:
+  - "Spot nouns, pronouns and verbs in any sentence"
+  - "Use I or me, he or him correctly"
+  - "Stop saying “Myself Riya” and “one of my friend”"
+goal_hi: "इस unit के बाद आप हर sentence में पहचान पाएँगे: कौन सा शब्द नाम है, यानी noun. कौन सा नाम की जगह आया है, यानी pronoun. और कौन सा काम बताता है, यानी verb."
+
+
+# Learn: what this unit teaches (Hindi audio), then coloured samples with a reason for every word,
+# then guided finds (tap the word, or Show answer). Hindi only: it must explain everything.
+teach:
+  intro:
+    hi: "नमस्ते! आज हम तीन तरह के शब्द सीखेंगे। पहला, noun. Noun यानी किसी का नाम, जैसे Riya, school, ball. दूसरा, pronoun. Pronoun नाम की जगह आता है, ताकि नाम बार बार न बोलना पड़े, जैसे he, she, it. तीसरा, verb. Verb यानी काम वाला शब्द, जैसे play, eat, kick. अब रंगीन sentences देखिए। किसी भी रंगीन शब्द पर tap कीजिए, मैं बताऊँगी वो ऐसा क्यों है। फिर आप खुद ढूँढेंगे।"
+  samples:
+    - s: "Riya/n kicked/v the/det ball/n ."
+      why:
+        Riya: "यहाँ Riya एक noun है, क्योंकि ये एक लड़की का नाम है। जिस शब्द से किसी इंसान, जगह या चीज़ का नाम पता चले, वो noun होता है।"
+        kicked: "यहाँ kicked एक verb है, क्योंकि ये काम बताता है। Riya ने क्या किया? Ball को मारा। समय बदलकर देखिए: Riya kicks, Riya kicked, Riya will kick. काम वही, बस समय बदला। जो शब्द ऐसे बदल सके, वो verb है।"
+        ball: "यहाँ ball एक noun है, क्योंकि ये एक चीज़ का नाम है। देखिए, इसके आगे the लगा है, the ball. जिसके आगे a या the लग सके, वो noun होता है।"
+      hi: "इस sentence में Riya और ball nouns हैं, एक लड़की का नाम और एक चीज़ का नाम। Kicked verb है, क्योंकि ये बताता है क्या काम हुआ।"
+    - s: "Aarav/n lives/v in/prep Pune/n ."
+      why:
+        Aarav: "यहाँ Aarav एक noun है, क्योंकि ये एक लड़के का नाम है।"
+        lives: "यहाँ lives एक verb है, क्योंकि ये काम बताता है। Aarav क्या करता है? रहता है। समय बदलकर देखिए: Aarav lives, Aarav lived, Aarav will live. इसलिए verb."
+        Pune: "यहाँ Pune एक noun है, क्योंकि ये एक शहर का नाम है। जगह का नाम भी noun होता है।"
+      hi: "Aarav एक लड़के का नाम है और Pune एक शहर का नाम, इसलिए दोनों nouns हैं। Lives काम बताता है, इसलिए verb है।"
+    - s: "He/pro called/v her/pro ."
+      why:
+        He: "यहाँ He एक pronoun है, क्योंकि ये किसी के नाम की जगह इस्तेमाल हुआ शब्द है। जैसे Ram called Priya. यहाँ हमने Ram की जगह He लगाया है, He called her. इसलिए He pronoun है।"
+        called: "यहाँ called एक verb है, क्योंकि ये काम बताता है, फ़ोन करना। समय बदलकर देखिए: He calls her, He called her, He will call her. इसलिए verb."
+        her: "यहाँ her एक pronoun है, क्योंकि ये भी किसी के नाम की जगह आया है। Ram called Priya में Priya की जगह हमने her लगाया, He called her. इसलिए her pronoun है।"
+      hi: "यहाँ कोई नाम नहीं दिख रहा। असल में sentence था Ram called Priya. Ram की जगह He आया और Priya की जगह her. नाम की जगह आने वाले शब्द pronouns हैं।"
+    - s: "The/det teacher/n liked/v the/det drawing/n ."
+      why:
+        teacher: "यहाँ teacher एक noun है, क्योंकि ये एक इंसान है, हमारी teacher. इसके आगे the लगा है, the teacher. इसलिए noun."
+        liked: "यहाँ liked एक verb है, क्योंकि ये बताता है teacher ने क्या किया, पसंद किया। समय बदलकर देखिए: likes, liked, will like. इसलिए verb."
+        drawing: "यहाँ drawing एक noun है, क्योंकि ये एक चीज़ है, बनाई हुई तस्वीर। इसके आगे the लगा है, the drawing. इसलिए noun."
+      hi: "Teacher और drawing के आगे the लगा है, ये दोनों nouns हैं। Liked बताता है teacher ने क्या किया, इसलिए verb है।"
+    - s: "She/pro gave/v them/pro the/det sweets/n ."
+      why:
+        She: "यहाँ She एक pronoun है, क्योंकि ये किसी के नाम की जगह आया है। असल में था Mom gave the children the sweets. यहाँ हमने Mom की जगह She लगाया है, इसलिए She pronoun है।"
+        gave: "यहाँ gave एक verb है, क्योंकि ये काम बताता है, देना। समय बदलकर देखिए: she gives, she gave, she will give. इसलिए verb."
+        them: "यहाँ them एक pronoun है। Mom gave the children the sweets में the children की जगह हमने them लगाया। कई लोगों के नाम की जगह them आता है, इसलिए pronoun."
+        sweets: "यहाँ sweets एक noun है, क्योंकि ये एक चीज़ है, मिठाई, और इसके आगे the लगा है।"
+      hi: "असल में था Mom gave the children the sweets. Mom की जगह She, और the children की जगह them. ये दोनों pronouns हैं। Gave verb है, और sweets noun."
+    - s: "Meera/n wrote/v a/det story/n , and/conj Kabir/n read/v it/pro ."
+      why:
+        Meera: "यहाँ Meera एक noun है, क्योंकि ये एक लड़की का नाम है।"
+        wrote: "यहाँ wrote एक verb है, क्योंकि ये बताता है Meera ने क्या किया, लिखा। Writes, wrote, will write, समय बदलता है, इसलिए verb."
+        story: "यहाँ story एक noun है, क्योंकि ये एक चीज़ है, कहानी, और इसके आगे a लगा है।"
+        Kabir: "यहाँ Kabir एक noun है, क्योंकि ये एक लड़के का नाम है।"
+        read: "यहाँ read एक verb है, क्योंकि ये बताता है Kabir ने क्या किया, पढ़ा।"
+        it: "यहाँ it एक pronoun है। असल में था Kabir read the story. Story दोबारा बोलने की जगह हमने it लगाया, Kabir read it. इसलिए it pronoun है।"
+      hi: "देखिए, दूसरी बार the story नहीं बोला, उसकी जगह it आया। यही pronoun का काम है, नाम दोबारा न बोलना पड़े। Meera, Kabir और story nouns हैं, wrote और read verbs."
+    - s: "I/pro got/v your/det call/n ."
+      why:
+        I: "यहाँ I एक pronoun है। जब मैं अपनी बात करता हूँ, तो अपना नाम नहीं बोलता। Riya got your call की जगह कहती हूँ I got your call. अपने नाम की जगह I, इसलिए pronoun."
+        got: "यहाँ got एक verb है, क्योंकि ये बताता है क्या हुआ, मिला। Get, got, will get, समय बदलता है, इसलिए verb."
+        your: "Your यहाँ गिना नहीं जाता। ये अकेला नहीं खड़ा, बस बताता है call किसका है, your call. जैसे the, वैसे ही your भी नाम से पहले लगता है।"
+        call: "यहाँ call एक noun है, क्योंकि ये एक चीज़ है जो मुझे मिली, फ़ोन। इसके आगे your लगा है, your call."
+      hi: "यहाँ call noun है, एक चीज़ जो मुझे मिली। अगले sentence में यही शब्द verb बनेगा, ध्यान से देखिए।"
+    - s: "We/pro call/v Grandma/n every/det week/n ."
+      why:
+        We: "यहाँ We एक pronoun है। Riya, Aarav and I call Grandma, इतने सारे नाम बोलने की जगह हमने We लगाया। इसलिए We pronoun है।"
+        call: "यहाँ call एक verb है, क्योंकि ये काम बताता है, फ़ोन करना। समय बदलकर देखिए: we call, we called, we will call. पिछले sentence में your call एक चीज़ था, noun. शब्द वही, काम अलग।"
+        Grandma: "यहाँ Grandma एक noun है, दादी या नानी, एक इंसान।"
+        week: "यहाँ week एक noun है, क्योंकि ये समय का नाम है, हफ़्ता।"
+      hi: "एक ही शब्द, call. पिछले sentence में ये एक चीज़ था, noun. यहाँ ये काम है, verb. शब्द मत देखिए, देखिए वो क्या काम कर रहा है।"
+  find:
+    - s: "The/det boy/n opened/v the/det gift/n ."
+      find: n
+      hint_hi: "नाम वाले शब्द ढूँढिए, किसी इंसान या चीज़ का नाम। Test: क्या उसके आगे the लग सकता है? तो वो noun है।"
+      why:
+        boy: "यहाँ boy एक noun है, क्योंकि ये एक इंसान है, और इसके आगे the लगा है, the boy."
+        opened: "यहाँ opened एक verb है, क्योंकि ये बताता है लड़के ने क्या किया, खोला। Opens, opened, will open, समय बदलता है।"
+        gift: "यहाँ gift एक noun है, क्योंकि ये एक चीज़ है, तोहफ़ा, और इसके आगे the लगा है, the gift."
+      hi: "Boy और gift nouns हैं, दोनों के आगे the लगा है, the boy, the gift. Opened verb है, ये काम बताता है।"
+    - s: "Anaya/n visited/v Delhi/n in/prep May/n ."
+      find: n
+      hint_hi: "यहाँ तीन nouns हैं: एक लड़की का नाम, एक शहर का नाम, और एक महीने का नाम।"
+      why:
+        Anaya: "यहाँ Anaya एक noun है, क्योंकि ये एक लड़की का नाम है।"
+        visited: "यहाँ visited एक verb है, क्योंकि ये बताता है Anaya ने क्या किया, घूमने गई।"
+        Delhi: "यहाँ Delhi एक noun है, क्योंकि ये एक शहर का नाम है।"
+        May: "यहाँ May एक noun है, क्योंकि ये एक महीने का नाम है।"
+      hi: "Anaya, Delhi और May, तीनों किसी न किसी का नाम हैं, एक लड़की का, एक शहर का, एक महीने का। इसलिए तीनों nouns."
+    - s: "They/pro helped/v us/pro ."
+      find: pro
+      hint_hi: "यहाँ कोई नाम नहीं है। कौन से शब्द लोगों के नाम की जगह आए हैं?"
+      why:
+        They: "यहाँ They एक pronoun है। असल में हो सकता था Rohan and Diya helped us. Rohan और Diya के नाम की जगह हमने They लगाया, इसलिए pronoun."
+        helped: "यहाँ helped एक verb है, क्योंकि ये काम बताता है, मदद की।"
+        us: "यहाँ us एक pronoun है। मेरी और मेरे दोस्तों के नाम बोलने की जगह us लगाया, यानी हमें। इसलिए pronoun."
+      hi: "असल में था Rohan and Diya helped me and my friends. नामों की जगह They और us आए, इसलिए दोनों pronouns हैं।"
+    - s: "Kabir/n met/v Sara/n , and/conj he/pro hugged/v her/pro ."
+      find: pro
+      hint_hi: "पहले नाम आए हैं, Kabir और Sara. बाद में कौन से शब्द इन नामों की जगह आए?"
+      why:
+        Kabir: "यहाँ Kabir एक noun है, एक लड़के का नाम।"
+        met: "यहाँ met एक verb है, Kabir ने क्या किया? मिला।"
+        Sara: "यहाँ Sara एक noun है, एक लड़की का नाम।"
+        he: "यहाँ he एक pronoun है। असल में था Kabir hugged Sara. Kabir का नाम दोबारा बोलने की जगह हमने he लगाया। इसलिए pronoun."
+        hugged: "यहाँ hugged एक verb है, उसने क्या किया? गले लगाया।"
+        her: "यहाँ her एक pronoun है। Sara का नाम दोबारा बोलने की जगह her लगाया, he hugged her. इसलिए pronoun."
+      hi: "नाम एक बार बोल दिए, Kabir और Sara. दूसरी बार Kabir की जगह he और Sara की जगह her आया। यही pronouns हैं।"
+    - s: "The/det girls/n paint/v the/det wall/n ."
+      find: v
+      hint_hi: "कौन सा शब्द काम बताता है? उसका समय बदलकर देखिए: paint, painted, will paint. जो बदल जाए, वो verb है।"
+      why:
+        girls: "यहाँ girls एक noun है, लड़कियों का नाम, और आगे the लगा है।"
+        paint: "यहाँ paint एक verb है, क्योंकि ये बताता है लड़कियाँ क्या करती हैं, रंग करती हैं। समय बदलकर देखिए: the girls paint, the girls painted, the girls will paint. इसलिए verb."
+        wall: "यहाँ wall एक noun है, दीवार, एक चीज़, और आगे the लगा है।"
+      hi: "Paint verb है, क्योंकि ये काम बताता है और इसका समय बदल सकता है। Girls और wall nouns हैं, दोनों के आगे the है।"
+    - s: "She/pro washed/v the/det plate/n and/conj dried/v it/pro ."
+      find: v
+      hint_hi: "उसने दो काम किए। दोनों काम वाले शब्द ढूँढिए।"
+      why:
+        She: "यहाँ She एक pronoun है, Diya washed the plate में Diya की जगह She लगाया।"
+        washed: "यहाँ washed एक verb है, पहला काम, धोया।"
+        plate: "यहाँ plate एक noun है, एक चीज़, आगे the लगा है।"
+        dried: "यहाँ dried एक verb है, दूसरा काम, सुखाया।"
+        it: "यहाँ it एक pronoun है। Dried the plate की जगह dried it, plate दोबारा न बोलना पड़े।"
+      hi: "Washed और dried दोनों verbs हैं, उसने दो काम किए, पहले धोया फिर सुखाया।"
+    - s: "I/pro got/v your/det letter/n ."
+      find: pro
+      hint_hi: "ध्यान दीजिए, your के ठीक बाद letter आता है, इसलिए वो यहाँ नहीं गिना जाएगा। वो शब्द ढूँढिए जो किसी के नाम की जगह आया हो।"
+      why:
+        I: "यहाँ I एक pronoun है। Riya got your letter की जगह मैं कहती हूँ I got your letter. अपने नाम की जगह I, इसलिए pronoun."
+        got: "यहाँ got एक verb है, क्या हुआ? मिला।"
+        your: "Your अकेला नहीं खड़ा, ये बस बताता है letter किसका है। ये the की तरह नाम से पहले लगता है, इसलिए यहाँ नहीं गिना जाता।"
+        letter: "यहाँ letter एक noun है, एक चीज़, चिट्ठी।"
+      hi: "सिर्फ I pronoun है, ये मेरे नाम की जगह आया। Your के ठीक बाद letter आया है, your बस बताता है किसकी चिट्ठी।"
+    - s: "We/pro swim/v on/prep Sundays/n ."
+      find: v
+      hint_hi: "हम Sunday को क्या करते हैं? वही काम verb है।"
+      why:
+        We: "यहाँ We एक pronoun है, मेरे और मेरे दोस्तों के नामों की जगह।"
+        swim: "यहाँ swim एक verb है, क्योंकि ये काम बताता है, तैरना। समय बदलकर देखिए: we swim, we swam, we will swim. इसलिए verb."
+        Sundays: "यहाँ Sundays एक noun है, दिन का नाम।"
+      hi: "Swim verb है, ये बताता है हम क्या करते हैं, और इसका समय बदल सकता है। We pronoun है, Sundays noun."
+
+hook:
+  - type: hook
+    wrong: "Myself Riya, and me and Kabir plays cricket."
+    question: "Three words are doing the wrong job in this sentence. Can you spot them?"
+    question_hi: "इस sentence में तीन शब्द गलत काम कर रहे हैं। जो शब्द आपको गलत लगें, उन पर tap कीजिए, फिर Check my guess दबाइए। गलत हो जाए तो कोई बात नहीं, इसी से सीखेंगे।"
+    right: "I'm Riya, and Kabir and I play cricket."
+    why: "“Myself” can’t be the subject, the subject form is “I” (not “me”), and two people “play”, not “plays”."
+    spot: [Myself, me, plays]
+    hi: "इस sentence में तीन गलतियाँ हैं। Myself से sentence शुरू नहीं होता, I'm Riya कहते हैं। काम करने वाले के लिए I आता है, me नहीं। और दो लोग हों तो play, plays नहीं। ये unit यही सिखाएगी।"
+
+concept:
+  - type: rule
+    checks: {skills: ["job:", "highlight:"], n: 2}
+    title: Three jobs at the heart of a sentence
+    text: |
+      - A **noun** names a person, place, thing or idea: *Riya, Pune, ball, kindness*.
+      - A **pronoun** stands in for a noun so you don’t repeat it: *he, she, it, they, me, him, her, them*.
+      - A **verb** shows what happens or what is: *play, eat, is, have, know*.
+    sentences:
+      - "Riya/n gave/v the/det book/n to/prep the/det teacher/n ."
+      - "She/pro gave/v it/pro to/prep her/pro ."
+    hi: "पहले sentence में Riya, book और teacher नाम हैं, यानी nouns. दूसरे sentence में यही नाम बदल गए, she, it और her बन गए, यानी pronouns. और gave दोनों में काम बताता है, यानी verb."
+  - type: rule
+    checks: {skills: ["job:", "sort"], n: 2}
+    title: How to tell them apart
+    text: |
+      - Can you put *a* or *the* in front of it? It’s probably a **noun**.
+      - Can you swap it for *he, she, it* or *they*? It’s a **noun** (or already a **pronoun**).
+      - Can you put *I* or *he* in front and change its time, like *play, played, will play*? It’s a **verb**.
+      - The same word can do different jobs: *your **call*** is a noun, *I’ll **call** you* is a verb.
+    hi: "तीन आसान test याद रखिए। एक, अगर शब्द के आगे a या the लग सके, तो वो noun है। दो, अगर शब्द की जगह he, she, it या they आ सके, तो वो नाम है या pronoun. तीन, अगर आगे I लगाकर उसका समय बदल सकें, जैसे play, played, will play, तो वो verb है।"
+
+compare_blocks:
+  - type: lenses
+    checks: {skills: ["highlight:"], n: 2}
+    title: One sentence, three jobs
+    note: The words stay the same. Only the job you look for changes.
+    items:
+      - {tag: n,   s: "Riya/n kicked/v the/det ball/n .", ask: "Ask “who?” or “what?”. You can put “the” before it."}
+      - {tag: pro, s: "She/pro kicked/v it/pro .",         ask: "Ask “which noun does it replace?”. She = Riya, it = the ball."}
+      - {tag: v,   s: "Riya/n kicked/v the/det ball/n .", ask: "Ask “what happens?”. It changes with time: kick, kicked, will kick."}
+    hi: "एक ही sentence को तीन बार देखिए। पहली बार नाम ढूँढिए, Riya और ball, ये nouns हैं। फिर नाम की जगह वाले शब्द, she और it, ये pronouns हैं। आख़िर में काम वाला शब्द, kicked, ये verb है।"
+  - type: swap
+    checks: {skills: ["swap"], n: 2}
+    title: Try the swap test
+    before: "Riya/n kicked/v the/det ball/n ."
+    after: "She/pro kicked/v it/pro ."
+    note: "Riya became she, the ball became it. “kicked” stayed: it is the verb, and a verb never swaps for a pronoun."
+    hi: "हर नाम की जगह he, she, it या they रखकर देखिए। Riya की जगह she आया, the ball की जगह it. लेकिन kicked नहीं बदला, क्योंकि वो काम है, verb. काम वाले शब्द की जगह he या it नहीं आता।"
+  - type: pairs
+    checks: {skills: ["pair"], n: 2}
+    title: Same word, different job
+    note: "After a, the or your, the word names a thing. After will, I or to, it is the action."
+    items:
+      - {s: "I got your [call].", answer: n}
+      - {s: "I will [call] you after school.", answer: v}
+      - {s: "Let’s go for a [run].", answer: n}
+      - {s: "I [run] every morning.", answer: v}
+    hi: "Call और run, ये शब्द नाम भी हो सकते हैं और काम भी। Your call में call एक चीज़ है, noun. I will call you में call करना एक काम है, verb. शब्द मत देखिए, देखिए वो क्या काम कर रहा है।"
+  - type: traps
+    checks: {skills: ["fix:", "gap:"], n: 2}
+    title: Watch out
+    items:
+      - wrong: "Myself Riya."
+        right: "I'm Riya. / My name is Riya."
+        why: "“Myself” only works when the action comes back to you: I taught myself chess."
+        hi: "Myself Riya गलत है। Myself यानी खुद को, इससे sentence शुरू नहीं होता। कहिए I'm Riya, या My name is Riya."
+      - wrong: "Me and Kabir went to the park."
+        right: "Kabir and I went to the park."
+        why: "The subject needs the subject form “I”. It’s polite to put the other person first."
+        hi: "Me and Kabir went गलत है। जाने वाले हम हैं, काम हम कर रहे हैं, इसलिए I आता है, me नहीं। और दूसरे का नाम पहले लीजिए, Kabir and I."
+      - wrong: "One of my friend lives in Mumbai."
+        right: "One of my friends lives in Mumbai."
+        why: "“One of” means one from a group, so the noun after it is plural."
+        hi: "One of यानी कई में से एक। दोस्त कई हैं, इसलिए friends, s के साथ।"
+      - wrong: "Please give me the informations."
+        right: "Please give me the information."
+        why: "information, advice, homework and furniture are uncountable: no -s and no “an”."
+        hi: "Information यानी जानकारी, इसे हम गिनते नहीं। इसलिए informations नहीं कहते। Advice, homework और furniture भी ऐसे ही हैं।"
+      - wrong: "My teacher, she is very kind."
+        right: "My teacher is very kind."
+        why: "Don’t repeat the subject with a pronoun."
+        hi: "My teacher बोलने के बाद she दोबारा मत बोलिए। एक ही इंसान के लिए दो बार की ज़रूरत नहीं, सीधे My teacher is very kind."

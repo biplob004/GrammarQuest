@@ -1,0 +1,63 @@
+# The course map (mirrors "English Grammar Topic List and Learning Map.md").
+# A unit with a `folder` is playable; the others show as coming soon.
+title: GrammarQuest
+levels:
+  - n: 1
+    name: Foundation
+    subtitle: how an English sentence works
+    weeks: 5–6 weeks
+    colour: "#3DDC97"
+    units:
+      - {id: "1.1", title: "Noun, pronoun and verb", hint: "Naming words and action words", compare: noun · pronoun · verb, folder: 1.1-who-and-what}
+      - {id: "1.2", title: "Adjective and adverb", hint: "Words that describe: good or well?", compare: adjective · adverb, folder: 1.2-describing-words}
+      - {id: "1.3", title: "Preposition, conjunction, interjection", hint: "Small linking words: after, and, but, oops", compare: preposition · conjunction · interjection, folder: 1.3-linking-words}
+      - {id: "1.4", title: "Word order", hint: "Who + does + what: the order of an English sentence", compare: subject · verb · object, folder: 1.4-sentence-skeleton}
+      - {id: "1.5", title: "Be, do and have", hint: "When to say am / is, do or have", compare: state verbs · action verbs}
+      - {id: "1.6", title: "Present simple or continuous", hint: "“I work” or “I am working”?", compare: present simple · present continuous}
+      - {id: "1.7", title: "Past and future", hint: "Yesterday I did, tomorrow I will", compare: past simple · will · going to}
+      - {id: "1.8", title: "Questions and negatives", hint: "Do you…? I don’t…", compare: questions · negatives}
+      - {id: "1.9", title: "Countable and uncountable nouns", hint: "Two pencils, some homework", compare: countable · uncountable}
+  - n: 2
+    name: Core grammar
+    subtitle: time, precision and the little words
+    weeks: 6–7 weeks
+    colour: "#5B8CFF"
+    units:
+      - {id: "2.1", title: "Articles: a, an, the", hint: "When to use a, the or nothing", compare: a/an · the · no article}
+      - {id: "2.2", title: "Past simple or present perfect", hint: "“I finished” or “I have finished”?", compare: past simple · present perfect}
+      - {id: "2.3", title: "Present perfect continuous", hint: "How long: I have been waiting since 9", compare: present perfect continuous · present continuous}
+      - {id: "2.4", title: "Past tenses for stories", hint: "was doing, did, had done", compare: past continuous · past simple · past perfect}
+      - {id: "2.5", title: "Future forms", hint: "will, going to, or “I’m meeting him tomorrow”", compare: will · going to · present continuous}
+      - {id: "2.6", title: "Prepositions: in, on, at", hint: "Time, place and verb + preposition", compare: time · place · verb + preposition}
+      - {id: "2.7", title: "Modal verbs", hint: "can, may, must, should", compare: can · may · must · should}
+      - {id: "2.8", title: "Comparing", hint: "faster, the fastest, as fast as", compare: comparative · superlative · as … as}
+      - {id: "2.9", title: "Subject–verb agreement", hint: "he works, they work", compare: singular · plural subjects}
+      - {id: "2.10", title: "Harder questions", hint: "…isn’t it? Do you know where…?", compare: question tags · indirect questions}
+      - {id: "2.11", title: "Gerund or infinitive", hint: "enjoy doing, want to do", compare: gerund · infinitive}
+  - n: 3
+    name: Intermediate
+    subtitle: connecting ideas
+    weeks: 6 weeks
+    colour: "#B794FF"
+    units:
+      - {id: "3.1", title: "If sentences (conditionals)", hint: "If it rains… If I were… If I had…", compare: first · second · third conditional}
+      - {id: "3.2", title: "Active and passive", hint: "Dad fixed it / It was fixed", compare: active · passive}
+      - {id: "3.3", title: "Reported speech", hint: "He said that he was busy", compare: direct · reported speech}
+      - {id: "3.4", title: "Who, which, that, whose", hint: "Adding detail about a noun", compare: who · which · that · whose}
+      - {id: "3.5", title: "Linking ideas", hint: "although, however, unless", compare: although · however · unless}
+      - {id: "3.6", title: "Phrasal verbs", hint: "wake up, look after, give up", compare: wake up · look after · give up}
+      - {id: "3.7", title: "Used to and be used to", hint: "Old habits and getting familiar", compare: used to · be used to · get used to}
+      - {id: "3.8", title: "Get it done, wish, if only", hint: "Asking others to do things, and wishes", compare: causative · wish · if only}
+      - {id: "3.9", title: "Few, a few, little, a little", hint: "Saying exact amounts", compare: few · a few · little · a little}
+  - n: 4
+    name: Advanced and fluency
+    subtitle: natural and professional
+    weeks: ongoing
+    colour: "#FF7A7A"
+    units:
+      - {id: "4.1", title: "Formal and informal English", hint: "A letter, a class or a chat?", compare: formal · neutral · chat}
+      - {id: "4.2", title: "Word partners (collocations)", hint: "make a decision, do work, take a break", compare: make · do · take · have}
+      - {id: "4.3", title: "Should have, could have, must have", hint: "Talking about the past you regret or guess", compare: should have · could have · must have}
+      - {id: "4.4", title: "Emphasis", hint: "What I need is… / Never have I…", compare: cleft sentences · inversion}
+      - {id: "4.5", title: "Formal sentence patterns", hint: "I suggest that he be…, leaving words out", compare: subjunctive · ellipsis}
+      - {id: "4.6", title: "Punctuation", hint: "Commas, semicolons and apostrophes", compare: comma · semicolon · apostrophe}

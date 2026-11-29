@@ -1,0 +1,180 @@
+id: "1.2"
+slug: describing-words
+level: 1
+title: "Adjective and adverb"
+subtitle: Adjectives describe nouns, adverbs describe actions. Telling them apart fixes “sings good” for good.
+taxonomy: pos
+compare: [adj, adv]
+intro_hi: "इस unit में हम बताने वाले दो तरह के शब्द सीखेंगे। Adjective बताता है कोई इंसान या चीज़ कैसी है। Adverb बताता है कोई काम कैसे, कब या कितनी बार हुआ।"
+goal: "The difference between a word that describes a thing (adjective: a fast car) and a word that describes an action (adverb: she runs fast)."
+can_do:
+  - "Choose good or well, careful or carefully"
+  - "Use bored and boring correctly"
+  - "Never add -s to a describing word"
+goal_hi: "इस unit के बाद आप पहचान पाएँगे: कौन सा शब्द चीज़ के बारे में बताता है, यानी adjective, जैसे a fast car. और कौन सा काम के बारे में बताता है, यानी adverb, जैसे she runs fast."
+
+
+# Learn: what this unit teaches (Hindi audio), then coloured samples with a reason for every word,
+# then guided finds (tap the word, or Show answer). Hindi only: it must explain everything.
+teach:
+  intro:
+    hi: "नमस्ते! आज हम बताने वाले दो तरह के शब्द सीखेंगे। पहला, adjective. Adjective बताता है कोई इंसान या चीज़ कैसी है, जैसे a fast car, तेज़ car. दूसरा, adverb. Adverb बताता है कोई काम कैसे हुआ, कब हुआ या कितनी बार, जैसे she runs fast, वो तेज़ी से दौड़ती है। आसान सवाल पूछिए: कैसा है? तो adjective. कैसे किया? तो adverb. अब रंगीन sentences देखिए और किसी भी रंगीन शब्द पर tap कीजिए।"
+  samples:
+    - s: "It/pro was/v a/det fun/adj picnic/n ."
+      why:
+        fun: "यहाँ fun एक adjective है, क्योंकि ये picnic के बारे में बताता है। सवाल पूछिए: picnic कैसी थी? Fun, यानी मज़ेदार। जो शब्द कैसा है का जवाब दे, वो adjective है।"
+      hi: "Fun बताता है picnic कैसी थी। चीज़ कैसी है बताने वाला शब्द adjective है, और ये picnic से ठीक पहले आया है।"
+    - s: "Riya/n writes/v neatly/adv ."
+      why:
+        neatly: "यहाँ neatly एक adverb है, क्योंकि ये काम के बारे में बताता है। सवाल पूछिए: Riya कैसे लिखती है? Neatly, यानी साफ़ साफ़। जो शब्द कैसे किया का जवाब दे, वो adverb है।"
+      hi: "Neatly बताता है Riya कैसे लिखती है। काम कैसे हुआ बताने वाला शब्द adverb है। बहुत से adverbs के आख़िर में ly होता है।"
+    - s: "We/pro have/v a/det fast/adj car/n ."
+      why:
+        fast: "यहाँ fast एक adjective है, क्योंकि ये car के बारे में बताता है। सवाल पूछिए: car कैसी है? Fast, यानी तेज़। चीज़ कैसी है, इसलिए adjective."
+      hi: "यहाँ fast बताता है car कैसी है, इसलिए adjective. अगले sentence में यही शब्द adverb बनेगा, ध्यान से देखिए।"
+    - s: "The/det new/adj girl/n runs/v fast/adv ."
+      why:
+        new: "यहाँ new एक adjective है। सवाल पूछिए: लड़की कैसी है? New, यानी नई। इसलिए adjective."
+        fast: "यहाँ fast एक adverb है। सवाल पूछिए: लड़की कैसे दौड़ती है? Fast, यानी तेज़ी से। इस बार fast काम के बारे में बता रहा है, इसलिए adverb. शब्द वही, काम अलग।"
+      hi: "New बताता है लड़की कैसी है, adjective. Fast बताता है वो कैसे दौड़ती है, adverb."
+    - s: "Kabir/n is/v a/det good/adj singer/n ."
+      why:
+        good: "यहाँ good एक adjective है। सवाल पूछिए: Kabir कैसा singer है? Good, यानी अच्छा। Singer के बारे में बताया, इसलिए adjective."
+      hi: "Good बताता है singer कैसा है, इसलिए adjective. अगले sentence में देखिए, काम के लिए क्या आता है।"
+    - s: "Kabir/n sings/v well/adv ."
+      why:
+        well: "यहाँ well एक adverb है। सवाल पूछिए: Kabir कैसे गाता है? Well, यानी अच्छे से। काम के बारे में बताया, इसलिए adverb. याद रखिए, चीज़ के लिए good, काम के लिए well."
+      hi: "Sings good गलत है। गाना एक काम है, और काम के लिए well आता है, sings well."
+    - s: "The/det baby/n was/v very/adv happy/adj ."
+      why:
+        very: "यहाँ very एक adverb है। सवाल पूछिए: baby कितना खुश था? Very, यानी बहुत। कितना बताने वाला शब्द भी adverb है।"
+        happy: "यहाँ happy एक adjective है। सवाल पूछिए: baby कैसा था? Happy, यानी खुश। इसलिए adjective."
+      hi: "Happy बताता है baby कैसा था, adjective. Very बताता है कितना खुश, adverb."
+    - s: "The/det lesson/n was/v boring/adj , so/conj I/pro felt/v bored/adj ."
+      why:
+        boring: "यहाँ boring एक adjective है, lesson कैसा था? बोर करने वाला। जो चीज़ बोर करे, उसके लिए ing वाला शब्द, boring."
+        bored: "यहाँ bored भी adjective है, मैं कैसा था? बोर हुआ। जिसे feeling हो, उसके लिए ed वाला शब्द, bored."
+      hi: "Lesson बोर करने वाला था, boring. मैं बोर हुआ, bored. दोनों adjectives हैं।"
+  find:
+    - s: "Meera/n drew/v a/det small/adj house/n ."
+      find: adj
+      hint_hi: "सवाल पूछिए: घर कैसा था? जो शब्द जवाब दे, वो adjective है।"
+      why:
+        small: "यहाँ small एक adjective है। घर कैसा था? Small, यानी छोटा। इसलिए adjective."
+      hi: "Small बताता है घर कैसा था, इसलिए adjective. ये house से ठीक पहले आया है।"
+    - s: "The/det cake/n looked/v great/adj ."
+      find: adj
+      hint_hi: "Looked के बाद देखिए, cake कैसा दिखा?"
+      why:
+        great: "यहाँ great एक adjective है। Cake कैसा दिखा? Great, यानी बहुत अच्छा। Looked के बाद भी हम cake के बारे में बता रहे हैं।"
+      hi: "Great बताता है cake कैसा था, इसलिए adjective. Look, feel, sound के बाद ऐसा ही शब्द आता है।"
+    - s: "He/pro checked/v his/det answers/n carefully/adv ."
+      find: adv
+      hint_hi: "सवाल पूछिए: उसने answers कैसे check किए?"
+      why:
+        carefully: "यहाँ carefully एक adverb है। उसने कैसे check किया? Carefully, यानी ध्यान से। काम कैसे हुआ, इसलिए adverb."
+      hi: "Carefully बताता है check कैसे किया, इसलिए adverb."
+    - s: "We/pro usually/adv play/v after/prep school/n ."
+      find: adv
+      hint_hi: "सवाल पूछिए: हम कितनी बार खेलते हैं?"
+      why:
+        usually: "यहाँ usually एक adverb है। हम कितनी बार खेलते हैं? Usually, यानी अक्सर। कितनी बार बताने वाला शब्द भी adverb है।"
+      hi: "Usually बताता है कितनी बार, इसलिए adverb. ये play से पहले आया है।"
+    - s: "The/det old/adj fan/n turns/v slowly/adv ."
+      find: adj
+      hint_hi: "एक शब्द बताता है पंखा कैसा है, और एक बताता है वो कैसे घूमता है। पंखा कैसा है वाला ढूँढिए।"
+      why:
+        old: "यहाँ old एक adjective है। पंखा कैसा है? Old, यानी पुराना।"
+        slowly: "यहाँ slowly एक adverb है। पंखा कैसे घूमता है? Slowly, यानी धीरे।"
+      hi: "Old बताता है पंखा कैसा है, adjective. Slowly बताता है कैसे घूमता है, adverb."
+    - s: "She/pro answered/v the/det hard/adj question/n quickly/adv ."
+      find: adv
+      hint_hi: "सवाल पूछिए: उसने कैसे जवाब दिया?"
+      why:
+        hard: "यहाँ hard एक adjective है। Question कैसा था? Hard, यानी मुश्किल।"
+        quickly: "यहाँ quickly एक adverb है। उसने कैसे जवाब दिया? Quickly, यानी जल्दी।"
+      hi: "Quickly बताता है कैसे जवाब दिया, adverb. Hard बताता है question कैसा था, adjective."
+    - s: "Aarav/n made/v a/det really/adv good/adj kite/n ."
+      find: adv
+      hint_hi: "सवाल पूछिए: कितनी अच्छी?"
+      why:
+        really: "यहाँ really एक adverb है। कितनी अच्छी पतंग? Really, यानी सच में बहुत। कितना बताने वाला शब्द adverb है।"
+        good: "यहाँ good एक adjective है। पतंग कैसी थी? Good, यानी अच्छी।"
+      hi: "Good बताता है पतंग कैसी थी, adjective. Really बताता है कितनी अच्छी, adverb."
+    - s: "Your/det idea/n sounds/v good/adj ."
+      find: adj
+      hint_hi: "Sounds के बाद देखिए, idea कैसा लगता है?"
+      why:
+        good: "यहाँ good एक adjective है। Idea कैसा लगता है? Good, यानी अच्छा। Sounds के बाद idea के बारे में बता रहे हैं, इसलिए good, well नहीं।"
+      hi: "Good बताता है idea कैसा है, इसलिए adjective. Sounds well नहीं कहते, sounds good कहते हैं।"
+
+hook:
+  - type: hook
+    wrong: "She sings very good, and her drawings look nicely."
+    question: "Two describing words are in the wrong form. Which ones?"
+    question_hi: "यहाँ बताने वाले दो शब्द गलत रूप में हैं। जो दो शब्द गलत लगें, उन पर tap कीजिए, फिर Check my guess दबाइए।"
+    right: "She sings very well, and her drawings look nice."
+    why: "“sings” is an action, so it takes the adverb “well”. “look” describes the drawings (a noun), so it takes the adjective “nice”."
+    hi: "यहाँ दो गलतियाँ हैं। Sings एक काम है, वो कैसे गाती है, इसलिए well चाहिए, good नहीं। Look के बाद हम drawings के बारे में बता रहे हैं, drawings कैसी हैं, इसलिए nice चाहिए, nicely नहीं।"
+
+concept:
+  - type: rule
+    checks: {skills: ["job:adj", "job:adv", "highlight:"], n: 2}
+    title: Two kinds of describing word
+    text: |
+      - An **adjective** describes a **noun**: *a **careful** rider, a **fast** car, the cake is **ready***.
+      - An **adverb** describes a **verb** (and sometimes an adjective): *she rides **carefully**, he runs **fast**, **very** good*.
+      - Ask: what is it describing? A thing or person → adjective. An action, or how much → adverb.
+    sentences:
+      - "She/pro is/v a/det careful/adj rider/n ."
+      - "She/pro rides/v carefully/adv ."
+    hi: "पहले sentence में careful बताता है rider कैसी है, यानी adjective. दूसरे में carefully बताता है वो कैसे साइकिल चलाती है, यानी काम के बारे में, adverb. सवाल पूछिए: कैसा है? या कैसे किया?"
+  - type: rule
+    checks: {skills: ["gap:"], n: 2}
+    title: Where they go, and the -ly trap
+    text: |
+      - Adjectives go **before a noun** (*a long walk*) or **after be, look, feel, seem, sound** (*the walk was long*, *you look tired*).
+      - Many adverbs are adjective + **-ly**: *quick → quickly*. But *friendly, lovely, daily* can be adjectives.
+      - Some words are both: *fast, hard, late, early*. *Good* is an adjective; its adverb is **well**.
+      - **-ed** is how you feel (*I am bored*); **-ing** is what causes it (*the lesson is boring*).
+    hi: "Adjective नाम से पहले आता है, a long walk. या is, look, feel के बाद, the walk was long. बहुत से adverbs में आख़िर में ly लगता है, quick से quickly. पर ध्यान दीजिए, friendly और daily adjective भी होते हैं। Good का adverb well है। और bored आपकी feeling है, boring वो चीज़ जो बोर करे।"
+
+compare_blocks:
+  - type: lenses
+    checks: {skills: ["job:adj", "job:adv"], n: 2}
+    title: Same idea, two jobs
+    note: The meaning barely changes; what the word describes does.
+    items:
+      - {tag: adj, s: "It/pro was/v a/det quick/adj answer/n .", ask: "Describes the noun “answer”: what kind of answer?"}
+      - {tag: adv, s: "She/pro answered/v quickly/adv .",     ask: "Describes the verb “answered”: how did she answer?"}
+    hi: "Quick answer में quick बताता है answer कैसा था, adjective. Answered quickly में quickly बताता है उसने कैसे जवाब दिया, adverb. मतलब लगभग एक, पर काम अलग।"
+  - type: pairs
+    checks: {skills: ["pair"], n: 2}
+    title: One word, both jobs
+    note: "fast, hard, late and early don’t change form. Look at what they describe."
+    items:
+      - {s: "It’s a [fast] car.", answer: adj}
+      - {s: "He runs [fast].", answer: adv}
+      - {s: "It was a [hard] sum.", answer: adj}
+      - {s: "She studies [hard].", answer: adv}
+    hi: "Fast और hard का रूप नहीं बदलता। Fast car में fast बताता है car कैसी है, adjective. Runs fast में fast बताता है कैसे दौड़ता है, adverb. हमेशा देखिए, शब्द किसके बारे में बता रहा है।"
+  - type: traps
+    checks: {skills: ["fix:"], n: 2}
+    title: Watch out
+    items:
+      - wrong: "She speaks English very good."
+        right: "She speaks English very well."
+        why: "Describing how she speaks (an action) needs the adverb “well”."
+        hi: "Speaks very good गलत है। वो कैसे बोलती है, ये काम के बारे में है, इसलिए well, good नहीं।"
+      - wrong: "We have many differents colours."
+        right: "We have many different colours."
+        why: "Adjectives never take -s, even before a plural noun."
+        hi: "Differents गलत है। चीज़ कैसी है बताने वाले शब्द पर कभी s नहीं लगता, colours कई हों तब भी।"
+      - wrong: "The lesson was very bored."
+        right: "The lesson was very boring."
+        why: "The lesson causes the feeling, so it is “boring”; you feel “bored”."
+        hi: "The lesson was bored गलत है। Lesson बोर करने वाला था, इसलिए boring. Bored तब, जब आप खुद बोर हों।"
+      - wrong: "He hardly studies, so he came first."
+        right: "He studies hard, so he came first."
+        why: "“hard” = with effort. “hardly” means almost not: the opposite!"
+        hi: "Hard यानी मेहनत से। Hardly यानी लगभग नहीं, बिल्कुल उल्टा! He studies hard, यानी वो मेहनत से पढ़ता है।"
